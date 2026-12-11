@@ -1,0 +1,10 @@
+[
+  {"name": "BBC Business", "lang": "en", "url": "https://feeds.bbci.co.uk/news/business/rss.xml"},
+  {"name": "The Guardian Business", "lang": "en", "url": "https://www.theguardian.com/uk/business/rss"},
+  {"name": "NYT Business", "lang": "en", "url": "https://rss.nytimes.com/services/xml/rss/nyt/Business.xml"},
+  {"name": "TechCrunch", "lang": "en", "url": "https://techcrunch.com/feed/"},
+  {"name": "Le Monde Économie", "lang": "fr", "url": "https://www.lemonde.fr/economie/rss_full.xml"},
+  {"name": "Der Spiegel Wirtschaft", "lang": "de", "url": "https://www.spiegel.de/wirtschaft/index.rss"},
+  {"name": "Asharq Al-Awsat", "lang": "ar", "url": "https://aawsat.com/feed"},
+  {"name": "Al Arabiya Business", "lang": "ar", "url": "https://www.alarabiya.net/business/rss.xml"}
+]
