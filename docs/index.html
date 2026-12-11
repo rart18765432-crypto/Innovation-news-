@@ -1,3 +1,128 @@
-وجز الابتكار وريادة الأعمال
-فشل التحميل: Load failed
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>موجز الابتكار وريادة الأعمال</title>
+<style>
+  :root { --bg:#f7f7f5; --card:#fff; --text:#1d1d1f; --muted:#6b6b70; --accent:#0a6e5c; --border:#e4e4e0; --err:#b00020; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#141416; --card:#1e1e21; --text:#ececec; --muted:#9a9aa0; --accent:#3fc1a6; --border:#2c2c30; --err:#ff6b7a; }
+  }
+  * { box-sizing: border-box; }
+  body { margin:0; font-family: -apple-system, "Segoe UI", Tahoma, sans-serif; background:var(--bg); color:var(--text); line-height:1.7; }
+  header { padding:24px 16px 12px; max-width:760px; margin:auto; }
+  h1 { font-size:1.5rem; margin:0 0 4px; }
+  .meta { color:var(--muted); font-size:.9rem; }
+  #status { margin-top:10px; padding:10px 12px; border-radius:8px; background:var(--card); border:1px solid var(--border); font-size:.9rem; white-space:pre-wrap; direction:ltr; text-align:left; }
+  #status.err { color:var(--err); border-color:var(--err); }
+  .controls { display:flex; gap:8px; flex-wrap:wrap; margin-top:12px; }
+  input, select { font:inherit; padding:8px 10px; border:1px solid var(--border); border-radius:8px; background:var(--card); color:var(--text); }
+  input { flex:1; min-width:180px; }
+  main { max-width:760px; margin:auto; padding:8px 16px 40px; }
+  article { background:var(--card); border:1px solid var(--border); border-radius:12px; padding:14px 16px; margin-bottom:12px; }
+  article h2 { font-size:1.05rem; margin:0 0 6px; }
+  article h2 a { color:var(--text); text-decoration:none; }
+  article h2 a:hover { color:var(--accent); }
+  .orig { color:var(--muted); font-size:.85rem; direction:ltr; text-align:left; margin:0 0 6px; }
+  .summary { margin:0; color:var(--muted); font-size:.95rem; }
+  .tag { display:inline-block; font-size:.75rem; background:var(--border); border-radius:6px; padding:2px 8px; margin-inline-end:6px; }
+  .empty { text-align:center; color:var(--muted); padding:40px 0; }
+</style>
+</head>
+<body>
+<header>
+  <h1>موجز الابتكار وريادة الأعمال</h1>
+  <div class="meta" id="updated"></div>
+  <div id="status">بدأ تحميل الصفحة...</div>
+  <div class="controls">
+    <input type="search" id="q" placeholder="ابحث في العناوين">
+    <select id="lang">
+      <option value="">كل المصادر</option>
+      <option value="ar">عربي</option>
+      <option value="en">إنجليزي</option>
+      <option value="other">لغات أخرى</option>
+    </select>
+  </div>
+</header>
+<main id="list"></main>
 
+<script>
+var ITEMS = [];
+var statusBox = document.getElementById("status");
+
+function setStatus(msg, isError) {
+  statusBox.textContent = msg;
+  statusBox.className = isError ? "err" : "";
+}
+
+function esc(s) {
+  return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) {
+    return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c];
+  });
+}
+
+window.onerror = function (msg, src, line, col, err) {
+  setStatus("خطأ في الكود: " + msg + " (سطر " + line + ")", true);
+};
+
+function render() {
+  var q = document.getElementById("q").value.trim().toLowerCase();
+  var lang = document.getElementById("lang").value;
+  var list = document.getElementById("list");
+
+  var filtered = ITEMS.filter(function (i) {
+    if (lang === "ar" && i.lang !== "ar") return false;
+    if (lang === "en" && i.lang !== "en") return false;
+    if (lang === "other" && (i.lang === "ar" || i.lang === "en")) return false;
+    var text = ((i.title_ar || "") + " " + (i.title || "") + " " + (i.summary_ar || "")).toLowerCase();
+    if (q && text.indexOf(q) === -1) return false;
+    return true;
+  });
+
+  if (!filtered.length) {
+    list.innerHTML = '<div class="empty">لا توجد نتائج</div>';
+    return;
+  }
+
+  var html = "";
+  for (var n = 0; n < filtered.length; n++) {
+    var i = filtered[n];
+    var date = i.published ? new Date(i.published).toLocaleDateString("ar") : "";
+    var translated = i.lang !== "ar" && i.title_ar;
+    html += '<article>' +
+      '<h2><a href="' + esc(i.link) + '" target="_blank" rel="noopener">' + esc(i.title_ar || i.title) + '</a></h2>' +
+      (translated ? '<p class="orig">' + esc(i.title) + '</p>' : '') +
+      '<p class="summary">' + esc(i.summary_ar || i.summary) + '</p>' +
+      '<p class="meta" style="margin-top:8px"><span class="tag">' + esc(i.source) + '</span>' + esc(date) + '</p>' +
+      '</article>';
+  }
+  list.innerHTML = html;
+}
+
+function load() {
+  setStatus("جارٍ جلب ملف الأخبار...");
+  fetch("news.json?t=" + Date.now(), { cache: "no-store" })
+    .then(function (res) {
+      if (!res.ok) throw new Error("الملف غير موجود (الحالة " + res.status + ")");
+      return res.json();
+    })
+    .then(function (data) {
+      ITEMS = data.items || [];
+      document.getElementById("updated").textContent =
+        "آخر تحديث: " + (data.updated ? new Date(data.updated).toLocaleString("ar") : "غير معروف");
+      setStatus("تم جلب " + ITEMS.length + " خبر. جارٍ العرض...");
+      render();
+      setStatus("تم عرض " + ITEMS.length + " خبر بنجاح.");
+    })
+    .catch(function (e) {
+      setStatus("فشل التحميل: " + e.message, true);
+    });
+}
+
+document.getElementById("q").addEventListener("input", render);
+document.getElementById("lang").addEventListener("change", render);
+load();
+</script>
+</body>
+</html>
