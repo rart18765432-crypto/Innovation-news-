@@ -1,55 +1,535 @@
 {
-  "updated": "2026-12-28T05:00:12.830361+00:00",
+  "updated": "2026-12-29T05:46:09.891188+00:00",
   "items": [
+    {
+      "title": "2026, l’année où le « modèle allemand », bousculé par la concurrence chinoise, a basculé",
+      "title_ar": "",
+      "summary": "Attaqué par la Chine dans ses bastions industriels, l’ex-champion européen des exportations revoit ses certitudes sur le libre-échange, l’endettement public et le rôle de l’Etat. Quatre ruptures majeures ont marqué, en 2026, la transformation de son modèle économique.",
+      "summary_ar": "",
+      "link": "https://www.lemonde.fr/economie/article/2026/12/29/2026-l-annee-ou-le-modele-allemand-bouscule-par-la-concurrence-chinoise-a-bascule_6826196_3234.html",
+      "source": "Le Monde Économie",
+      "lang": "fr",
+      "published": "2026-12-29T05:00:36+00:00"
+    },
+    {
+      "title": "La France à l’heure du déclassement : trouver « l’équilibre entre les jeunes et les vieux », un défi pour maintenir notre modèle social",
+      "title_ar": "",
+      "summary": "« La peur du déclassement français » (3/10). Depuis 2025, le nombre de décès est supérieur à celui des naissances. Couplé au vieillissement de la population, il fait peser une menace existentielle sur le financement de la protection sociale et notre système de retraite.",
+      "summary_ar": "",
+      "link": "https://www.lemonde.fr/societe/article/2026/12/29/la-france-a-l-heure-du-declassement-trouver-l-equilibre-entre-les-jeunes-et-les-vieux-un-defi-pour-maintenir-notre-modele-social_6826194_3224.html",
+      "source": "Le Monde Économie",
+      "lang": "fr",
+      "published": "2026-12-29T05:00:23+00:00"
+    },
+    {
+      "title": "ETF : comment investir sans frais de courtage",
+      "title_ar": "",
+      "summary": "Pour attirer les investisseurs, plusieurs courtiers en ligne proposent une sélection de fonds indiciels cotés sans frais de courtage à l’achat. Mais, derrière ces offres commerciales, les conditions varient sensiblement, et la gratuité n’est pas toujours totale.",
+      "summary_ar": "",
+      "link": "https://www.lemonde.fr/argent/article/2026/12/29/etf-comment-investir-sans-frais-de-courtage_6826191_1657007.html",
+      "source": "Le Monde Économie",
+      "lang": "fr",
+      "published": "2026-12-29T05:00:11+00:00"
+    },
+    {
+      "title": "هل الهجوم الأميركي على كوبا قانوني؟",
+      "title_ar": "هل الهجوم الأميركي على كوبا قانوني؟",
+      "summary": "برر ترمب الهجوم بالإشارة إلى تاريخ كوبا باعتبارها قاعدة لأنشطة تجسس يقوم بها خصوم الولايات المتحدة، واتهم هافانا بتطوير برنامج أسلحة «متطور».",
+      "summary_ar": "برر ترمب الهجوم بالإشارة إلى تاريخ كوبا باعتبارها قاعدة لأنشطة تجسس يقوم بها خصوم الولايات المتحدة، واتهم هافانا بتطوير برنامج أسلحة «متطور».",
+      "link": "https://aawsat.com/node/5357958",
+      "source": "Asharq Al-Awsat",
+      "lang": "ar",
+      "published": "2026-12-29T04:05:53+00:00"
+    },
+    {
+      "title": "Kansas City’s Taylor Swift Era Has Been Good for Business",
+      "title_ar": "",
+      "summary": "The pop princess pledged her loyalty to Travis Kelce’s team and vibes. Their love story has created a mini industry for boutiques, hair salons and even a look-alike.",
+      "summary_ar": "",
+      "link": "https://www.nytimes.com/2026/12/28/business/media/taylor-swift-kansas-city.html",
+      "source": "NYT Business",
+      "lang": "en",
+      "published": "2026-12-29T01:09:43+00:00"
+    },
+    {
+      "title": "تنديد دولي واسع بضربات ترمب على كوبا",
+      "title_ar": "تنديد دولي واسع بضربات ترمب على كوبا",
+      "summary": "من جهته وصف الرئيس البرازيلي لويس إيناسيو لولا دا سيلفا الأعمال العسكرية للولايات المتحدة ضدّ كوبا بـ«غير المقبولة».",
+      "summary_ar": "من جهته وصف الرئيس البرازيلي لويس إيناسيو لولا دا سيلفا الأعمال العسكرية للولايات المتحدة ضدّ كوبا بـ«غير المقبولة».",
+      "link": "https://aawsat.com/node/5357938",
+      "source": "Asharq Al-Awsat",
+      "lang": "ar",
+      "published": "2026-12-28T23:30:19+00:00"
+    },
+    {
+      "title": "تبون يعلن إحباط مخطط لاختطاف عمال جزائريين من حقل نفطي في النيجر",
+      "title_ar": "تبون يعلن إحباط مخطط لاختطاف عمال جزائريين من حقل نفطي في النيجر",
+      "summary": "شدد تبون على أن الجزائر والنيجر لن تسمحا بتكرار هجوم عام 2013 على منشأة تيڤنتورين للغاز في «إن أمناس» جنوب شرقي الجزائر.",
+      "summary_ar": "شدد تبون على أن الجزائر والنيجر لن تسمحا بتكرار هجوم عام 2013 على منشأة تيڤنتورين للغاز في «إن أمناس» جنوب شرقي الجزائر.",
+      "link": "https://aawsat.com/node/5357937",
+      "source": "Asharq Al-Awsat",
+      "lang": "ar",
+      "published": "2026-12-28T23:20:18+00:00"
+    },
+    {
+      "title": "AI’s gift to workers in 2027 could be more security holes to patch",
+      "title_ar": "",
+      "summary": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
+      "summary_ar": "",
+      "link": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+      "source": "TechCrunch",
+      "lang": "en",
+      "published": "2026-12-28T22:30:28+00:00"
+    },
+    {
+      "title": "ديوكوفيتش: لا شيء يمنع لاعباً سعودياً من بلوغ العالمية",
+      "title_ar": "ديوكوفيتش: لا شيء يمنع لاعباً سعودياً من بلوغ العالمية",
+      "summary": "أكد الصربي نوفاك ديوكوفيتش أن فوزه على الألماني ألكسندر زفيريف، المصنف الأول عالمياً، في نصف نهائي «الملوك الستة» بالرياض يمنحه دفعة كبيرة قبل انطلاق موسم 2027.",
+      "summary_ar": "أكد الصربي نوفاك ديوكوفيتش أن فوزه على الألماني ألكسندر زفيريف، المصنف الأول عالمياً، في نصف نهائي «الملوك الستة» بالرياض يمنحه دفعة كبيرة قبل انطلاق موسم 2027.",
+      "link": "https://aawsat.com/node/5357928",
+      "source": "Asharq Al-Awsat",
+      "lang": "ar",
+      "published": "2026-12-28T22:10:02+00:00"
+    },
+    {
+      "title": "إسرائيل تدشن قوة عسكرية تعتمد على الذكاء الاصطناعي والروبوتات",
+      "title_ar": "إسرائيل تدشن قوة عسكرية تعتمد على الذكاء الاصطناعي والروبوتات",
+      "summary": "يعتزم الجيش، في إطار هذه التطورات، اقتناء نحو مليون طائرة مسيرة، وحوالي 10 آلاف روبوت بري، ونحو ألف قطعة بحرية ذاتية التشغيل بحلول نهاية عام 2028.",
+      "summary_ar": "يعتزم الجيش، في إطار هذه التطورات، اقتناء نحو مليون طائرة مسيرة، وحوالي 10 آلاف روبوت بري، ونحو ألف قطعة بحرية ذاتية التشغيل بحلول نهاية عام 2028.",
+      "link": "https://aawsat.com/node/5357927",
+      "source": "Asharq Al-Awsat",
+      "lang": "ar",
+      "published": "2026-12-28T22:08:38+00:00"
+    },
+    {
+      "title": "«الدوري المصري»: زيزو يقود الأهلي للإطاحة بالاتحاد السكندري",
+      "title_ar": "«الدوري المصري»: زيزو يقود الأهلي للإطاحة بالاتحاد السكندري",
+      "summary": "أعاد المهاجم الدولي أحمد سيد «زيزو» فريقه الأهلي إلى سكة الانتصارات بقيادته إلى فوز كبير على ضيفه الاتحاد السكندري 3-0 الإثنين على استاد السلام بالقاهرة.",
+      "summary_ar": "أعاد المهاجم الدولي أحمد سيد «زيزو» فريقه الأهلي إلى سكة الانتصارات بقيادته إلى فوز كبير على ضيفه الاتحاد السكندري 3-0 الإثنين على استاد السلام بالقاهرة.",
+      "link": "https://aawsat.com/node/5357924",
+      "source": "Asharq Al-Awsat",
+      "lang": "ar",
+      "published": "2026-12-28T21:57:56+00:00"
+    },
+    {
+      "title": "«سيكس كينغز سلام»: ديوكوفيتش يُطيح بزفيريف ويتأهل للنهائي",
+      "title_ar": "«سيكس كينغز سلام»: ديوكوفيتش يُطيح بزفيريف ويتأهل للنهائي",
+      "summary": "تأهل النجم الصربي المخضرم، نوفاك ديوكوفيتش، لنهائي بطولة الملوك الستة للتنس «سيكس كينغز سلام» المقامة في الرياض.",
+      "summary_ar": "تأهل النجم الصربي المخضرم، نوفاك ديوكوفيتش، لنهائي بطولة الملوك الستة للتنس «سيكس كينغز سلام» المقامة في الرياض.",
+      "link": "https://aawsat.com/node/5357923",
+      "source": "Asharq Al-Awsat",
+      "lang": "ar",
+      "published": "2026-12-28T21:57:39+00:00"
+    },
+    {
+      "title": "حكام إسبانيا يطالبون بالسجن والمنع مدى الحياة لمعتدي الملاعب",
+      "title_ar": "حكام إسبانيا يطالبون بالسجن والمنع مدى الحياة لمعتدي الملاعب",
+      "summary": "طالبت رابطة حكام كرة القدم في إسبانيا بفرض عقوبات مشددة تصل للمنع الدائم في محاولة لتوفير أكبر حماية ممكنة لأسرة التحكيم.",
+      "summary_ar": "طالبت رابطة حكام كرة القدم في إسبانيا بفرض عقوبات مشددة تصل للمنع الدائم في محاولة لتوفير أكبر حماية ممكنة لأسرة التحكيم.",
+      "link": "https://aawsat.com/node/5357921",
+      "source": "Asharq Al-Awsat",
+      "lang": "ar",
+      "published": "2026-12-28T21:53:00+00:00"
+    },
+    {
+      "title": "مرموش يعود لتشكيلة «السبيرز» لمواجهة برايتون",
+      "title_ar": "مرموش يعود لتشكيلة «السبيرز» لمواجهة برايتون",
+      "summary": "أعلن المدرب الإيطالي لتوتنهام روبرتو دي زيربي أن المهاجم الدولي المصري عمر مرموش سيعود إلى تشكيلة الفريق لمواجهة ضيفه برايتون الثلاثاء.",
+      "summary_ar": "أعلن المدرب الإيطالي لتوتنهام روبرتو دي زيربي أن المهاجم الدولي المصري عمر مرموش سيعود إلى تشكيلة الفريق لمواجهة ضيفه برايتون الثلاثاء.",
+      "link": "https://aawsat.com/node/5357920",
+      "source": "Asharq Al-Awsat",
+      "lang": "ar",
+      "published": "2026-12-28T21:52:43+00:00"
+    },
+    {
+      "title": "«سيكس كينغز سلام»: موزيتي يطيح بألكاراس ويتأهل للنهائي",
+      "title_ar": "«سيكس كينغز سلام»: موزيتي يطيح بألكاراس ويتأهل للنهائي",
+      "summary": "فجر الإيطالي، لورينزو موزيتي المصنف 27عالميا، مفاجأة بإقصاء الإسباني كارلوس ألكاراس المصنف الثالث عالميا من بطولة الملوك الستة «سيكس كينغز سلام» للتنس.",
+      "summary_ar": "فجر الإيطالي، لورينزو موزيتي المصنف 27عالميا، مفاجأة بإقصاء الإسباني كارلوس ألكاراس المصنف الثالث عالميا من بطولة الملوك الستة «سيكس كينغز سلام» للتنس.",
+      "link": "https://aawsat.com/node/5357918",
+      "source": "Asharq Al-Awsat",
+      "lang": "ar",
+      "published": "2026-12-28T21:52:05+00:00"
+    },
+    {
+      "title": "Can a word-guessing game keep AI under control?",
+      "title_ar": "",
+      "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
+      "summary_ar": "",
+      "link": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+      "source": "TechCrunch",
+      "lang": "en",
+      "published": "2026-12-28T21:27:00+00:00"
+    },
+    {
+      "title": "Megaspeed now faces criminal charges in Singapore",
+      "title_ar": "",
+      "summary": "Singapore has charged Megaspeed, the company tied to the Nvidia scandal, over the alleged illegal transfer of about $162 million in servers containing Nvidia chips. The case is separate from the U.S. export investigation, and the company is due back in court in late February.",
+      "summary_ar": "",
+      "link": "https://techcrunch.com/2026/12/28/megaspeed-now-faces-criminal-charges-in-singapore/",
+      "source": "TechCrunch",
+      "lang": "en",
+      "published": "2026-12-28T21:24:37+00:00"
+    },
+    {
+      "title": "Les brèves critiques « essais » du « Monde des livres » : Christian Baudelot, Elie During, Sébastien Malaprade, Rahul Markovits, Montaigne…",
+      "title_ar": "",
+      "summary": "Comme chaque semaine, notre sélection de parutions récentes, au-delà des titres phares.",
+      "summary_ar": "",
+      "link": "https://www.lemonde.fr/livres/article/2026/12/28/les-breves-critiques-essais-du-monde-des-livres-christian-baudelot-elie-during-sebastien-malaprade-rahul-markovits-montaigne_6826094_3260.html",
+      "source": "Le Monde Économie",
+      "lang": "fr",
+      "published": "2026-12-28T21:00:06+00:00"
+    },
+    {
+      "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+      "title_ar": "",
+      "summary": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027.",
+      "summary_ar": "",
+      "link": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+      "source": "TechCrunch",
+      "lang": "en",
+      "published": "2026-12-28T20:33:01+00:00"
+    },
+    {
+      "title": "Avec les frappes américaines sur Cuba, Donald Trump complique encore un peu plus le trafic aérien mondial",
+      "title_ar": "",
+      "summary": "Les principales autorités aéronautiques mondiales ont interdit aux avions de ligne de survoler l’espace aérien cubain lundi matin, en raison des risques de tirs de missiles et de DCA (défense contre avion). Ce qui perturbe les routes aériennes dans les Caraïbes et aggrave la crise de l’aviation civi…",
+      "summary_ar": "",
+      "link": "https://www.lemonde.fr/economie/article/2026/12/28/avec-les-frappes-americaines-sur-cuba-donald-trump-complique-encore-un-peu-plus-le-trafic-aerien-mondial_6826093_3234.html",
+      "source": "Le Monde Économie",
+      "lang": "fr",
+      "published": "2026-12-28T20:28:17+00:00"
+    },
+    {
+      "title": "Bercy annonce avoir été victime d’un nouveau « vol de données » après une intrusion sur son service de consultation du plan cadastral",
+      "title_ar": "",
+      "summary": "L’accès au site « cadastre.gouv.fr » est interrompu par les services du ministère depuis le 24 décembre. L’ampleur des informations dérobées et le nombre de personnes concernées sont toujours en cours d’analyse.",
+      "summary_ar": "",
+      "link": "https://www.lemonde.fr/pixels/article/2026/12/28/bercy-annonce-avoir-ete-victime-d-un-nouveau-vol-de-donnees-apres-une-intrusion-sur-son-service-de-consultation-du-plan-cadastral_6826092_4408996.html",
+      "source": "Le Monde Économie",
+      "lang": "fr",
+      "published": "2026-12-28T20:04:39+00:00"
+    },
+    {
+      "title": "Renforcement des pouvoirs des préfets : la réforme validée par le Conseil d’Etat",
+      "title_ar": "",
+      "summary": "La plus haute juridiction administrative a rejeté, lundi 28 décembre, les recours déposés par l’UNSA-Fonction publique contre des décrets de juillet 2025 venus étendre les compétences des préfets.",
+      "summary_ar": "",
+      "link": "https://www.lemonde.fr/politique/article/2026/12/28/renforcement-des-pouvoirs-des-prefets-la-reforme-validee-par-le-conseil-d-etat_6826091_823448.html",
+      "source": "Le Monde Économie",
+      "lang": "fr",
+      "published": "2026-12-28T20:03:57+00:00"
+    },
+    {
+      "title": "Talk softly and carry a smart ring? Six dictation gadgets for the new year",
+      "title_ar": "",
+      "summary": "Dictation gadgets are coming in different form factors, like rings, keypads, and earbuds.",
+      "summary_ar": "",
+      "link": "https://techcrunch.com/2026/12/28/talk-softly-and-carry-a-smart-ring-six-dictation-gadgets-for-the-new-year/",
+      "source": "TechCrunch",
+      "lang": "en",
+      "published": "2026-12-28T19:41:10+00:00"
+    },
+    {
+      "title": "London has had biggest exodus of residents among global capitals, says OECD",
+      "title_ar": "",
+      "summary": "Economists call for Andy Burnham to back city’s revival after net loss of 1.8 million people to other parts of UK London has experienced the largest exodus of residents among capital cities in the industrialised world since 2006, the Organisation for Economic Co-operation and Development has found. …",
+      "summary_ar": "",
+      "link": "https://www.theguardian.com/business/2026/dec/28/london-exodus-of-residents-oecd-andy-burnham",
+      "source": "The Guardian Business",
+      "lang": "en",
+      "published": "2026-12-28T19:39:02+00:00"
+    },
+    {
+      "title": "How Hinge is courting an AI-wary Gen Z",
+      "title_ar": "",
+      "summary": "Hinge is still growing while the dating app business struggles, and CEO Jackie Jantos says that comes from focusing on what users want, which includes going easy on AI for a wary Gen Z, beefing up safety in India, and keeping the free version of the app front and center.",
+      "summary_ar": "",
+      "link": "https://techcrunch.com/2026/12/28/how-hinge-is-courting-an-ai-wary-gen-z/",
+      "source": "TechCrunch",
+      "lang": "en",
+      "published": "2026-12-28T19:08:14+00:00"
+    },
+    {
+      "title": "Singapore Charges Megaspeed in Nvidia Chip Diversion Case",
+      "title_ar": "",
+      "summary": "The city-state is under mounting pressure to demonstrate that it is not a conduit for advanced American technology that Washington is trying to keep out of China’s hands.",
+      "summary_ar": "",
+      "link": "https://www.nytimes.com/2026/12/28/business/singapore-megaspeed-charges.html",
+      "source": "NYT Business",
+      "lang": "en",
+      "published": "2026-12-28T19:03:14+00:00"
+    },
+    {
+      "title": "Lutnick’s Department Was Used to Move TikTok Funds to Trump’s Projects",
+      "title_ar": "",
+      "summary": "Democratic senators said the social media giant provided details on a legal settlement that was routed to President Trump’s Washington makeover without congressional approval.",
+      "summary_ar": "",
+      "link": "https://www.nytimes.com/2026/12/28/us/politics/tiktok-settlement-payment.html",
+      "source": "NYT Business",
+      "lang": "en",
+      "published": "2026-12-28T18:52:58+00:00"
+    },
+    {
+      "title": "U.S. Cities Turn to Public Power Amid Outages and Poor Service",
+      "title_ar": "",
+      "summary": "Residents and local leaders in some places are responding to poor service and rising electricity costs by seeking to break up with the investor-owned utilities that serve most Americans.",
+      "summary_ar": "",
+      "link": "https://www.nytimes.com/2026/12/28/business/energy-environment/electric-utilities-local-power.html",
+      "source": "NYT Business",
+      "lang": "en",
+      "published": "2026-12-28T18:18:04+00:00"
+    },
+    {
+      "title": "Poundstretcher nears administration, putting thousands of jobs at risk",
+      "title_ar": "",
+      "summary": "Notice to kick off process reportedly expected as early as Tuesday after efforts to find viable offer for retailer fail The budget retail chain Poundstretcher is said to be considering calling in administrators, in a move that would threaten more than 3,000 jobs. Directors of the retailer, which is …",
+      "summary_ar": "",
+      "link": "https://www.theguardian.com/business/2026/dec/28/poundstretcher-nears-administration-thousands-of-jobs-at-risk",
+      "source": "The Guardian Business",
+      "lang": "en",
+      "published": "2026-12-28T17:46:51+00:00"
+    },
+    {
+      "title": "Hormus-Krise: Wie die Blockade die globalen Machtverhältnisse verändert",
+      "title_ar": "",
+      "summary": "Die Blockade der Hormus-Meerenge hat die Energiewelt für immer verändert. Die USA sind vollends zur fossilen Supermacht geworden, China läutet die postfossile Ära ein. Was aber wird aus Europa?",
+      "summary_ar": "",
+      "link": "https://www.spiegel.de/wirtschaft/soziales/hormus-krise-wie-die-blockade-die-globalen-machtverhaeltnisse-veraendert-a-f2574d50-0c4f-4060-a51e-c1f4069049a3#ref=rss",
+      "source": "Der Spiegel Wirtschaft",
+      "lang": "de",
+      "published": "2026-12-28T17:23:00+00:00"
+    },
+    {
+      "title": "The 16 top e-commerce, retail, marketing, advertising, entertainment, and media startups from Disrupt Startup Battlefield",
+      "title_ar": "",
+      "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the e-commerce, retail, ad, and entertainment Startup Battlefield 200 selectees, along with a note on what makes them special.",
+      "summary_ar": "",
+      "link": "https://techcrunch.com/2026/12/28/the-16-top-e-commerce-retail-marketing-advertising-entertainment-and-media-startups-from-disrupt-startup-battlefield/",
+      "source": "TechCrunch",
+      "lang": "en",
+      "published": "2026-12-28T16:00:00+00:00"
+    },
+    {
+      "title": "« Il importe, en tant qu’investisseur, de se questionner sur le rôle, la finalité et l’impact de notre investissement au sein de la société »",
+      "title_ar": "",
+      "summary": "L’ouverture des marchés américains vingt-trois heures sur vingt-quatre, cinq jours sur sept, éloigne encore un peu plus la finance mondiale de pratiques vertueuses, regrette Elisabeth Gressieux, experte en éthique des affaires, dans une tribune au « Monde »",
+      "summary_ar": "",
+      "link": "https://www.lemonde.fr/idees/article/2026/12/28/il-importe-en-tant-qu-investisseur-de-se-questionner-sur-le-role-la-finalite-et-l-impact-de-notre-investissement-au-sein-de-la-societe_6826066_3232.html",
+      "source": "Le Monde Économie",
+      "lang": "fr",
+      "published": "2026-12-28T15:30:06+00:00"
+    },
+    {
+      "title": "The 20 top cybersecurity, government, legal, and regulatory startups from Disrupt Startup Battlefield",
+      "title_ar": "",
+      "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the cybersecurity, legal, and regulatory Startup Battlefield 200 selectees, along with a note on what makes them special.",
+      "summary_ar": "",
+      "link": "https://techcrunch.com/2026/12/28/the-20-top-cybersecurity-government-legal-and-regulatory-startups-from-disrupt-startup-battlefield/",
+      "source": "TechCrunch",
+      "lang": "en",
+      "published": "2026-12-28T15:00:00+00:00"
+    },
+    {
+      "title": "Singapore charges Megaspeed in case linked to Nvidia AI chip smuggling",
+      "title_ar": "",
+      "summary": "Scrutiny intensifies after revelations ​Nvidia CEO Jensen Huang had an ​affair with alleged Chinese spy Singapore has brought charges against Megaspeed, the tech firm under investigation in the US for allegedly helping to smuggle advanced Nvidia AI chips to China. The spotlight has turned on Megaspe…",
+      "summary_ar": "",
+      "link": "https://www.theguardian.com/technology/2026/dec/28/singapore-charges-megaspeed-case-linked-nvidia-chips-china",
+      "source": "The Guardian Business",
+      "lang": "en",
+      "published": "2026-12-28T14:35:19+00:00"
+    },
+    {
+      "title": "« L’Europe ne se réindustrialisera pas en retardant sa transformation environnementale »",
+      "title_ar": "",
+      "summary": "Derrière l’échec des négociations sur la préférence européenne et l’avenir du moteur thermique dans l’automobile se pose une question cruciale pour l’UE : quelle industrie les Européens veulent-ils pour demain ?, explique dans sa chronique Stéphane Lauer, éditorialiste au « Monde ».",
+      "summary_ar": "",
+      "link": "https://www.lemonde.fr/idees/article/2026/12/28/l-europe-ne-se-reindustrialisera-pas-en-retardant-sa-transformation-environnementale_6826063_3232.html",
+      "source": "Le Monde Économie",
+      "lang": "fr",
+      "published": "2026-12-28T14:30:10+00:00"
+    },
+    {
+      "title": "Bayer to resume scheme giving UK patients early access to cancer drugs",
+      "title_ar": "",
+      "summary": "Moves follows Treasury decision to lift tax on free ‘innovative treatments’, as UK seeks pharma investment The drug company Bayer has said it will start accepting new patients again on a scheme to give free early access to medicines, after the government removed VAT charges following lobbying from t…",
+      "summary_ar": "",
+      "link": "https://www.theguardian.com/business/2026/dec/28/bayer-early-uk-access-cancer-drugs-vat-lifted-pharma",
+      "source": "The Guardian Business",
+      "lang": "en",
+      "published": "2026-12-28T14:22:56+00:00"
+    },
+    {
+      "title": "Was 2026 the year that bitcoin ran out of hype? | Nils Pratley",
+      "title_ar": "",
+      "summary": "Conditions were ostensibly great for the cryptocurrency, and yet it lost almost half of its value in dollar terms Financial conditions, you might think, were terrific for bitcoin in 2026. If the cryptocurrency is meant to be a store of value in this uncertain world of currency debasement, inflation,…",
+      "summary_ar": "",
+      "link": "https://www.theguardian.com/technology/nils-pratley-on-finance/2026/dec/28/was-2026-the-year-that-bitcoin-ran-out-of-hype",
+      "source": "The Guardian Business",
+      "lang": "en",
+      "published": "2026-12-28T14:15:21+00:00"
+    },
+    {
+      "title": "Energy storage had a big 2026. Its future looks even brighter.",
+      "title_ar": "",
+      "summary": "Lithium-ion batteries have rewritten the rules of the grid, but a fresh crop of energy-storage technologies could take the changes even further.",
+      "summary_ar": "",
+      "link": "https://techcrunch.com/2026/12/28/energy-storage-had-a-big-2026-its-future-looks-even-brighter/",
+      "source": "TechCrunch",
+      "lang": "en",
+      "published": "2026-12-28T14:04:00+00:00"
+    },
+    {
+      "title": "Rewe: Hersteller ruft »ja!«-Fischstäbchen zurück",
+      "title_ar": "",
+      "summary": "Rewe ruft für seine Supermärkte im Norden Backfischstäbchen zurück, weil sie Fremdkörper enthalten könnten. Betroffen sind Produkte der Eigenmarke.",
+      "summary_ar": "",
+      "link": "https://www.spiegel.de/wirtschaft/hersteller-ruft-ja-fischstaebchen-zurueck-a-aa35cbcf-08bf-4cc3-ab27-d30ba9112733#ref=rss",
+      "source": "Der Spiegel Wirtschaft",
+      "lang": "de",
+      "published": "2026-12-28T13:25:00+00:00"
+    },
+    {
+      "title": "Lufthansa: Flugbegleiter lehnen vereinbartes Tarifpaket ab",
+      "title_ar": "",
+      "summary": "Nur gut ein Drittel der Ufo-Mitglieder stimmt für das mit der Lufthansa vereinbarte Tarifpaket. Jetzt lotet die Kabinengewerkschaft weitere Möglichkeiten aus.",
+      "summary_ar": "",
+      "link": "https://www.spiegel.de/wirtschaft/lufthansa-flugbegleiter-lehnen-vereinbartes-tarifpaket-ab-a-b9736cf9-9f94-49e7-ae00-37bc767dd573#ref=rss",
+      "source": "Der Spiegel Wirtschaft",
+      "lang": "de",
+      "published": "2026-12-28T13:23:00+00:00"
+    },
+    {
+      "title": "Steel industry calls on UK government for £2.5bn promised investment",
+      "title_ar": "",
+      "summary": "Money was set aside when Labour came to power to help sector decarbonise and compete on global market The British steel industry has called for the government to move ahead with £2.5bn in promised investment that has remained unspent in the two years since Labour came to power, despite severe diffic…",
+      "summary_ar": "",
+      "link": "https://www.theguardian.com/business/2026/dec/28/steel-industry-government-promised-investment",
+      "source": "The Guardian Business",
+      "lang": "en",
+      "published": "2026-12-28T12:57:48+00:00"
+    },
+    {
+      "title": "Dans le Bade-Wurtemberg, les robots chinois à l’assaut de la construction mécanique allemande",
+      "title_ar": "",
+      "summary": "Le chinois Estun s’est installé dans les locaux laissés vacants par Bosch, à Schwäbisch Gmünd. C’est le reflet d’un renversement : en 2026, pour la première fois, l’Allemagne devrait importer plus de machines industrielles de Chine qu’elle n’en a exportées.",
+      "summary_ar": "",
+      "link": "https://www.lemonde.fr/economie/article/2026/12/28/en-bade-wurtemberg-les-robots-chinois-a-l-assaut-de-la-construction-mecanique-allemande_6826056_3234.html",
+      "source": "Le Monde Économie",
+      "lang": "fr",
+      "published": "2026-12-28T12:38:29+00:00"
+    },
+    {
+      "title": "Big Deals Dominated 2026. Can 2027 Repeat That Success?",
+      "title_ar": "",
+      "summary": "Giant takeovers and I.P.O.s, largely tied to the artificial intelligence boom, helped drive the year in deal-making. But major challenges loom.",
+      "summary_ar": "",
+      "link": "https://www.nytimes.com/2026/12/28/business/dealbook/year-in-deals.html",
+      "source": "NYT Business",
+      "lang": "en",
+      "published": "2026-12-28T12:13:51+00:00"
+    },
+    {
+      "title": "Bakers bemoan impossible cake designs inspired by AI",
+      "title_ar": "",
+      "summary": "With more customers using AI for inspiration, cake-makers are finding it increasingly hard to meet clients’ expectations From glassy glazing to gravity-defying tiers, maximalist cakes have long thrived in the Instagram era. But now a growing number of bakers are reaching their wits’ end after being …",
+      "summary_ar": "",
+      "link": "https://www.theguardian.com/food/2026/dec/28/bakers-bemoan-impossible-cake-designs-inspired-by-ai",
+      "source": "The Guardian Business",
+      "lang": "en",
+      "published": "2026-12-28T12:00:19+00:00"
+    },
+    {
+      "title": "How One Trader Tried to Ride Out the Nvidia Storm",
+      "title_ar": "",
+      "summary": "Retail investors like Daniel Clay have poured into the stock market in recent years. Some have been getting a harsh lesson in the risks that come with that.",
+      "summary_ar": "",
+      "link": "https://www.nytimes.com/2026/12/28/business/nvidia-retail-investors.html",
+      "source": "NYT Business",
+      "lang": "en",
+      "published": "2026-12-28T10:01:52+00:00"
+    },
+    {
+      "title": "'I'm not a size 10!' - Your rights to return Christmas presents",
+      "title_ar": "",
+      "summary": "Consumers have various rights for returns, exchanges or refunds - but shops often go the extra mile at this time of year.",
+      "summary_ar": "",
+      "link": "https://www.bbc.co.uk/news/articles/cj5y1z6kzzxro?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "lang": "en",
+      "published": "2026-12-28T09:25:52+00:00"
+    },
     {
       "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
       "title_ar": "",
-      "summary": "Donald Trump said the bill will damage the US relationship with China, but that he will still allow it to move forward without his signature.",
+      "summary": "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.",
       "summary_ar": "",
       "link": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
       "source": "BBC Business",
       "lang": "en",
-      "published": "2026-12-28T04:52:41+00:00"
+      "published": "2026-12-28T08:29:23+00:00"
     },
     {
-      "title": "TotalEnergies continue de miser sur le GNL russe malgré l’interdiction européenne à venir",
+      "title": "Fed: Donald Trump bezeichnet US-Notenbank als »größten und gefährlichsten Feind« der USA",
       "title_ar": "",
-      "summary": "Avec l’entrée en vigueur de l’embargo sur le gaz naturel liquéfié russe dans l’UE au 1ᵉʳ janvier 2027, le groupe pétrogazier, qui détient 20 % du projet Yamal LNG en Russie, compte écouler ses cargaisons vers des pays tiers.",
+      "summary": "Die Klatsche bei den US-Wahlen zum Kongress hatte US-Präsident Trump zunächst zu etwas mehr Zurückhaltung veranlasst. Die Mäßigung hat jetzt ein Ende, wie die jüngste Attacke gegen die Fed zeigt.",
       "summary_ar": "",
-      "link": "https://www.lemonde.fr/economie/article/2026/12/28/totalenergies-continue-de-miser-sur-le-gnl-russe-malgre-l-interdiction-europeenne-a-venir_6826024_3234.html",
-      "source": "Le Monde Économie",
-      "lang": "fr",
-      "published": "2026-12-28T04:45:04+00:00"
+      "link": "https://www.spiegel.de/wirtschaft/trump-bezeichnet-us-notenbank-als-groessten-und-gefaehrlichsten-feind-der-usa-a-48356228-1ed3-4e9a-a891-5c19402fb5f5#ref=rss",
+      "source": "Der Spiegel Wirtschaft",
+      "lang": "de",
+      "published": "2026-12-28T07:31:00+00:00"
     },
     {
-      "title": "La France à l’heure du déclassement : enquête sur un modèle qui vacille",
+      "title": "Rente: Kommissions-Chef warnt vor »Versagen« bei Reformen",
       "title_ar": "",
-      "summary": "« La peur du déclassement français » (1/10). De la désindustrialisation au recul des performances en matière d’éducation, en passant par la dette record et l’instabilité gouvernementale, de nombreux indicateurs alimentent un profond pessimisme quant à la situation française. Un contexte qui influenc…",
+      "summary": "Die Koalition wollte die Rentenreform noch vor Weihnachten durchs Kabinett bringen, doch der Zeitplan geriet ins Stocken. Nun wächst die Sorge vor einem historischen Versagen.",
       "summary_ar": "",
-      "link": "https://www.lemonde.fr/politique/article/2026/12/28/la-france-a-l-heure-du-declassement-enquete-sur-un-modele-qui-vacille_6826021_823448.html",
-      "source": "Le Monde Économie",
-      "lang": "fr",
-      "published": "2026-12-28T04:29:39+00:00"
+      "link": "https://www.spiegel.de/wirtschaft/rente-kommissions-chef-warnt-vor-versagen-bei-reformen-a-e5e8ea7a-a4fd-4e4b-ad1d-9466968e6086#ref=rss",
+      "source": "Der Spiegel Wirtschaft",
+      "lang": "de",
+      "published": "2026-12-28T07:01:00+00:00"
     },
     {
-      "title": "لافروف: روسيا لن توافق على وقف إطلاق نار دائم",
-      "title_ar": "لافروف: روسيا لن توافق على وقف إطلاق نار دائم",
-      "summary": "قال لافروف في تصريحات نشرت يوم الاثنين إنه يعتقد أن أوكرانيا تدعو إلى الهدنة الدائمة «لإعادة تنظيم واستعادة» قوتها العسكرية. وأضاف «لن نوافق على ذلك».",
-      "summary_ar": "قال لافروف في تصريحات نشرت يوم الاثنين إنه يعتقد أن أوكرانيا تدعو إلى الهدنة الدائمة «لإعادة تنظيم واستعادة» قوتها العسكرية. وأضاف «لن نوافق على ذلك».",
-      "link": "https://aawsat.com/node/5357581",
-      "source": "Asharq Al-Awsat",
-      "lang": "ar",
-      "published": "2026-12-28T04:19:52+00:00"
-    },
-    {
-      "title": "Présidentielle 2027 : la conversion de Marine Le Pen à la retraite par capitalisation laisse toujours des questions en suspens",
+      "title": "Popularity of Japanese anime and manga surges among British teenagers",
       "title_ar": "",
-      "summary": "Le projet porté par le Rassemblement national pour compléter le régime par répartition inquiète les professionnels du logement et de la formation professionnelle, dont les fonds seront mis à contribution.",
+      "summary": "The genres have gone from niche subculture to mainstream entertainment in recent years, experts say Whether it is the action-packed panels of a super-powered ninja comic or the heated rivalry of cartoon Tokyo baseball players, young people are driving record interest in anime and manga across the UK…",
       "summary_ar": "",
-      "link": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/28/presidentielle-2027-la-conversion-de-marine-le-pen-a-la-retraite-par-capitalisation-laisse-toujours-des-questions-en-suspens_6825988_6205049.html",
-      "source": "Le Monde Économie",
-      "lang": "fr",
-      "published": "2026-12-28T04:00:03+00:00"
+      "link": "https://www.theguardian.com/culture/2026/dec/28/japanese-anime-manga-popularity-surges-british-teenagers",
+      "source": "The Guardian Business",
+      "lang": "en",
+      "published": "2026-12-28T07:00:14+00:00"
+    },
+    {
+      "title": "Deutsche Bahn: Fahren bleibt auch 2027 eine Geduldsprobe",
+      "title_ar": "",
+      "summary": "Den Andrang zu Weihnachten hat die Bahn überraschend gut bewältigt. Trotzdem schwört Bahn-Manager Philipp Nagl die Reisenden auf 24 weitere Monate »Geduldsprobe« ein.",
+      "summary_ar": "",
+      "link": "https://www.spiegel.de/wirtschaft/bahnfahren-bleibt-auch-2027-eine-geduldsprobe-a-35e1bb35-6f10-47fd-805f-0c849d7822b9#ref=rss",
+      "source": "Der Spiegel Wirtschaft",
+      "lang": "de",
+      "published": "2026-12-28T06:46:00+00:00"
+    },
+    {
+      "title": "Arbeitsmarkt: Was sich 2027 für Minijobber ändert",
+      "title_ar": "",
+      "summary": "Ab Januar 2027 ändern sich die Vorschriften für Minijobber. Wichtigster Punkt: Die Verdienstgrenze steigt auf monatlich 633 Euro.",
+      "summary_ar": "",
+      "link": "https://www.spiegel.de/wirtschaft/arbeitsmarkt-was-sich-2027-fuer-minijobber-aendert-a-58e0d27d-c6e6-43c5-9fe6-258b03c4dac7#ref=rss",
+      "source": "Der Spiegel Wirtschaft",
+      "lang": "de",
+      "published": "2026-12-28T06:20:00+00:00"
+    },
+    {
+      "title": "Draught plan: why Scotland’s ‘guest beer’ rule could export cheer to pubs in England and Wales",
+      "title_ar": "",
+      "summary": "Chancellor’s support of clause will mean tied pubs no longer limited to stocking only whatever big pub firms want them to Until last year, the only “craft” beer on tap at The Bonnington pub in Edinburgh, was Brixton, owned by Heineken and brewed more than 300 miles away in London. Pilot IPA, made ju…",
+      "summary_ar": "",
+      "link": "https://www.theguardian.com/business/2026/dec/28/scotland-guest-beer-pub-rule-small-brewers",
+      "source": "The Guardian Business",
+      "lang": "en",
+      "published": "2026-12-28T06:00:14+00:00"
     },
     {
       "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
@@ -62,107 +542,7 @@
       "published": "2026-12-28T03:37:58+00:00"
     },
     {
-      "title": "موازنة إيران بلا نفط... وأولوية للدفاع",
-      "title_ar": "موازنة إيران بلا نفط... وأولوية للدفاع",
-      "summary": "خصصت الحكومة الإيرانية، الأحد، 12.9 في المائة من مشروع موازنتها لتعزيز القدرات الدفاعية، مستبعدة عائدات صادرات النفط الخام، بينما تعهّد الرئيس مسعود بزشكيان.",
-      "summary_ar": "خصصت الحكومة الإيرانية، الأحد، 12.9 في المائة من مشروع موازنتها لتعزيز القدرات الدفاعية، مستبعدة عائدات صادرات النفط الخام، بينما تعهّد الرئيس مسعود بزشكيان.",
-      "link": "https://aawsat.com/node/5357578",
-      "source": "Asharq Al-Awsat",
-      "lang": "ar",
-      "published": "2026-12-28T03:17:46+00:00"
-    },
-    {
-      "title": "الزيدي يعزز قوته بتعيينات عسكرية قيادية",
-      "title_ar": "الزيدي يعزز قوته بتعيينات عسكرية قيادية",
-      "summary": "أجرى العراق تغييرات في قيادتي القوة البحرية والدفاع الجوي، بالتزامن مع رفع مستوى الجاهزية الأمنية والعسكرية إلى أقصى درجاتها، في وقت تتصاعد فيه المواجهة بين.",
-      "summary_ar": "أجرى العراق تغييرات في قيادتي القوة البحرية والدفاع الجوي، بالتزامن مع رفع مستوى الجاهزية الأمنية والعسكرية إلى أقصى درجاتها، في وقت تتصاعد فيه المواجهة بين.",
-      "link": "https://aawsat.com/node/5357577",
-      "source": "Asharq Al-Awsat",
-      "lang": "ar",
-      "published": "2026-12-28T03:14:33+00:00"
-    },
-    {
-      "title": "«حزب الله» يُصعّد ضد الدولة اللبنانية",
-      "title_ar": "«حزب الله» يُصعّد ضد الدولة اللبنانية",
-      "summary": "صعّد «حزب الله» موقفه ضد الدولة اللبنانية، أمس، واتهمها بـ«المراهنة» على إسرائيل للقضاء عليه، معتبراً أنها «شريكة في كل قطرة دم، وتدمير كل بيت، وبقاء الاحتلال»،",
-      "summary_ar": "صعّد «حزب الله» موقفه ضد الدولة اللبنانية، أمس، واتهمها بـ«المراهنة» على إسرائيل للقضاء عليه، معتبراً أنها «شريكة في كل قطرة دم، وتدمير كل بيت، وبقاء الاحتلال»،",
-      "link": "https://aawsat.com/node/5357575",
-      "source": "Asharq Al-Awsat",
-      "lang": "ar",
-      "published": "2026-12-28T02:56:53+00:00"
-    },
-    {
-      "title": "تحركات برية وضربات جوية لإسناد تعز",
-      "title_ar": "تحركات برية وضربات جوية لإسناد تعز",
-      "summary": "صعّد تحالف دعم الشرعية في اليمن من تحذيراته للجماعة الحوثية، بعد اعتراض دفاعاته الجوية وتدمير طائرتين مسيّرتين أُطلقتا باتجاه غرب السعودية، بالتزامن مع تعرض أحد",
-      "summary_ar": "صعّد تحالف دعم الشرعية في اليمن من تحذيراته للجماعة الحوثية، بعد اعتراض دفاعاته الجوية وتدمير طائرتين مسيّرتين أُطلقتا باتجاه غرب السعودية، بالتزامن مع تعرض أحد",
-      "link": "https://aawsat.com/node/5357574",
-      "source": "Asharq Al-Awsat",
-      "lang": "ar",
-      "published": "2026-12-28T02:54:15+00:00"
-    },
-    {
-      "title": "ديوكوفيتش وألكاراس يطاردان «ذهب الرياض»",
-      "title_ar": "ديوكوفيتش وألكاراس يطاردان «ذهب الرياض»",
-      "summary": "يدخل الصربي نوفاك ديوكوفيتش والإسباني كارلوس ألكاراس، اليوم، سباق المنافسة على جائزة مالية قدرها ستة ملايين دولار ومضرب ذهبي، عندما يخوضان مواجهتي الدور نصف.",
-      "summary_ar": "يدخل الصربي نوفاك ديوكوفيتش والإسباني كارلوس ألكاراس، اليوم، سباق المنافسة على جائزة مالية قدرها ستة ملايين دولار ومضرب ذهبي، عندما يخوضان مواجهتي الدور نصف.",
-      "link": "https://aawsat.com/node/5357573",
-      "source": "Asharq Al-Awsat",
-      "lang": "ar",
-      "published": "2026-12-28T02:47:00+00:00"
-    },
-    {
-      "title": "الجيش الإسرائيلي ينفي شن غارات تسببت في حريق كبير قرب بيروت",
-      "title_ar": "الجيش الإسرائيلي ينفي شن غارات تسببت في حريق كبير قرب بيروت",
-      "summary": "وقال بيان للجيش الإسرائيلي نقلته هيئة البث العامة (كان) إنه لم ينفذ هجوما في منطقة بيروت خلال الليل.",
-      "summary_ar": "وقال بيان للجيش الإسرائيلي نقلته هيئة البث العامة (كان) إنه لم ينفذ هجوما في منطقة بيروت خلال الليل.",
-      "link": "https://aawsat.com/node/5357572",
-      "source": "Asharq Al-Awsat",
-      "lang": "ar",
-      "published": "2026-12-28T02:30:11+00:00"
-    },
-    {
-      "title": "هل ينجح الشباب في استرداد نقاطه الـ9 المهدرة خلال أغسطس؟",
-      "title_ar": "هل ينجح الشباب في استرداد نقاطه الـ9 المهدرة خلال أغسطس؟",
-      "summary": "تأتي مواجهة المنافسين الـ4 مجدداً بعد تطور لافت في نتائج الشباب وشكل انتصاره على التعاون بثلاثية نظيفة نقطة تحول في مسيرته",
-      "summary_ar": "تأتي مواجهة المنافسين الـ4 مجدداً بعد تطور لافت في نتائج الشباب وشكل انتصاره على التعاون بثلاثية نظيفة نقطة تحول في مسيرته",
-      "link": "https://aawsat.com/node/5357571",
-      "source": "Asharq Al-Awsat",
-      "lang": "ar",
-      "published": "2026-12-28T02:16:43+00:00"
-    },
-    {
-      "title": "ألكاراس يدشن اليوم مشواره في «بطولة الملوك الستة» بالرياض",
-      "title_ar": "ألكاراس يدشن اليوم مشواره في «بطولة الملوك الستة» بالرياض",
-      "summary": "يتطلع الإسباني كارلوس ألكاراس إلى التتويج بلقب بطولة «سيكس كينغز سلام» الاستعراضية للتنس للمرة الأولى، عندما يشارك في النسخة الثالثة من البطولة التي انطلقت في ا",
-      "summary_ar": "يتطلع الإسباني كارلوس ألكاراس إلى التتويج بلقب بطولة «سيكس كينغز سلام» الاستعراضية للتنس للمرة الأولى، عندما يشارك في النسخة الثالثة من البطولة التي انطلقت في ا",
-      "link": "https://aawsat.com/node/5357569",
-      "source": "Asharq Al-Awsat",
-      "lang": "ar",
-      "published": "2026-12-28T02:15:06+00:00"
-    },
-    {
-      "title": "آيزنكوت يأمر بتشكيل فريق عمل بين الوزارات لمواجهة العنف",
-      "title_ar": "آيزنكوت يأمر بتشكيل فريق عمل بين الوزارات لمواجهة العنف",
-      "summary": "أصدر آيزنكوت «أوامر بتشكيل فريق مشترك بين الوزارات مُكلَّف مكافحة العنف والتحريض على الكراهية» خلال اجتماع عقد تحت إشراف مجلس الأمن القومي.",
-      "summary_ar": "أصدر آيزنكوت «أوامر بتشكيل فريق مشترك بين الوزارات مُكلَّف مكافحة العنف والتحريض على الكراهية» خلال اجتماع عقد تحت إشراف مجلس الأمن القومي.",
-      "link": "https://aawsat.com/node/5357568",
-      "source": "Asharq Al-Awsat",
-      "lang": "ar",
-      "published": "2026-12-28T02:10:30+00:00"
-    },
-    {
-      "title": "Donald Trump juge « extrêmement néfaste et dangereuse » la loi restreignant les exportations de puces informatiques",
-      "title_ar": "",
-      "summary": "Le président américain redoute notamment que ce texte, qu’il ne signera pas mais qu’il laissera « suivre son cours », sans mettre son veto, ne porte « gravement atteinte » aux relations entre Washington et Pékin.",
-      "summary_ar": "",
-      "link": "https://www.lemonde.fr/international/article/2026/12/28/donald-trump-juge-extremement-nefaste-et-dangereuse-la-loi-restreignant-les-exportations-de-puces-informatiques_6825955_3210.html",
-      "source": "Le Monde Économie",
-      "lang": "fr",
-      "published": "2026-12-28T01:08:10+00:00"
-    },
-    {
-      "title": "Klinikreform laut Krankenkassen teuer und praktisch wirkungslos",
+      "title": "Krankenhausreform: Klinikreform laut Krankenkassen teuer und praktisch wirkungslos",
       "title_ar": "",
       "summary": "Die Krankenhausreform soll die Versorgung verbessern – doch die gesetzlichen Krankenkassen sehen ihre Ziele verfehlt. Die Patientenversorgung verbessere sich nicht, die bisherige Umsetzung sei ein »Trauerspiel«.",
       "summary_ar": "",
@@ -170,6 +550,16 @@
       "source": "Der Spiegel Wirtschaft",
       "lang": "de",
       "published": "2026-12-28T00:29:00+00:00"
+    },
+    {
+      "title": "TUC: government cannot solve cost of living crisis ‘by giving workers real-terms pay cuts’",
+      "title_ar": "",
+      "summary": "Andy Burnham must end wage stagnation and ensure workers benefit from economic growth in 2027, union’s general secretary warns Andy Burnham must ensure Britain’s workers benefit from economic growth in 2027, after two lost decades for living standards, the Trades Union Congress (TUC) has warned. TUC…",
+      "summary_ar": "",
+      "link": "https://www.theguardian.com/politics/2026/dec/28/tuc-government-cannot-solve-cost-of-living-crisis-by-giving-workers-real-terms-pay-cuts",
+      "source": "The Guardian Business",
+      "lang": "en",
+      "published": "2026-12-28T00:01:05+00:00"
     },
     {
       "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
@@ -180,46 +570,6 @@
       "source": "TechCrunch",
       "lang": "en",
       "published": "2026-12-27T22:15:00+00:00"
-    },
-    {
-      "title": "Tired of doomscrolling? Try these apps instead",
-      "title_ar": "",
-      "summary": "It's hard to break the cycle of doomscrolling, but there are plenty of apps that can help you spend more time on content that’s engaging and productive.",
-      "summary_ar": "",
-      "link": "https://techcrunch.com/2026/12/27/apps-to-distract-you-from-the-endless-cycle-of-doomscrolling/",
-      "source": "TechCrunch",
-      "lang": "en",
-      "published": "2026-12-27T22:00:00+00:00"
-    },
-    {
-      "title": "Elizabeth Holmes has a new legal team",
-      "title_ar": "",
-      "summary": "Elizabeth Holmes’ longtime law firm says it's withdrawing as the Theranos founder’s legal counsel.",
-      "summary_ar": "",
-      "link": "https://techcrunch.com/2026/12/27/elizabeth-holmes-has-a-new-legal-team/",
-      "source": "TechCrunch",
-      "lang": "en",
-      "published": "2026-12-27T20:46:37+00:00"
-    },
-    {
-      "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
-      "title_ar": "",
-      "summary": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
-      "summary_ar": "",
-      "link": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
-      "source": "TechCrunch",
-      "lang": "en",
-      "published": "2026-12-27T19:32:22+00:00"
-    },
-    {
-      "title": "A Father, a Son and the Stick Shift That Thawed Their Icy Relationship",
-      "title_ar": "",
-      "summary": "The devotion of stick-shift holdouts takes many forms in a country where a tiny fraction of new cars sold have manual transmissions — so few that they are not-so-jokingly called anti-theft devices.",
-      "summary_ar": "",
-      "link": "https://www.nytimes.com/2026/12/26/business/stick-shift-end-days-holdouts.html",
-      "source": "NYT Business",
-      "lang": "en",
-      "published": "2026-12-27T19:20:12+00:00"
     },
     {
       "title": "Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services",
@@ -262,36 +612,6 @@
       "published": "2026-12-27T18:38:12+00:00"
     },
     {
-      "title": "Le BHV, emblématique grand magasin parisien, a fermé ses portes après 170 ans d’histoire",
-      "title_ar": "",
-      "summary": "L’établissement parisien, héritier du Bazar de l’Hôtel de Ville, fondé en 1856 au 52 rue de Rivoli, à Paris, et le BHV Parly 2, situé dans les Yvelines, ont fermé définitivement leurs portes dimanche à 19 heures.",
-      "summary_ar": "",
-      "link": "https://www.lemonde.fr/economie/article/2026/12/27/le-bhv-emblematique-grand-magasin-parisien-a-ferme-ses-portes-apres-170-ans-d-histoire_6825863_3235.html",
-      "source": "Le Monde Économie",
-      "lang": "fr",
-      "published": "2026-12-27T18:09:48+00:00"
-    },
-    {
-      "title": "Emmanuel Macron et la promesse perdue de lutter contre le déterminisme social",
-      "title_ar": "",
-      "summary": "« Macron, histoire d’une révolution manquée » (6/6). Parvenu au pouvoir en 2017 en promettant de mettre fin à « l’assignation à résidence », le chef de l’Etat, qui a souvent opposé la « réussite » et la « rente », s’est retrouvé à gérer les urgences sociales et n’a pas enrayé le creusement des inéga…",
-      "summary_ar": "",
-      "link": "https://www.lemonde.fr/politique/article/2026/12/27/emmanuel-macron-et-la-promesse-perdue-de-lutter-contre-le-determinisme-social_6825900_823448.html",
-      "source": "Le Monde Économie",
-      "lang": "fr",
-      "published": "2026-12-27T18:00:05+00:00"
-    },
-    {
-      "title": "Vodafone says cyberattack affected ‘limited information about some customers’",
-      "title_ar": "",
-      "summary": "Mobile carrier Vodafone announced that a cyberattack on December 22 compromised “limited information about some customers.\"",
-      "summary_ar": "",
-      "link": "https://techcrunch.com/2026/12/27/vodafone-says-cyberattack-affected-limited-information-about-some-customers/",
-      "source": "TechCrunch",
-      "lang": "en",
-      "published": "2026-12-27T17:18:49+00:00"
-    },
-    {
       "title": "Carl Icahn: Großinvestor ist offenbar kein Milliardär mehr",
       "title_ar": "",
       "summary": "Einst stand er Pate für den skrupellosen Börsenspekulanten Gordon Gekko im Hollywoodstreifen »Wall Street«. Inzwischen hat der US-Amerikaner Carl Icahn offenbar den Großteil seines Vermögens verloren.",
@@ -302,26 +622,6 @@
       "published": "2026-12-27T17:02:00+00:00"
     },
     {
-      "title": "Asia-Pacific ends 2026 on high cyber alert",
-      "title_ar": "",
-      "summary": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region.",
-      "summary_ar": "",
-      "link": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
-      "source": "TechCrunch",
-      "lang": "en",
-      "published": "2026-12-27T17:00:00+00:00"
-    },
-    {
-      "title": "How snacks are attempting a healthy makeover with a protein injection",
-      "title_ar": "",
-      "summary": "Some experts worry consumers are paying a heavy premium to meet a need many don’t have There are days you want to eat healthily – and there are days when you want to sit on the sofa, open a packet of something unnaturally coloured whose ingredients you don’t understand, and indulge in an extremely m…",
-      "summary_ar": "",
-      "link": "https://www.theguardian.com/food/2026/dec/27/how-snacks-are-attempting-a-healthy-makeover-with-a-protein-injection",
-      "source": "The Guardian Business",
-      "lang": "en",
-      "published": "2026-12-27T16:20:42+00:00"
-    },
-    {
       "title": "Historic Paris BHV department store closes after 170 years",
       "title_ar": "",
       "summary": "The closure of the famous store, which opened in 1856, follows years of difficulties and recent failed takeover bids.",
@@ -330,146 +630,6 @@
       "source": "BBC Business",
       "lang": "en",
       "published": "2026-12-27T16:09:39+00:00"
-    },
-    {
-      "title": "The 21 top consumer, edtech, and social impact startups from Disrupt Startup Battlefield",
-      "title_ar": "",
-      "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the consumer, edtech, and social impact Startup Battlefield 200 selectees, along with a note on what makes them special.",
-      "summary_ar": "",
-      "link": "https://techcrunch.com/2026/12/27/the-21-top-consumer-edtech-and-social-impact-startups-from-disrupt-startup-battlefield/",
-      "source": "TechCrunch",
-      "lang": "en",
-      "published": "2026-12-27T16:00:00+00:00"
-    },
-    {
-      "title": "Rail passengers urged to avoid Sunday travel across northern England and to Scotland",
-      "title_ar": "",
-      "summary": "Strike action and train crew shortages expected to cause significant disruption, particularly on east coast mainline Rail passengers have been advised to avoid travelling on Sunday across northern England and on routes into Scotland due to significant disruption to some routes. The east coast mainli…",
-      "summary_ar": "",
-      "link": "https://www.theguardian.com/uk-news/2026/dec/27/rail-passengers-avoid-travel-northern-england-scotland",
-      "source": "The Guardian Business",
-      "lang": "en",
-      "published": "2026-12-27T15:28:41+00:00"
-    },
-    {
-      "title": "Vodafone says ‘limited information about some customers’ accessed in cyber-attack",
-      "title_ar": "",
-      "summary": "Telecoms firm is latest UK company to be hit but says fewer than 25,000 customers affected by 22 December breach Cybercriminals stepped up their attacks on major British businesses through the festive period with Vodafone becoming the latest to suffer an attack on its customer records systems. The F…",
-      "summary_ar": "",
-      "link": "https://www.theguardian.com/business/2026/dec/27/vodafone-says-limited-information-about-some-customers-affected-by-cyber-attack",
-      "source": "The Guardian Business",
-      "lang": "en",
-      "published": "2026-12-27T15:18:24+00:00"
-    },
-    {
-      "title": "The 38 top biotech, pharma, health, and wellness startups from Disrupt Startup Battlefield",
-      "title_ar": "",
-      "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the biotech and wellness Startup Battlefield 200 selectees, along with a note on what makes them special.",
-      "summary_ar": "",
-      "link": "https://techcrunch.com/2026/12/27/the-38-top-biotech-pharma-health-and-wellness-startups-from-disrupt-startup-battlefield/",
-      "source": "TechCrunch",
-      "lang": "en",
-      "published": "2026-12-27T15:00:00+00:00"
-    },
-    {
-      "title": "Wirtschaft in Deutschland: Verbände hoffen, Industrie streicht Stellen, Bürger sorgen sich",
-      "title_ar": "",
-      "summary": "Zum Jahreswechsel überwiegt in vielen Wirtschaftsbranchen die Zuversicht, es gibt positive Vorzeichen. Doch die Industrie plant den weiteren Abbau von Stellen, und viele Menschen blicken sorgenvoll auf 2027.",
-      "summary_ar": "",
-      "link": "https://www.spiegel.de/wirtschaft/unternehmen/wirtschaft-in-deutschland-verbaende-hoffen-industrie-streicht-stellen-buerger-sorgen-sich-a-b9237b1a-6740-422e-ada4-9b596c0a27fa#ref=rss",
-      "source": "Der Spiegel Wirtschaft",
-      "lang": "de",
-      "published": "2026-12-27T13:31:00+00:00"
-    },
-    {
-      "title": "The Obscure Federal Program That May Shape the Future of U.S. Science",
-      "title_ar": "",
-      "summary": "X-Labs offers researchers jackpot awards for extremely ambitious ideas. Some scientists welcome an alternative to the status quo, despite the administration’s record.",
-      "summary_ar": "",
-      "link": "https://www.nytimes.com/2026/12/26/science/xlabs-nsf-science-funding.html",
-      "source": "NYT Business",
-      "lang": "en",
-      "published": "2026-12-27T13:25:20+00:00"
-    },
-    {
-      "title": "Boxing Day shopper numbers down almost 10% in UK compared with 2025",
-      "title_ar": "",
-      "summary": "Squeezed budgets and poor weather deterred people at all retail destinations, with high streets down 13% Almost 10% fewer people hit the shops on Boxing Day than last year, as UK household budgets remained stretched and worsening weather deterred consumers from making a dash later in the day. Shoppe…",
-      "summary_ar": "",
-      "link": "https://www.theguardian.com/business/2026/dec/27/fewer-shoppers-uk-high-streets-boxing-day-budgets-weather",
-      "source": "The Guardian Business",
-      "lang": "en",
-      "published": "2026-12-27T13:21:26+00:00"
-    },
-    {
-      "title": "Derrière la croissance de Korean Air, la puissance méconnue du transport aérien sud-coréen",
-      "title_ar": "",
-      "summary": "Depuis le 17 décembre, la compagnie nationale sud-coréenne a absorbé sa compatriote Asiana et est entrée dans le top 20 des compagnies, hors low cost, en nombre de sièges. Elle peut compter sur son hub de Séoul-Incheon, l’un des plus fréquentés au monde.",
-      "summary_ar": "",
-      "link": "https://www.lemonde.fr/economie/article/2026/12/27/derriere-la-croissance-de-korean-air-la-puissance-meconnue-du-transport-aerien-sud-coreen_6825880_3234.html",
-      "source": "Le Monde Économie",
-      "lang": "fr",
-      "published": "2026-12-27T13:00:08+00:00"
-    },
-    {
-      "title": "Burnham vows to speed up efforts to hand frozen Russian assets to Kyiv",
-      "title_ar": "",
-      "summary": "PM says release of £223bn in sovereign funds ‘could be gamechanging for Ukraine’s war effort’ Andy Burnham says he will push harder with European leaders to find a way to give Ukraine access to billions of pounds in frozen Russian assets, stating the funds could help end the war by next Christmas. T…",
-      "summary_ar": "",
-      "link": "https://www.theguardian.com/world/2026/dec/27/andy-burnham-raise-efforts-to-hand-frozen-russian-assets-to-kyiv",
-      "source": "The Guardian Business",
-      "lang": "en",
-      "published": "2026-12-27T12:44:01+00:00"
-    },
-    {
-      "title": "Elektroautos: Hohe Nachfrage 2026 lässt Neuwagen deutlich teurer werden",
-      "title_ar": "",
-      "summary": "2026 gilt als »Jahr des Elektroautos«. Doch bedingt durch die starke Nachfrage ist der Preisabstand zu Verbrennern auf durchschnittlich 3327 Euro gestiegen. Auch die Lieferzeiten sind länger.",
-      "summary_ar": "",
-      "link": "https://www.spiegel.de/wirtschaft/service/elektroautos-hohe-nachfrage-2026-laesst-neuwagen-deutlich-teurer-werden-a-2c21edf4-1afa-4547-a808-e7c574c7a667#ref=rss",
-      "source": "Der Spiegel Wirtschaft",
-      "lang": "de",
-      "published": "2026-12-27T12:22:00+00:00"
-    },
-    {
-      "title": "Five reasons to be cheerful about a UK economy defying the pessimists | Heather Stewart",
-      "title_ar": "",
-      "summary": "Faster growth, stronger rights, lower energy prices, better productivity and poverty alleviation have offset harsh global forces The UK economy was battered by harsh global forces in 2026, from Donald Trump’s war against Iran to yo-yoing bond markets. But it has continued to defy the pessimists and …",
-      "summary_ar": "",
-      "link": "https://www.theguardian.com/business/2026/dec/27/five-reasons-cheerful-about-uk-economy-defying-pessimists",
-      "source": "The Guardian Business",
-      "lang": "en",
-      "published": "2026-12-27T12:00:52+00:00"
-    },
-    {
-      "title": "‘These jobs can’t be done by AI’: UK construction in crisis as sector hit by ageing workforce",
-      "title_ar": "",
-      "summary": "With about a third of workers over 50 and many retiring in next decade, data suggests nearly 1.1m new workers will be needed by 2035 Sam knows he is one of the lucky ones. The 21-year-old from Norfolk has worked in construction since he was 16, picking up qualifications and knowledge from the senior…",
-      "summary_ar": "",
-      "link": "https://www.theguardian.com/business/2026/dec/27/uk-construction-shortage-ageing-workforce",
-      "source": "The Guardian Business",
-      "lang": "en",
-      "published": "2026-12-27T12:00:51+00:00"
-    },
-    {
-      "title": "Deutsche Bahn: Bundesnetzagentur-Chef kritisiert »Chaos« bei Baustellenkommunikation",
-      "title_ar": "",
-      "summary": "Nur 17 Prozent der Baustellen im Fernverkehr kündigt die Bahn rechtzeitig an. Der Chef der Bundesnetzagentur spricht von »Chaos« und verpflichtet den Konzern zu Entschädigungen und einem Zeitplan.",
-      "summary_ar": "",
-      "link": "https://www.spiegel.de/wirtschaft/unternehmen/deutsche-bahn-bundesnetzagentur-chef-kritisiert-chaos-bei-baustellenkommunikation-a-93cd42cc-cbc6-4050-908f-50469f6738cc#ref=rss",
-      "source": "Der Spiegel Wirtschaft",
-      "lang": "de",
-      "published": "2026-12-27T10:46:00+00:00"
-    },
-    {
-      "title": "Plan d’épargne-retraite : les parents d’un enfant handicapé vont être autorisés à débloquer leur épargne",
-      "title_ar": "",
-      "summary": "Le nouveau motif de déblocage anticipé du PER, introduit par une loi votée en juin, entrera en vigueur dès lundi.",
-      "summary_ar": "",
-      "link": "https://www.lemonde.fr/economie/article/2026/12/27/plan-d-epargne-retraite-les-parents-d-un-enfant-handicape-vont-etre-autorises-a-debloquer-leur-epargne_6825867_3234.html",
-      "source": "Le Monde Économie",
-      "lang": "fr",
-      "published": "2026-12-27T10:42:57+00:00"
     },
     {
       "title": "Warm Weather Disrupt Peru’s Potato Harvests, Forcing Restaurants to Ration",
@@ -492,26 +652,6 @@
       "published": "2026-12-27T10:01:21+00:00"
     },
     {
-      "title": "Writers Facing a Shrinking TV Industry Find a New Home: Advertising",
-      "title_ar": "",
-      "summary": "As streaming and consolidation squeeze TV jobs, Hollywood writers turn to brainstorming ads for appliance and app makers.",
-      "summary_ar": "",
-      "link": "https://www.nytimes.com/2026/12/27/business/media/writers-room-shows-advertising.html",
-      "source": "NYT Business",
-      "lang": "en",
-      "published": "2026-12-27T10:00:41+00:00"
-    },
-    {
-      "title": "China: Gewinne der Autohersteller brechen trotz hoher E-Auto-Exporte ein",
-      "title_ar": "",
-      "summary": "Günstige E-Autos aus China sind für deutsche Hersteller eine starke Konkurrenz. Doch aktuelle Zahlen zeigen: Trotz hoher Exporte sind die Gewinne der chinesischen Produzenten abgesackt.",
-      "summary_ar": "",
-      "link": "https://www.spiegel.de/wirtschaft/unternehmen/china-gewinne-der-autohersteller-brechen-trotz-hoher-e-auto-exporte-ein-a-fa484f40-8622-41cb-8cb7-51eb9afc6ffb#ref=rss",
-      "source": "Der Spiegel Wirtschaft",
-      "lang": "de",
-      "published": "2026-12-27T08:30:00+00:00"
-    },
-    {
       "title": "Record rush to court before no-fault evictions ended",
       "title_ar": "",
       "summary": "No-fault evictions were abolished in May but landlords who had served notice had until 31 July to start court proceedings.",
@@ -520,106 +660,6 @@
       "source": "BBC Business",
       "lang": "en",
       "published": "2026-12-27T08:03:38+00:00"
-    },
-    {
-      "title": "Fast track: Eurostar gears up for new future with rival Virgin",
-      "title_ar": "",
-      "summary": "After decades of monopoly, rail firm has been forced to share London depot and is plotting new routes to take on competitors Lined up in a depot in east London are members of Eurostar’s original and newer fleet; more or less the same to the untrained eye, but chalk and cheese to the engineering staf…",
-      "summary_ar": "",
-      "link": "https://www.theguardian.com/business/2026/dec/27/eurostar-virgin-share-london-depot",
-      "source": "The Guardian Business",
-      "lang": "en",
-      "published": "2026-12-27T08:00:45+00:00"
-    },
-    {
-      "title": "Vinyl revival: UK record sales on track to have risen by up to 10% this year",
-      "title_ar": "",
-      "summary": "After almost two decades of growth, records could overtake CDs as biggest-selling physical music format next year This year will mark almost two decades of annual growth in vinyl record sales, matching a streak not seen since official charts were introduced in the mid-1950s and putting it on track t…",
-      "summary_ar": "",
-      "link": "https://www.theguardian.com/music/2026/dec/27/vinyl-revival-uk-record-sales-cds-music-format",
-      "source": "The Guardian Business",
-      "lang": "en",
-      "published": "2026-12-27T08:00:45+00:00"
-    },
-    {
-      "title": "Geldanlage: »Von einer Blase zu sprechen wäre absurd. Die Ausgangslage für ETF-Investoren ist gut«",
-      "title_ar": "",
-      "summary": "Auch wenn die Börsen wackeln: Fondsexperte Gerd Kommer glaubt weiter an ordentliche Renditen. Hier erklärt er außerdem, warum 2027 zum Schnäppchenjahr für Immobilienkäufer werden könnte.",
-      "summary_ar": "",
-      "link": "https://www.spiegel.de/wirtschaft/service/geldanlage-von-einer-blase-zu-sprechen-waere-absurd-die-ausgangslage-fuer-etf-investoren-ist-gut-a-009c9739-c482-420e-899f-203e3237e747#ref=rss",
-      "source": "Der Spiegel Wirtschaft",
-      "lang": "de",
-      "published": "2026-12-27T07:16:00+00:00"
-    },
-    {
-      "title": "UK air traffic control boss: ‘99.9% of the time it doesn’t go wrong’",
-      "title_ar": "",
-      "summary": "Martin Rolfe rules out quitting ahead of the CAA’s new year review into September’s flight chaos The boss of the UK’s main air traffic control service has ruled out resigning ahead of an independent review into its latest system failures landing on ministers’ desks next month. Martin Rolfe, the chie…",
-      "summary_ar": "",
-      "link": "https://www.theguardian.com/world/2026/dec/27/uk-air-traffic-control-nats-bosscalls-to-quit-martin-rolfe-caa",
-      "source": "The Guardian Business",
-      "lang": "en",
-      "published": "2026-12-27T07:00:44+00:00"
-    },
-    {
-      "title": "Krankenkassen halten Linnemanns Sieben-Tage-Garantie für Facharzttermin für unzureichend",
-      "title_ar": "",
-      "summary": "Kassenpatienten sollen schneller an Facharzttermine kommen, Gesundheitsminister Linnemann strebt eine Sieben-Tage-Garantie an. Aus Sicht des GKV-Spitzenverbands reicht das nicht aus.",
-      "summary_ar": "",
-      "link": "https://www.spiegel.de/wirtschaft/krankenkassen-halten-linnemanns-sieben-tage-garantie-fuer-facharzttermin-fuer-unzureichend-a-7ea32a59-fa5a-4b42-b3ab-a86887ba68bd#ref=rss",
-      "source": "Der Spiegel Wirtschaft",
-      "lang": "de",
-      "published": "2026-12-27T06:39:00+00:00"
-    },
-    {
-      "title": "Rente: Rückschlag bei Reformvorhaben – warum die Frührente zum Fluch wird",
-      "title_ar": "",
-      "summary": "Die abschlagsfreie Frührente ist eine Liebe der Deutschen gegen alle Vernunft. Das hat dieses Jahr mehr denn je verdeutlicht. Dabei wollte die schwarz-rote Koalition den Durchbruch schaffen. Beinahe wäre er ihr gelungen.",
-      "summary_ar": "",
-      "link": "https://www.spiegel.de/wirtschaft/rente-rueckschlag-bei-reformvorhaben-warum-die-fruehrente-zum-fluch-wird-a-c42dc8ed-ae43-48ce-93a0-e675db8e433d#ref=rss",
-      "source": "Der Spiegel Wirtschaft",
-      "lang": "de",
-      "published": "2026-12-27T05:40:00+00:00"
-    },
-    {
-      "title": "La rapide montée en puissance de l’industrie du ski chinoise inquiète les acteurs européens du secteur",
-      "title_ar": "",
-      "summary": "Canons à neige, télésièges et skis… En dix ans, la Chine est devenue une industrie exportatrice capable de fournir des équipements à des prix défiant toute concurrence.",
-      "summary_ar": "",
-      "link": "https://www.lemonde.fr/economie/article/2026/12/27/la-rapide-montee-en-puissance-de-l-industrie-du-ski-chinoise-inquiete-les-acteurs-europeens-du-secteur_6825691_3234.html",
-      "source": "Le Monde Économie",
-      "lang": "fr",
-      "published": "2026-12-27T05:27:48+00:00"
-    },
-    {
-      "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
-      "title_ar": "",
-      "summary": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
-      "summary_ar": "",
-      "link": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
-      "source": "TechCrunch",
-      "lang": "en",
-      "published": "2026-12-26T21:30:32+00:00"
-    },
-    {
-      "title": "It’s a tough time for influencers",
-      "title_ar": "",
-      "summary": "There’s been a sharp downturn in the financial prospects for most influencers.",
-      "summary_ar": "",
-      "link": "https://techcrunch.com/2026/12/26/its-a-tough-time-for-influencers/",
-      "source": "TechCrunch",
-      "lang": "en",
-      "published": "2026-12-26T20:56:38+00:00"
-    },
-    {
-      "title": "La reprise du trafic du RER B, interrompu au sud de Paris après un incendie, repoussée à une date indéterminée",
-      "title_ar": "",
-      "summary": "La RATP avait prévenu, mercredi, que le trafic pourrait reprendre au plus tôt le 28 décembre sur cette portion qui compte sept gares actuellement non desservies en train, dans les Hauts-de-Seine et en Essonne.",
-      "summary_ar": "",
-      "link": "https://www.lemonde.fr/economie/article/2026/12/26/la-reprise-du-trafic-du-rer-b-interrompu-au-sud-de-paris-apres-un-incendie-repoussee-a-une-date-indeterminee_6825521_3234.html",
-      "source": "Le Monde Économie",
-      "lang": "fr",
-      "published": "2026-12-26T18:40:51+00:00"
     },
     {
       "title": "Boxing Day sales footfall down 11% year on year",
@@ -632,16 +672,6 @@
       "published": "2026-12-26T18:08:04+00:00"
     },
     {
-      "title": "Do We Really Need All Those Pickleball Courts?",
-      "title_ar": "",
-      "summary": "A major franchiser of pickleball facilities has filed for bankruptcy. Clubs have closed and consolidated across the country. The shakeout comes after a breathless expansion that left some places flooded with courts.",
-      "summary_ar": "",
-      "link": "https://www.nytimes.com/2026/12/26/business/picklr-bankruptcy-pickleball-slows.html",
-      "source": "NYT Business",
-      "lang": "en",
-      "published": "2026-12-26T10:01:08+00:00"
-    },
-    {
       "title": "Keep the labels and sell it straight away - how to make money from unwanted Christmas presents",
       "title_ar": "",
       "summary": "From keeping labels intact to avoiding online scammers, experts share their tips.",
@@ -650,26 +680,6 @@
       "source": "BBC Business",
       "lang": "en",
       "published": "2026-12-26T09:50:53+00:00"
-    },
-    {
-      "title": "Many French Village Bars Are Saying, ‘Last Call.’ Can This One Reopen?",
-      "title_ar": "",
-      "summary": "Nearly 20,000 bars, or “tabacs,” closed in France from 2002 to 2022, depriving communities of social glue. A village in western France is trying to reverse the trend.",
-      "summary_ar": "",
-      "link": "https://www.nytimes.com/2026/12/26/world/europe/france-tabac-bar-closures.html",
-      "source": "NYT Business",
-      "lang": "en",
-      "published": "2026-12-26T05:01:09+00:00"
-    },
-    {
-      "title": "Iranian Drones and U.S. Politics Test the Gulf’s A.I. Ambitions",
-      "title_ar": "",
-      "summary": "The war is forcing the United Arab Emirates and others to defend their emerging A.I. infrastructure. Now the countries face a turn in the politics of access to U.S. tech.",
-      "summary_ar": "",
-      "link": "https://www.nytimes.com/2026/12/25/business/persian-gulf-ai-export-controls.html",
-      "source": "NYT Business",
-      "lang": "en",
-      "published": "2026-12-25T15:34:32+00:00"
     }
   ]
 }
