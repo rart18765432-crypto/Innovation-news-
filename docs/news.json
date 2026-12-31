@@ -1,6 +1,596 @@
 {
-  "updated": "2026-12-30T04:50:40.633503+00:00",
+  "updated": "2026-12-31T04:50:51.173824+00:00",
   "items": [
+    {
+      "title": "Trump signs legislation to ban Chinese cars from US market",
+      "title_ar": "",
+      "summary": "The measure is one of the most significant motor industry actions by Washington in decades.",
+      "summary_ar": "",
+      "link": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "lang": "en",
+      "published": "2026-12-31T04:30:42+00:00"
+    },
+    {
+      "title": "Un an après le tragique incendie de Crans-Montana, la station suisse tente de réparer son image : « Nous n’oublions rien, mais nous ne pouvons pas arrêter de vivre »",
+      "title_ar": "",
+      "summary": "La commune du Valais, meurtrie par l’incendie qui a fait 41 morts et plus d’une centaine de blessés au bar Le Constellation, affronte une chute de son activité hôtelière. Les acteurs locaux cherchent le ton juste pour reconstruire la confiance.",
+      "summary_ar": "",
+      "link": "https://www.lemonde.fr/international/article/2026/12/31/un-an-apres-le-tragique-incendie-de-crans-montana-la-station-suisse-tente-de-reparer-son-image-nous-n-oublions-rien-mais-nous-ne-pouvons-pas-arreter-de-vivre_6826782_3210.html",
+      "source": "Le Monde Économie",
+      "lang": "fr",
+      "published": "2026-12-31T04:30:07+00:00"
+    },
+    {
+      "title": "تشدد «الفيدرالي» يضغط على الذهب... أكبر خسارة سنوية منذ 2013",
+      "title_ar": "تشدد «الفيدرالي» يضغط على الذهب... أكبر خسارة سنوية منذ 2013",
+      "summary": "كشف محضر الاجتماع الأخير للاحتياطي الفيدرالي عن توافق واسع بين صانعي السياسة النقدية على الحاجة إلى مزيد من رفع الفائدة خلال العام المقبل.",
+      "summary_ar": "كشف محضر الاجتماع الأخير للاحتياطي الفيدرالي عن توافق واسع بين صانعي السياسة النقدية على الحاجة إلى مزيد من رفع الفائدة خلال العام المقبل.",
+      "link": "https://aawsat.com/node/5358697",
+      "source": "Asharq Al-Awsat",
+      "lang": "ar",
+      "published": "2026-12-31T03:41:41+00:00"
+    },
+    {
+      "title": "Fed Officials Said Progress on Taming Inflation Had ‘Stalled’",
+      "title_ar": "",
+      "summary": "Minutes from the Federal Reserve’s December meeting showed that some policymakers supported a half-point rate increase to help bring inflation closer to the central bank’s 2 percent target.",
+      "summary_ar": "",
+      "link": "https://www.nytimes.com/2026/12/30/business/economy/inflation-fed-rates.html",
+      "source": "NYT Business",
+      "lang": "en",
+      "published": "2026-12-31T03:30:48+00:00"
+    },
+    {
+      "title": "زعيم كوريا الشمالية يتعهد بتقديم «كل أشكال الدعم الممكنة» لبوتين",
+      "title_ar": "زعيم كوريا الشمالية يتعهد بتقديم «كل أشكال الدعم الممكنة» لبوتين",
+      "summary": "تعهد الزعيم الكوري الشمالي كيم جونغ أون، بتقديم «كل أشكال الدعم الممكنة» للرئيس الروسي فلاديمير بوتين في رسالة بعث بها قبيل حلول العام الجديد.",
+      "summary_ar": "تعهد الزعيم الكوري الشمالي كيم جونغ أون، بتقديم «كل أشكال الدعم الممكنة» للرئيس الروسي فلاديمير بوتين في رسالة بعث بها قبيل حلول العام الجديد.",
+      "link": "https://aawsat.com/node/5358696",
+      "source": "Asharq Al-Awsat",
+      "lang": "ar",
+      "published": "2026-12-31T03:02:52+00:00"
+    },
+    {
+      "title": "A Spy Warning, Trump’s Silence and the Undoing of Nvidia CEO Jensen Huang",
+      "title_ar": "",
+      "summary": "Investigators closed in on the Megaspeed executive Alice Huang, with whom Nvidia’s chief was having an affair, setting a spectacular fallout into motion.",
+      "summary_ar": "",
+      "link": "https://www.nytimes.com/2026/12/30/technology/nvidia-jensen-huang-megaspeed-spy-trump.html",
+      "source": "NYT Business",
+      "lang": "en",
+      "published": "2026-12-31T02:43:03+00:00"
+    },
+    {
+      "title": "ترمب يحظر التحويلات المالية من أميركا أو عبرها إلى الصومال",
+      "title_ar": "ترمب يحظر التحويلات المالية من أميركا أو عبرها إلى الصومال",
+      "summary": "ذكر البيت الأبيض أن الرئيس الأميركي دونالد ترمب أصدر، اليوم، أمراً يحظر التحويلات المالية إلى الصومال من الولايات المتحدة أو عبرها.",
+      "summary_ar": "ذكر البيت الأبيض أن الرئيس الأميركي دونالد ترمب أصدر، اليوم، أمراً يحظر التحويلات المالية إلى الصومال من الولايات المتحدة أو عبرها.",
+      "link": "https://aawsat.com/node/5358694",
+      "source": "Asharq Al-Awsat",
+      "lang": "ar",
+      "published": "2026-12-31T02:37:19+00:00"
+    },
+    {
+      "title": "Australian supermarket giant Woolworths says cyber-attack cost it $647m",
+      "title_ar": "",
+      "summary": "The retailer shut down its website earlier this month after hackers gained access to its systems.",
+      "summary_ar": "",
+      "link": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "lang": "en",
+      "published": "2026-12-31T01:52:39+00:00"
+    },
+    {
+      "title": "Hyundai and Kia to Pay $80 Million Settlement Over Fire-Prone Engines",
+      "title_ar": "",
+      "summary": "A 50-state investigation found that the companies knew of defects, but that they waited for several years before recalling 2.5 million vehicles.",
+      "summary_ar": "",
+      "link": "https://www.nytimes.com/2026/12/30/automobiles/kia-hyundai-settlement-engine-fire-risk.html",
+      "source": "NYT Business",
+      "lang": "en",
+      "published": "2026-12-31T01:42:44+00:00"
+    },
+    {
+      "title": "الدفاعات السعودية تدمر باليستياً أطلقه الحوثيون باتجاه الرياض",
+      "title_ar": "الدفاعات السعودية تدمر باليستياً أطلقه الحوثيون باتجاه الرياض",
+      "summary": "أعلن تحالف دعم الشرعية في اليمن، فجر اليوم (الخميس)، أن الدفاع الجوي اعترض ودمر صاروخ باليستي أطلقته الميليشيا الحوثية باتجاه منطقة الرياض.",
+      "summary_ar": "أعلن تحالف دعم الشرعية في اليمن، فجر اليوم (الخميس)، أن الدفاع الجوي اعترض ودمر صاروخ باليستي أطلقته الميليشيا الحوثية باتجاه منطقة الرياض.",
+      "link": "https://aawsat.com/node/5358692",
+      "source": "Asharq Al-Awsat",
+      "lang": "ar",
+      "published": "2026-12-31T00:33:09+00:00"
+    },
+    {
+      "title": "Luca de Meo, Kering CEO, Apologizes for Saying Clients Were Milked ‘Like Cows’",
+      "title_ar": "",
+      "summary": "Luca de Meo, the head of Kering, the parent company of Gucci, said his comments “went too far,” and a spokeswoman said they had been taken out of context.",
+      "summary_ar": "",
+      "link": "https://www.nytimes.com/2026/12/30/style/luca-de-meo-kering-gucci-customers.html",
+      "source": "NYT Business",
+      "lang": "en",
+      "published": "2026-12-31T00:23:36+00:00"
+    },
+    {
+      "title": "طائرات مسيرة تستهدف فندقاً في مدينة سودانية قرب الحدود مع إثيوبيا",
+      "title_ar": "طائرات مسيرة تستهدف فندقاً في مدينة سودانية قرب الحدود مع إثيوبيا",
+      "summary": "استهدفت طائرات مسيرة فندقاً في مدينة القضارف الواقعة شرق السودان، وفق ما أفاد مصدر أمني الخميس، بعد أيام من إعلان الخرطوم إثيوبيا المجاورة دولة معتدية.",
+      "summary_ar": "استهدفت طائرات مسيرة فندقاً في مدينة القضارف الواقعة شرق السودان، وفق ما أفاد مصدر أمني الخميس، بعد أيام من إعلان الخرطوم إثيوبيا المجاورة دولة معتدية.",
+      "link": "https://aawsat.com/node/5358683",
+      "source": "Asharq Al-Awsat",
+      "lang": "ar",
+      "published": "2026-12-31T00:14:38+00:00"
+    },
+    {
+      "title": "Rising costs and fears of blackouts: Inside the battle to keep Britain's lights on",
+      "title_ar": "",
+      "summary": "Questions are being raised about Britain's energy security and the system's increasing cost.",
+      "summary_ar": "",
+      "link": "https://www.bbc.co.uk/news/articles/cwz0kze7zxjmo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "lang": "en",
+      "published": "2026-12-31T00:07:05+00:00"
+    },
+    {
+      "title": "Millions of workers to gain stronger unfair dismissal rights from Friday",
+      "title_ar": "",
+      "summary": "Continued implementation of Employment Rights Act grants protection to qualifying employees after six months Almost 6 million workers across Great Britain will gain stronger protections against unfair dismissal from Friday. In one of the biggest shake-ups of employment law in a generation, workers w…",
+      "summary_ar": "",
+      "link": "https://www.theguardian.com/law/2026/dec/31/millions-of-workers-to-gain-stronger-unfair-dismissal-rights-from-friday",
+      "source": "The Guardian Business",
+      "lang": "en",
+      "published": "2026-12-31T00:01:34+00:00"
+    },
+    {
+      "title": "الدفاع المدني السعودي يعلن زوال الخطر عن الرياض بعد إطلاق الإنذار المبكر",
+      "title_ar": "الدفاع المدني السعودي يعلن زوال الخطر عن الرياض بعد إطلاق الإنذار المبكر",
+      "summary": "أعلن الدفاع المدني السعودي، فجر اليوم (الخميس)، زوال الخطر عن مدينة الرياض، بعد إطلاق الإنذار عبر المنصة الوطنية للإنذار المبكر في حالات الطوارئ.",
+      "summary_ar": "أعلن الدفاع المدني السعودي، فجر اليوم (الخميس)، زوال الخطر عن مدينة الرياض، بعد إطلاق الإنذار عبر المنصة الوطنية للإنذار المبكر في حالات الطوارئ.",
+      "link": "https://aawsat.com/node/5358670",
+      "source": "Asharq Al-Awsat",
+      "lang": "ar",
+      "published": "2026-12-30T23:39:23+00:00"
+    },
+    {
+      "title": "حارس سانتوس مات محاولاً إنقاذ رضيعه… والتحقيقات تلاحق قائد القارب",
+      "title_ar": "حارس سانتوس مات محاولاً إنقاذ رضيعه… والتحقيقات تلاحق قائد القارب",
+      "summary": "تكشفت تفاصيل مأساوية جديدة في حادثة غرق ديوجينيس فينيسيوس دا سيلفا، حارس مرمى نادي سانتوس البرازيلي، الذي فقد حياته أثناء محاولته إنقاذ ابنه الرضيع.",
+      "summary_ar": "تكشفت تفاصيل مأساوية جديدة في حادثة غرق ديوجينيس فينيسيوس دا سيلفا، حارس مرمى نادي سانتوس البرازيلي، الذي فقد حياته أثناء محاولته إنقاذ ابنه الرضيع.",
+      "link": "https://aawsat.com/node/5358667",
+      "source": "Asharq Al-Awsat",
+      "lang": "ar",
+      "published": "2026-12-30T23:31:45+00:00"
+    },
+    {
+      "title": "أزمة الثقة تهز «فيفا» قبل معركة الرئاسة",
+      "title_ar": "أزمة الثقة تهز «فيفا» قبل معركة الرئاسة",
+      "summary": "يستعد السويسري جياني إنفانتينو، رئيس الاتحاد الدولي لكرة القدم (فيفا)، لخوض معركة انتخابية جديدة في مارس (آذار) 2027.",
+      "summary_ar": "يستعد السويسري جياني إنفانتينو، رئيس الاتحاد الدولي لكرة القدم (فيفا)، لخوض معركة انتخابية جديدة في مارس (آذار) 2027.",
+      "link": "https://aawsat.com/node/5358664",
+      "source": "Asharq Al-Awsat",
+      "lang": "ar",
+      "published": "2026-12-30T23:22:29+00:00"
+    },
+    {
+      "title": "ليفربول يمطر أستون فيلا بخماسية... وتشيلسي يزيد أوجاع إيبسويتش",
+      "title_ar": "ليفربول يمطر أستون فيلا بخماسية... وتشيلسي يزيد أوجاع إيبسويتش",
+      "summary": "حقق فريق ليفربول فوزا مثيرا بنتيجة 5 / 2، على مضيفه أستون فيلا، ضمن منافسات الجولة الثامنة عشرة من الدوري الإنجليزي الممتاز.",
+      "summary_ar": "حقق فريق ليفربول فوزا مثيرا بنتيجة 5 / 2، على مضيفه أستون فيلا، ضمن منافسات الجولة الثامنة عشرة من الدوري الإنجليزي الممتاز.",
+      "link": "https://aawsat.com/node/5358657",
+      "source": "Asharq Al-Awsat",
+      "lang": "ar",
+      "published": "2026-12-30T23:08:32+00:00"
+    },
+    {
+      "title": "هل يعيش «ديربي الرس» سنواته الأخيرة؟",
+      "title_ar": "هل يعيش «ديربي الرس» سنواته الأخيرة؟",
+      "summary": "هل يحتفظ «ديربي الرس» بصفته وهويته بعد انتقال الخلود إلى الرياض؟ وهل يكفي استمرار المواجهات بين الخلود والحزم لبقاء التنافس التاريخي بينهما؟.",
+      "summary_ar": "هل يحتفظ «ديربي الرس» بصفته وهويته بعد انتقال الخلود إلى الرياض؟ وهل يكفي استمرار المواجهات بين الخلود والحزم لبقاء التنافس التاريخي بينهما؟.",
+      "link": "https://aawsat.com/node/5358656",
+      "source": "Asharq Al-Awsat",
+      "lang": "ar",
+      "published": "2026-12-30T23:08:20+00:00"
+    },
+    {
+      "title": "Snap Will Pay $350 Million and Change Snapchat App Over Social Media Addiction Claims",
+      "title_ar": "",
+      "summary": "The company said it would introduce limits on how much time teens could spend on Snapchat as it seeks to fend off more lawsuits.",
+      "summary_ar": "",
+      "link": "https://www.nytimes.com/2026/12/30/technology/snapchat-child-safety-claims-penalties.html",
+      "source": "NYT Business",
+      "lang": "en",
+      "published": "2026-12-30T19:02:34+00:00"
+    },
+    {
+      "title": "Oliver Tree, Michelle DuBarry and Other Key Figures Who Died in 2026",
+      "title_ar": "",
+      "summary": "A video game visionary, a fierce champion of Indigenous storytelling, a musician who reveled in the absurd — here are eight people who died this year and whose stories you should know.",
+      "summary_ar": "",
+      "link": "https://www.nytimes.com/2026/12/30/obituaries/celebrity-notable-deaths.html",
+      "source": "NYT Business",
+      "lang": "en",
+      "published": "2026-12-30T18:51:08+00:00"
+    },
+    {
+      "title": "Is Kalshi stacked against the little guy?",
+      "title_ar": "",
+      "summary": "Kalshi says everyone gets a fair shake, but a Wall Street Journal investigation suggests some players have a big edge.",
+      "summary_ar": "",
+      "link": "https://techcrunch.com/2026/12/30/is-kalshi-stacked-against-the-little-guy/",
+      "source": "TechCrunch",
+      "lang": "en",
+      "published": "2026-12-30T18:49:46+00:00"
+    },
+    {
+      "title": "How Elon Musk Copied Anthropic’s A.I. and Got Caught",
+      "title_ar": "",
+      "summary": "Engineers at Mr. Musk’s SpaceX covertly used Anthropic’s artificial intelligence models to train its Grok chatbot. Anthropic caught on, and access was cut off.",
+      "summary_ar": "",
+      "link": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+      "source": "NYT Business",
+      "lang": "en",
+      "published": "2026-12-30T18:35:09+00:00"
+    },
+    {
+      "title": "A Boom in Weight Loss Drugs Has U.S. Factories Humming",
+      "title_ar": "",
+      "summary": "Blockbuster medications are driving a factory boom in states like North Carolina, even as widely used generics still come from overseas.",
+      "summary_ar": "",
+      "link": "https://www.nytimes.com/2026/12/30/business/economy/america-drug-factories-glp1.html",
+      "source": "NYT Business",
+      "lang": "en",
+      "published": "2026-12-30T18:29:29+00:00"
+    },
+    {
+      "title": "Les bons réflexes à avoir en cas de fuite de données",
+      "title_ar": "",
+      "summary": "« Données personnelles, la grande fuite » (4/9). Impossible d’empêcher les fuites lorsque l’on confie ses données à des administrations ou à des entreprises. Mais quelques réflexes avant et après la fuite sont cependant bénéfiques.",
+      "summary_ar": "",
+      "link": "https://www.lemonde.fr/pixels/article/2026/12/30/les-bons-reflexes-a-avoir-en-cas-de-fuite-de-donnees_6691437_4408997.html",
+      "source": "Le Monde Économie",
+      "lang": "fr",
+      "published": "2026-12-30T18:29:05+00:00"
+    },
+    {
+      "title": "NHS using private ambulance firms to respond to millions of 999 calls",
+      "title_ar": "",
+      "summary": "Exclusive: Politicians, unions and campaigners warn health service is ‘dangerously dependent’ on for-profit providers Why does the NHS use private ambulances? Overstretched NHS ambulance services are so short of crews that they have used private firms to respond to millions of 999 calls, a Guardian …",
+      "summary_ar": "",
+      "link": "https://www.theguardian.com/society/2026/dec/30/nhs-ambulance-services-private-firms-emergency-999-calls",
+      "source": "The Guardian Business",
+      "lang": "en",
+      "published": "2026-12-30T18:08:23+00:00"
+    },
+    {
+      "title": "Can Gucci boss stay on after ‘self-damaging’ comments about customers?",
+      "title_ar": "",
+      "summary": "Leaked video of Luca de Meo calling luxury brand’s top clients ‘crazies’ triggered sell-off of shares in parent company Kering When the French billionaire François-Henri Pinault was looking for a new chief executive to address slumping sales at its star brand Gucci, he turned to a fashion outsider. …",
+      "summary_ar": "",
+      "link": "https://www.theguardian.com/business/2026/dec/30/how-bad-business-will-gucci-boss-comments-be",
+      "source": "The Guardian Business",
+      "lang": "en",
+      "published": "2026-12-30T18:02:05+00:00"
+    },
+    {
+      "title": "La bataille des « personnalités préférées » des Français",
+      "title_ar": "",
+      "summary": "L’institut de sondage IFOP, pionnier depuis 1988, mais aussi l’institut CSA et Ipsos BVA proposent chacun leur propre classement, avec une méthodologie qui laisse place à l’intervention éditoriale des médias qui les commandent.",
+      "summary_ar": "",
+      "link": "https://www.lemonde.fr/economie/article/2026/12/30/presse-la-bataille-des-personnalites-preferees_6826632_3234.html",
+      "source": "Le Monde Économie",
+      "lang": "fr",
+      "published": "2026-12-30T18:00:08+00:00"
+    },
+    {
+      "title": "Gucci battles PR disaster after boss says top customers ‘milked like cows’",
+      "title_ar": "",
+      "summary": "Luca de Meo describes high spenders as ‘crazies’ in leaked video comments that send shares of owner Kering sliding The boss of Gucci is battling to contain a public relations disaster after describing his top customers as “crazies” whom the luxury fashion house has chosen to “milk like cows”. In a l…",
+      "summary_ar": "",
+      "link": "https://www.theguardian.com/business/2026/dec/30/boss-of-gucci-owner-kering-top-customers-milk-like-cows-in-leaked-video",
+      "source": "The Guardian Business",
+      "lang": "en",
+      "published": "2026-12-30T17:57:32+00:00"
+    },
+    {
+      "title": "The worst hacks, breaches, and cyberattacks of 2026",
+      "title_ar": "",
+      "summary": "From the massive DOGE data breach and the compromise of critical infrastructure to the hack of federal agencies, here are the most damaging security incidents and data breaches of 2026.",
+      "summary_ar": "",
+      "link": "https://techcrunch.com/2026/12/30/the-worst-hacks-breaches-and-cyberattacks-of-2026/",
+      "source": "TechCrunch",
+      "lang": "en",
+      "published": "2026-12-30T17:05:00+00:00"
+    },
+    {
+      "title": "Geothermal promises to start reshaping the grid in 2027",
+      "title_ar": "",
+      "summary": "Geothermal power made big strides in the past year, setting it up for a big 2027.",
+      "summary_ar": "",
+      "link": "https://techcrunch.com/2026/12/30/geothermal-promises-to-start-reshaping-the-grid-in-2027/",
+      "source": "TechCrunch",
+      "lang": "en",
+      "published": "2026-12-30T16:45:00+00:00"
+    },
+    {
+      "title": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
+      "title_ar": "",
+      "summary": "Kering told media outlets the comments \"do not reflect the substance or spirit of the discussion\".",
+      "summary_ar": "",
+      "link": "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "lang": "en",
+      "published": "2026-12-30T16:27:31+00:00"
+    },
+    {
+      "title": "Snapchat owner settles child privacy lawsuit for up to $500m and agrees to add safety features",
+      "title_ar": "",
+      "summary": "The funds may be used for crisis and suicide lifelines, youth mental health programs, and youth-focused initiatives Snap agreed on Wednesday to pay up to $500m to settle a lawsuit brought by dozens of states that claimed the social media company violated child privacy laws and was designed to be add…",
+      "summary_ar": "",
+      "link": "https://www.theguardian.com/technology/2026/dec/30/snapchat-child-privacy-lawsuit-settlement",
+      "source": "The Guardian Business",
+      "lang": "en",
+      "published": "2026-12-30T16:26:17+00:00"
+    },
+    {
+      "title": "Cyberattaque d’Isoskèle : la justice ouvre une enquête sur l’attaque ayant touché la filiale de La Poste et prestataire de Canal+",
+      "title_ar": "",
+      "summary": "La brigade de lutte contre la cybercriminalité (BL2C) est chargée depuis le 22 décembre de ces investigations, et la section cybercriminalité du parquet de Paris, après la plainte de Canal+, a joint le 25 décembre les faits concernant le service de télévision payante.",
+      "summary_ar": "",
+      "link": "https://www.lemonde.fr/economie/article/2026/12/30/cyberattaque-d-isoskele-la-justice-ouvre-une-enquete-sur-l-attaque-ayant-touche-la-filiale-de-la-poste-et-prestataire-de-canal_6826614_3234.html",
+      "source": "Le Monde Économie",
+      "lang": "fr",
+      "published": "2026-12-30T16:15:01+00:00"
+    },
+    {
+      "title": "Millions of Britons risk too-high energy bills if they fail to read meters this week",
+      "title_ar": "",
+      "summary": "Experts urge the 4 million-plus households that are on standard tariffs but do not have smart meters to take action Millions of Britons risk paying higher energy bills than they need to in the new year if they do not submit a meter reading before the price cap jumps 26% on Friday. The more than 4 mi…",
+      "summary_ar": "",
+      "link": "https://www.theguardian.com/money/2026/dec/30/millions-risk-too-high-energy-bills-price-cap-rise",
+      "source": "The Guardian Business",
+      "lang": "en",
+      "published": "2026-12-30T16:02:53+00:00"
+    },
+    {
+      "title": "Treating yourself after the holidays? How Oura Ring 5 and RingConn Gen 3 compare",
+      "title_ar": "",
+      "summary": "While both have plenty to offer, there are differences that could make one a better fit than the other for you.",
+      "summary_ar": "",
+      "link": "https://techcrunch.com/2026/12/30/treating-yourself-after-the-holidays-how-oura-ring-5-and-ringconn-gen-3-compare/",
+      "source": "TechCrunch",
+      "lang": "en",
+      "published": "2026-12-30T15:43:18+00:00"
+    },
+    {
+      "title": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
+      "title_ar": "",
+      "summary": "Alexandr Wang apologised for his language and said his comments had been taken \"out of context\".",
+      "summary_ar": "",
+      "link": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "lang": "en",
+      "published": "2026-12-30T15:32:19+00:00"
+    },
+    {
+      "title": "How to get the AI pop-ups in your Google Docs to go away",
+      "title_ar": "",
+      "summary": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away.",
+      "summary_ar": "",
+      "link": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+      "source": "TechCrunch",
+      "lang": "en",
+      "published": "2026-12-30T15:27:00+00:00"
+    },
+    {
+      "title": "The 21 top fintech, proptech, smart cities startups from Disrupt Startup Battlefield",
+      "title_ar": "",
+      "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the 21 fintech, proptech, smart cities Startup Battlefield 200 selectees, along with a note on what makes them special.",
+      "summary_ar": "",
+      "link": "https://techcrunch.com/2026/12/30/the-21-top-fintech-proptech-smart-cities-startups-from-disrupt-startup-battlefield/",
+      "source": "TechCrunch",
+      "lang": "en",
+      "published": "2026-12-30T15:00:00+00:00"
+    },
+    {
+      "title": "BGH: Tesla-Fahrer bekommt nach Unfall kein Extrageld für teureres Modell",
+      "title_ar": "",
+      "summary": "Nach einem unverschuldeten Unfall wollte ein Tesla-Fahrer von der Versicherung ein neues Auto bezahlt bekommen. Sein bisheriges Modell war nicht lieferbar, er orderte ein teureres. Der BGH bremste den Mann nun.",
+      "summary_ar": "",
+      "link": "https://www.spiegel.de/wirtschaft/service/bgh-tesla-fahrer-bekommt-nach-unfall-kein-extra-geld-fuer-teureres-modell-a-2b947498-0abc-4123-91e3-90a10500d76b#ref=rss",
+      "source": "Der Spiegel Wirtschaft",
+      "lang": "de",
+      "published": "2026-12-30T14:52:00+00:00"
+    },
+    {
+      "title": "Luca de Meo, DG de Kering, filmé en traitant ses clients importants de « vaches » à lait, la famille Pinault lui renouvelle sa confiance",
+      "title_ar": "",
+      "summary": "Dans une vidéo d’une réunion interne publiée sur Instagram par un ancien responsable du groupe, le dirigeant italien compare des clients importants du groupe de luxe à des « vaches » à lait et les qualifie de « fous ».",
+      "summary_ar": "",
+      "link": "https://www.lemonde.fr/economie/article/2026/12/30/luca-de-meo-dit-que-kering-trait-comme-des-vaches-certains-de-ses-clients-la-famille-pinault-lui-renouvelle-sa-confiance_6826601_3234.html",
+      "source": "Le Monde Économie",
+      "lang": "fr",
+      "published": "2026-12-30T14:22:34+00:00"
+    },
+    {
+      "title": "Solaranlagen: Noch keine EU-Genehmigung für Förderung ab 2027",
+      "title_ar": "",
+      "summary": "Ab 1. Januar droht beim Kauf einer neuen Solaranlage eine Förderlücke. Grund ist die ausstehende EU-Genehmigung für das neue EEG. Die Grünen machen Wirtschaftsministerin Reiche verantwortlich.",
+      "summary_ar": "",
+      "link": "https://www.spiegel.de/wirtschaft/soziales/solaranlagen-noch-keine-eu-genehmigung-fuer-foerderung-ab-2027-a-739a98eb-7994-4ebc-8ecb-e4f4e379bae7#ref=rss",
+      "source": "Der Spiegel Wirtschaft",
+      "lang": "de",
+      "published": "2026-12-30T14:03:00+00:00"
+    },
+    {
+      "title": "L’Egypte accélère dans les énergies renouvelables, poussée par la succession de crises au Moyen-Orient",
+      "title_ar": "",
+      "summary": "La capacité installée de production d’énergie renouvelable du pays approche les 11 gigawatts en cette fin d’année 2026. L’Egypte dispose d’un potentiel exceptionnel dont les contraintes sont peu à peu levées.",
+      "summary_ar": "",
+      "link": "https://www.lemonde.fr/economie/article/2026/12/30/l-egypte-accelere-dans-les-energies-renouvelables-poussee-par-la-succession-de-crises-au-moyen-orient_6826596_3234.html",
+      "source": "Le Monde Économie",
+      "lang": "fr",
+      "published": "2026-12-30T14:00:03+00:00"
+    },
+    {
+      "title": "Aldi’s takings in run-up to Christmas flatline despite record 65m transactions",
+      "title_ar": "",
+      "summary": "Retailer sold 6.2m bottles of sparkling wine, 30m mince pies, 47m pigs in blankets and 500,000 fresh turkey items Aldi’s festive takings flatlined this December in Great Britain despite making a record number of transactions, as heavy price cuts to draw in budget-conscious shoppers ate into the supe…",
+      "summary_ar": "",
+      "link": "https://www.theguardian.com/business/2026/dec/30/aldi-christmas-earnings-flatline-record-transactions",
+      "source": "The Guardian Business",
+      "lang": "en",
+      "published": "2026-12-30T12:53:11+00:00"
+    },
+    {
+      "title": "Bet365 boss receives £276m in pay and dividends, taking lifetime earnings past £3bn",
+      "title_ar": "",
+      "summary": "Denise Coates’s gambling firm reports record revenue of just above £4bn in year to end of March 2026 Britain’s richest businesswoman, the Bet365 tycoon Denise Coates, has awarded herself £276m in pay and dividends, taking her lifetime earnings from her global online gambling empire beyond £3bn. Bet3…",
+      "summary_ar": "",
+      "link": "https://www.theguardian.com/business/2026/dec/30/bet365-boss-pay-dividends-earnings-denise-coates-gambling",
+      "source": "The Guardian Business",
+      "lang": "en",
+      "published": "2026-12-30T12:18:25+00:00"
+    },
+    {
+      "title": "The Fed, A.I. and Other Big Questions for 2027",
+      "title_ar": "",
+      "summary": "How high will interest rates go? Will artificial intelligence upend the job market and digital security? Here’s what DealBook will be watching.",
+      "summary_ar": "",
+      "link": "https://www.nytimes.com/2026/12/30/business/dealbook/fed-ai-big-questions-2027.html",
+      "source": "NYT Business",
+      "lang": "en",
+      "published": "2026-12-30T12:16:46+00:00"
+    },
+    {
+      "title": "Luca de Meo: Gucci-Konzernchef zieht über seine besten Kunden her",
+      "title_ar": "",
+      "summary": "»Es muss eine Art Pathologie vorliegen«: Was Luca de Meo über die elitären Vorzeigekunden von Gucci sagt, ist nicht schmeichelhaft. Und offenbar geschäftsschädigend.",
+      "summary_ar": "",
+      "link": "https://www.spiegel.de/wirtschaft/luca-de-meo-gucci-konzernchef-zieht-ueber-seine-besten-kunden-her-a-bbacbf14-7315-4498-bcdb-92969fabb47a#ref=rss",
+      "source": "Der Spiegel Wirtschaft",
+      "lang": "de",
+      "published": "2026-12-30T11:52:00+00:00"
+    },
+    {
+      "title": "Forget the corporate ladder: gen Zers are building careers through content creation",
+      "title_ar": "",
+      "summary": "As entry-level jobs become harder to find, young people are using their online followings to attract clients and bypass the traditional career path When Anushka Tyagi, 21, took a gap year after high school, she never got around to sending in her university applications. Instead, she started freelanc…",
+      "summary_ar": "",
+      "link": "https://www.theguardian.com/media/2026/dec/30/gen-z-jobs-influencers-content-creators",
+      "source": "The Guardian Business",
+      "lang": "en",
+      "published": "2026-12-30T11:00:18+00:00"
+    },
+    {
+      "title": "« Les ménages aisés continuent d’accumuler du patrimoine après leur retraite »",
+      "title_ar": "",
+      "summary": "Comment transférer de grands logements aux jeunes ménages ? L’économiste Pierre-Cyrille Hautcœur analyse, dans sa chronique au « Monde », le choix du gouvernement d’autoriser un don de liquidités à hauteur de 100 000 euros sans taxation, une décision favorable aux plus aisés.",
+      "summary_ar": "",
+      "link": "https://www.lemonde.fr/idees/article/2026/12/30/les-menages-aises-continuent-d-accumuler-du-patrimoine-apres-leur-retraite_6826578_3232.html",
+      "source": "Le Monde Économie",
+      "lang": "fr",
+      "published": "2026-12-30T11:00:04+00:00"
+    },
+    {
+      "title": "Google says cutting-edge AI code stolen in Christmas hack",
+      "title_ar": "",
+      "summary": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
+      "summary_ar": "",
+      "link": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "lang": "en",
+      "published": "2026-12-30T10:47:35+00:00"
+    },
+    {
+      "title": "Guillaume Allègre, économiste : « La social-démocratie est moins un compromis qu’une double exigence »",
+      "title_ar": "",
+      "summary": "La contrepartie la plus juste à l’acceptation de l’économie de marché passe par un partage des ressources et des richesses qui donne également leur chance aux moins nantis, rappelle le spécialiste de protection sociale et de fiscalité, dans une tribune au « Monde ».",
+      "summary_ar": "",
+      "link": "https://www.lemonde.fr/idees/article/2026/12/30/guillaume-allegre-economiste-la-social-democratie-est-moins-un-compromis-qu-une-double-exigence_6826575_3232.html",
+      "source": "Le Monde Économie",
+      "lang": "fr",
+      "published": "2026-12-30T10:30:11+00:00"
+    },
+    {
+      "title": "Recyclage textile : le gouvernement fixe un objectif de 165 000 tonnes de vêtements à traiter par an d’ici cinq ans ; le secteur dénonce des buts « disproportionnés »",
+      "title_ar": "",
+      "summary": "Le nouveau cahier des charges prévoit un « objectif de réduction de 35 % », à l’horizon 2031, de la quantité des déchets issus des textiles d’habillement, chaussures et linge de maison « ne faisant pas l’objet d’une collecte séparée par rapport à l’année de référence 2024 ».",
+      "summary_ar": "",
+      "link": "https://www.lemonde.fr/planete/article/2026/12/30/recyclage-textile-le-gouvernement-fixe-un-objectif-de-165-000-tonnes-de-vetements-a-traiter-par-an-d-ici-cinq-ans-le-secteur-denonce-des-buts-disproportionnes_6826572_3244.html",
+      "source": "Le Monde Économie",
+      "lang": "fr",
+      "published": "2026-12-30T10:01:01+00:00"
+    },
+    {
+      "title": "Vermögen: Wie unbekannte US-Millionäre zu ihrem Reichtum kommen",
+      "title_ar": "",
+      "summary": "Multimilliardäre wie Elon Musk mögen superreich und berühmt sein. Doch das Vermögen weitgehend unbekannter US-Millionäre ist zusammengenommen um ein Vielfaches höher. Ihren Reichtum verdanken sie oft vergleichsweise langweiligen Firmen.",
+      "summary_ar": "",
+      "link": "https://www.spiegel.de/wirtschaft/vermoegen-wie-unbekannte-us-millionaere-zu-ihrem-reichtum-kommen-a-6e3c6df9-063a-4399-8acd-5388b359a468#ref=rss",
+      "source": "Der Spiegel Wirtschaft",
+      "lang": "de",
+      "published": "2026-12-30T09:41:00+00:00"
+    },
+    {
+      "title": "« You Can See Everything » : pourquoi Elizabeth Holmes a été reconnue coupable de fraudes avec Theranos",
+      "title_ar": "",
+      "summary": "Le long-métrage de Nathan Fielder et Lance Oppenheim, qui sort au cinéma le 30 décembre en France, entretient le flou sur ce qui pouvait réellement être reproché à la fondatrice de la start-up médicale, en prison depuis 2023. Ses condamnations par la justice ne laissent pourtant aucun doute sur sa c…",
+      "summary_ar": "",
+      "link": "https://www.lemonde.fr/pixels/article/2026/12/30/you-can-see-everything-pourquoi-elizabeth-holmes-a-ete-reconnue-coupable-de-fraudes-avec-theranos_6826568_4408996.html",
+      "source": "Le Monde Économie",
+      "lang": "fr",
+      "published": "2026-12-30T09:00:10+00:00"
+    },
+    {
+      "title": "UK house price growth flatlined in 2026 as Iran war drove up borrowing costs",
+      "title_ar": "",
+      "summary": "Average price of home was £270,693 in December, a drop of 0.4% from month earlier, according to Nationwide House price growth flatlined in 2026, in the weakest performance for the UK housing market since January 2024, as prospective buyers struggled with higher borrowing costs and a squeeze on finan…",
+      "summary_ar": "",
+      "link": "https://www.theguardian.com/business/2026/dec/30/uk-house-price-growth-flatlined-iran-war-borrowing-costs",
+      "source": "The Guardian Business",
+      "lang": "en",
+      "published": "2026-12-30T08:50:31+00:00"
+    },
+    {
+      "title": "Dinosaurier des Jahres: Negativpreis für Energiepolitik der Bundesregierung",
+      "title_ar": "",
+      "summary": "Der Nabu zeichnet die Bundesregierung als »Dinosaurier des Jahres« aus. Neue Gaskraftwerke und Hürden für Wind- und Solarenergie gefährden aus seiner Sicht das Klima. Und das Wirtschaftswachstum.",
+      "summary_ar": "",
+      "link": "https://www.spiegel.de/wirtschaft/soziales/dinosaurier-des-jahres-negativpreis-fuer-energiepolitik-der-bundesregierung-a-34d289d7-3278-42ad-ab65-6ad4599cbef4#ref=rss",
+      "source": "Der Spiegel Wirtschaft",
+      "lang": "de",
+      "published": "2026-12-30T07:04:00+00:00"
+    },
+    {
+      "title": "LNG: Was der Stopp russischer Gasimporte für die EU bedeutet",
+      "title_ar": "",
+      "summary": "Die EU kappt mit dem neuen Jahr alle Gaslieferungen aus Russland. Damit endet eine 80-jährige Beziehung, die Europa erpressbar machte. Doch sehr viel besser wird die Lage nicht.",
+      "summary_ar": "",
+      "link": "https://www.spiegel.de/wirtschaft/lng-aus-russland-was-der-eu-importstopp-fuer-die-gaspreise-bedeutet-a-42b4188e-9ed4-4035-b5c4-f06c6fb5ce94#ref=rss",
+      "source": "Der Spiegel Wirtschaft",
+      "lang": "de",
+      "published": "2026-12-30T06:20:00+00:00"
+    },
+    {
+      "title": "Steuern: Wirtschaftsweiser hält höhere Abgaben für kaum vermeidbar",
+      "title_ar": "",
+      "summary": "Im deutschen Staatshaushalt werden bis 2030 viele Milliarden Euro fehlen. Der Wirtschaftswissenschaftler Achim Truger, der die Regierung berät, rechnet daher mit höheren Einkommen- und Mehrwertsteuern.",
+      "summary_ar": "",
+      "link": "https://www.spiegel.de/wirtschaft/soziales/steuern-wirtschaftsweiser-haelt-hoehere-abgaben-fuer-kaum-vermeidbar-a-3a8d84c5-da7d-47db-87a9-5631ae8e8151#ref=rss",
+      "source": "Der Spiegel Wirtschaft",
+      "lang": "de",
+      "published": "2026-12-30T05:57:00+00:00"
+    },
+    {
+      "title": "Tesla: US-Behörde untersucht Sicherheitsmängel an Türgriffen",
+      "title_ar": "",
+      "summary": "Tesla-Türen können bei einem Stromausfall zur gefährlichen Falle werden. Die US-Verkehrsaufsicht prüft deshalb Sicherheitsmängel. 3,7 Millionen Fahrzeuge sind demnach betroffen.",
+      "summary_ar": "",
+      "link": "https://www.spiegel.de/wirtschaft/service/tesla-us-behoerde-weitet-untersuchung-von-tuerschloessern-aus-a-c6e44d74-bf0e-4ed7-ba72-89f2321ec66f#ref=rss",
+      "source": "Der Spiegel Wirtschaft",
+      "lang": "de",
+      "published": "2026-12-30T05:52:00+00:00"
+    },
     {
       "title": "Nachlass: »In jeder Erbengemeinschaft mit Immobilien schlummert eine Zeitbombe«",
       "title_ar": "",
@@ -22,86 +612,6 @@
       "published": "2026-12-30T04:30:00+00:00"
     },
     {
-      "title": "زلزال بقوة 4.9 درجة يضرب اليابان ولا تحذير من تسونامي",
-      "title_ar": "زلزال بقوة 4.9 درجة يضرب اليابان ولا تحذير من تسونامي",
-      "summary": "ضرب زلزال بقوة 4.9 درجة على مقياس ريختر محافظة أوموري شمال اليابان، صباح اليوم الأربعاء.",
-      "summary_ar": "ضرب زلزال بقوة 4.9 درجة على مقياس ريختر محافظة أوموري شمال اليابان، صباح اليوم الأربعاء.",
-      "link": "https://aawsat.com/node/5358338",
-      "source": "Asharq Al-Awsat",
-      "lang": "ar",
-      "published": "2026-12-30T04:06:05+00:00"
-    },
-    {
-      "title": "ترمب: خطوة تفصلنا عن الحسم مع طهران",
-      "title_ar": "ترمب: خطوة تفصلنا عن الحسم مع طهران",
-      "summary": "قال الرئيس الأميركي دونالد ترمب، أمس، إن بلاده «على بُعد ياردة واحدة» من حسم المواجهة مع إيران، متهماً الديمقراطيين بعرقلة اتفاق قال إن طهران تماطل في إبرامه، و",
-      "summary_ar": "قال الرئيس الأميركي دونالد ترمب، أمس، إن بلاده «على بُعد ياردة واحدة» من حسم المواجهة مع إيران، متهماً الديمقراطيين بعرقلة اتفاق قال إن طهران تماطل في إبرامه، و",
-      "link": "https://aawsat.com/node/5358336",
-      "source": "Asharq Al-Awsat",
-      "lang": "ar",
-      "published": "2026-12-30T03:53:08+00:00"
-    },
-    {
-      "title": "بدر بن فرحان لـ«الشرق الأوسط»: الثقافة ضاعفت مساهمتها في الناتج المحلي",
-      "title_ar": "بدر بن فرحان لـ«الشرق الأوسط»: الثقافة ضاعفت مساهمتها في الناتج المحلي",
-      "summary": "كشف وزير الثقافة السعودي الأمير بدر بن فرحان، في مقابلة مع «الشرق الأوسط»، عن تضاعف مساهمة القطاع الثقافي في الناتج المحلي الإجمالي لتبلغ 1.86 في المائة، بعدما",
-      "summary_ar": "كشف وزير الثقافة السعودي الأمير بدر بن فرحان، في مقابلة مع «الشرق الأوسط»، عن تضاعف مساهمة القطاع الثقافي في الناتج المحلي الإجمالي لتبلغ 1.86 في المائة، بعدما",
-      "link": "https://aawsat.com/node/5358335",
-      "source": "Asharq Al-Awsat",
-      "lang": "ar",
-      "published": "2026-12-30T03:47:31+00:00"
-    },
-    {
-      "title": "Google says cutting-edge AI code stolen in Christmas hack",
-      "title_ar": "",
-      "summary": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
-      "summary_ar": "",
-      "link": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "lang": "en",
-      "published": "2026-12-30T03:43:45+00:00"
-    },
-    {
-      "title": "العراق: «كتائب حزب الله» تؤكد التزامها ببنود وثيقة السيادة المبرمة مع الحكومة",
-      "title_ar": "العراق: «كتائب حزب الله» تؤكد التزامها ببنود وثيقة السيادة المبرمة مع الحكومة",
-      "summary": "أعلن فصيل «كتائب حزب الله» العراقي، فجر اليوم (الأربعاء)، التزامه ببنود وثيقة السيادة المبرمة بين الحكومة العراقية وما تعرف بـ«المقاومة الإسلامية في العراق»",
-      "summary_ar": "أعلن فصيل «كتائب حزب الله» العراقي، فجر اليوم (الأربعاء)، التزامه ببنود وثيقة السيادة المبرمة بين الحكومة العراقية وما تعرف بـ«المقاومة الإسلامية في العراق»",
-      "link": "https://aawsat.com/node/5358333",
-      "source": "Asharq Al-Awsat",
-      "lang": "ar",
-      "published": "2026-12-30T03:26:53+00:00"
-    },
-    {
-      "title": "How We’ll Eat in 2027: Liquid Meals, Smaller Portions, Smiling Waiters",
-      "title_ar": "",
-      "summary": "The food forecast calls for a year of sharper flavors on the plate and a softer, more human touch at restaurants.",
-      "summary_ar": "",
-      "link": "https://www.nytimes.com/2026/12/29/dining/how-well-eat-in-2027-liquid-meals-smaller-portions-smiling-waiters.html",
-      "source": "NYT Business",
-      "lang": "en",
-      "published": "2026-12-30T03:20:30+00:00"
-    },
-    {
-      "title": "الدفاع المدني السعودي يعلن زوال الخطر عن منطقة جازان بعد إطلاق الإنذار المبكر",
-      "title_ar": "الدفاع المدني السعودي يعلن زوال الخطر عن منطقة جازان بعد إطلاق الإنذار المبكر",
-      "summary": "أعلن «الدفاع المدني» السعودي، صباح اليوم (الأربعاء)، زوال الخطر عن منطقة جازان، بعد إطلاق الإنذار عبر المنصة الوطنية للإنذار المبكر في حالات الطوارئ.",
-      "summary_ar": "أعلن «الدفاع المدني» السعودي، صباح اليوم (الأربعاء)، زوال الخطر عن منطقة جازان، بعد إطلاق الإنذار عبر المنصة الوطنية للإنذار المبكر في حالات الطوارئ.",
-      "link": "https://aawsat.com/node/5358331",
-      "source": "Asharq Al-Awsat",
-      "lang": "ar",
-      "published": "2026-12-30T02:28:16+00:00"
-    },
-    {
-      "title": "روسيا تشن هجوماً صاروخياً على كييف عشية هدنة رأس السنة",
-      "title_ar": "روسيا تشن هجوماً صاروخياً على كييف عشية هدنة رأس السنة",
-      "summary": "دوت انفجارات في العاصمة الأوكرانية، صباح اليوم (الأربعاء)، جراء هجوم صاروخي روسي بعد ساعات من تحذير الرئيس فولوديمير زيلينسكي من أن روسيا تخطط لشن هجوم.",
-      "summary_ar": "دوت انفجارات في العاصمة الأوكرانية، صباح اليوم (الأربعاء)، جراء هجوم صاروخي روسي بعد ساعات من تحذير الرئيس فولوديمير زيلينسكي من أن روسيا تخطط لشن هجوم.",
-      "link": "https://aawsat.com/node/5358330",
-      "source": "Asharq Al-Awsat",
-      "lang": "ar",
-      "published": "2026-12-30T02:02:53+00:00"
-    },
-    {
       "title": "India's biggest corporate feuds that went public in 2026",
       "title_ar": "",
       "summary": "Two of India's most respected conglomerates, the Tata and TVS groups, are navigating well-publicised boardroom disputes.",
@@ -112,44 +622,14 @@
       "published": "2026-12-30T01:40:10+00:00"
     },
     {
-      "title": "سيول: 7 مليارات دولار حصيلة كوريا الشمالية من سرقة العملات المشفرة في 2026",
-      "title_ar": "سيول: 7 مليارات دولار حصيلة كوريا الشمالية من سرقة العملات المشفرة في 2026",
-      "summary": "تمكنت كوريا الشمالية من سرقة مبلغ قياسي قدره 7 مليارات دولار من العملات المشفرة عام 2026، عبر استهداف شركات أصول افتراضية خارجية، من بينها منصة «بينانس».",
-      "summary_ar": "تمكنت كوريا الشمالية من سرقة مبلغ قياسي قدره 7 مليارات دولار من العملات المشفرة عام 2026، عبر استهداف شركات أصول افتراضية خارجية، من بينها منصة «بينانس».",
-      "link": "https://aawsat.com/node/5358329",
-      "source": "Asharq Al-Awsat",
-      "lang": "ar",
-      "published": "2026-12-30T01:37:52+00:00"
-    },
-    {
-      "title": "ترمب يشيد بـ«محادثات جيدة للغاية» يجريها روبيو مع كوبا",
-      "title_ar": "ترمب يشيد بـ«محادثات جيدة للغاية» يجريها روبيو مع كوبا",
-      "summary": "أعلن الرئيس الأميركي دونالد ترمب، اليوم، أن وزير خارجيته ماركو روبيو يجري «محادثات جيدة للغاية» مع شخصيات في كوبا.",
-      "summary_ar": "أعلن الرئيس الأميركي دونالد ترمب، اليوم، أن وزير خارجيته ماركو روبيو يجري «محادثات جيدة للغاية» مع شخصيات في كوبا.",
-      "link": "https://aawsat.com/node/5358328",
-      "source": "Asharq Al-Awsat",
-      "lang": "ar",
-      "published": "2026-12-30T01:16:53+00:00"
-    },
-    {
-      "title": "Décès de Paul Jorion, anthropologue et économiste belge qui avait anticipé la crise des subprimes",
+      "title": "The end of the world? Why some experts are worried - and others aren't",
       "title_ar": "",
-      "summary": "Auteur de nombreux essais, Paul Jorion a d’abord enseigné l’anthropologie sociale à Bruxelles et à Cambridge avant de s’intéresser à la finance.",
+      "summary": "2026 saw apocalyptic predictions about the end of the world. What are the real threats?",
       "summary_ar": "",
-      "link": "https://www.lemonde.fr/disparitions/article/2026/12/30/deces-de-paul-jorion-anthropologue-et-economiste-belge-qui-avait-anticipe-la-crise-des-subprimes_6826450_3382.html",
-      "source": "Le Monde Économie",
-      "lang": "fr",
-      "published": "2026-12-30T00:56:50+00:00"
-    },
-    {
-      "title": "Le Brésil, interdit d’exporter sa viande et son miel vers l’Union européenne, envisage des mesures de « réciprocité »",
-      "title_ar": "",
-      "summary": "Brasilia dénonce un traitement discriminatoire de l’UE et menace d’utiliser tous les recours juridiques pour défendre ses exportations agricoles.",
-      "summary_ar": "",
-      "link": "https://www.lemonde.fr/economie/article/2026/12/30/le-bresil-interdit-d-exporter-sa-viande-et-son-miel-vers-l-union-europeenne-envisage-des-mesures-de-reciprocite_6826417_3234.html",
-      "source": "Le Monde Économie",
-      "lang": "fr",
-      "published": "2026-12-30T00:36:25+00:00"
+      "link": "https://www.bbc.co.uk/news/articles/cw300l7240gdo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "lang": "en",
+      "published": "2026-12-30T01:03:49+00:00"
     },
     {
       "title": "HBO’s ‘Harry Potter’ Is a Huge Hit. The J.K. Rowling Boycott Is Not.",
@@ -172,26 +652,6 @@
       "published": "2026-12-30T00:02:26+00:00"
     },
     {
-      "title": "UK population could shrink in 2027 for first time in more than 40 years, says thinktank",
-      "title_ar": "",
-      "summary": "PwC predicts population to rise 47,000 in 2027, the lowest this century, adding to concerns about falling ratio of workers to pensioners Britain could have more pensioners than children next year, with people aged 65 and over set to outnumber the under-18s for the first time in 2027, according to po…",
-      "summary_ar": "",
-      "link": "https://www.theguardian.com/business/2026/dec/29/65s-and-over-projected-to-outnumber-children-uk-next-year-for-first-time",
-      "source": "The Guardian Business",
-      "lang": "en",
-      "published": "2026-12-30T00:00:10+00:00"
-    },
-    {
-      "title": "Preissprung bei Benzin und Diesel um 20 bis 25 Cent pro Liter möglich",
-      "title_ar": "",
-      "summary": "Zum Jahreswechsel dürften Diesel und Benzin deutlich teurer werden. Wer sparen will, sollte spätestens bis zum Mittag des 31. Dezember noch einmal volltanken, rät der Tankstellen-Interessenverband.",
-      "summary_ar": "",
-      "link": "https://www.spiegel.de/wirtschaft/preissprung-bei-benzin-und-diesel-um-20-bis-25-cent-pro-liter-moeglich-a-8ce1a792-3596-468d-a833-ee53b170d3b1#ref=rss",
-      "source": "Der Spiegel Wirtschaft",
-      "lang": "de",
-      "published": "2026-12-29T23:35:00+00:00"
-    },
-    {
       "title": "We dug, we pestered, we published: our favorite scoops of 2026",
       "title_ar": "",
       "summary": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.",
@@ -200,46 +660,6 @@
       "source": "TechCrunch",
       "lang": "en",
       "published": "2026-12-29T23:23:56+00:00"
-    },
-    {
-      "title": "كيم يدين الهجوم الأميركي على كوبا ويعتبره «أخطر أشكال انتهاك السيادة»",
-      "title_ar": "كيم يدين الهجوم الأميركي على كوبا ويعتبره «أخطر أشكال انتهاك السيادة»",
-      "summary": "دان زعيم كوريا الشمالية، كيم جونغ أون، الهجوم الأميركي على كوبا، ووصفه بأنه انتهاك خطير لسيادتها، وفق ما أفادت وسائل الإعلام الرسمية، الأربعاء.",
-      "summary_ar": "دان زعيم كوريا الشمالية، كيم جونغ أون، الهجوم الأميركي على كوبا، ووصفه بأنه انتهاك خطير لسيادتها، وفق ما أفادت وسائل الإعلام الرسمية، الأربعاء.",
-      "link": "https://aawsat.com/node/5358305",
-      "source": "Asharq Al-Awsat",
-      "lang": "ar",
-      "published": "2026-12-29T23:08:58+00:00"
-    },
-    {
-      "title": "«البريمرليغ»: لمصلحة آرسنال... مان سيتي يكتفي بالتعادل مع إيفرتون",
-      "title_ar": "«البريمرليغ»: لمصلحة آرسنال... مان سيتي يكتفي بالتعادل مع إيفرتون",
-      "summary": "اكتفى فريق مانشستر سيتي بالتعادل خارج ملعبه، مع مضيّفه إيفرتون بنتيجة صفر / صفر، ضمن منافسات الجولة الثامنة عشرة من الدوري الإنجليزي الممتاز.",
-      "summary_ar": "اكتفى فريق مانشستر سيتي بالتعادل خارج ملعبه، مع مضيّفه إيفرتون بنتيجة صفر / صفر، ضمن منافسات الجولة الثامنة عشرة من الدوري الإنجليزي الممتاز.",
-      "link": "https://aawsat.com/node/5358300",
-      "source": "Asharq Al-Awsat",
-      "lang": "ar",
-      "published": "2026-12-29T22:37:41+00:00"
-    },
-    {
-      "title": "How Megaspeed Became a Conduit for Nvidia Chips to China",
-      "title_ar": "",
-      "summary": "Internal documents show how the Megaspeed executive Alice Huang, with help from Mr. Huang and others, turned her obscure Singaporean company into a conduit for American A.I. chips to China.",
-      "summary_ar": "",
-      "link": "https://www.nytimes.com/2026/12/29/technology/nvidia-jensen-huang-megaspeed-china-ai-chips.html",
-      "source": "NYT Business",
-      "lang": "en",
-      "published": "2026-12-29T21:30:47+00:00"
-    },
-    {
-      "title": "Rally or Roller Coaster? What Could Make or Break Markets in 2027.",
-      "title_ar": "",
-      "summary": "Wall Street’s forecasts largely failed to anticipate the volatile market run in 2026. Here’s what strategists are saying about the year ahead.",
-      "summary_ar": "",
-      "link": "https://www.nytimes.com/2026/12/29/business/dealbook/wall-street-markets-in-2027.html",
-      "source": "NYT Business",
-      "lang": "en",
-      "published": "2026-12-29T21:20:59+00:00"
     },
     {
       "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
@@ -262,26 +682,6 @@
       "published": "2026-12-29T19:44:30+00:00"
     },
     {
-      "title": "Musk, Zuckerberg, Altman, Amodei to face US congressional hearing on AI",
-      "title_ar": "",
-      "summary": "Hearing comes as Democrats prepare to regulate artificial intelligence amid mounting concerns over its risks Five of the world’s most prominent technology executives, including Elon Musk , Mark Zuckerberg and Sam Altman , will testify before US lawmakers in February as Democrats prepare an ambitious…",
-      "summary_ar": "",
-      "link": "https://www.theguardian.com/us-news/2026/dec/29/congressional-hearing-ai-musk-zuckerberg-altman-amodei",
-      "source": "The Guardian Business",
-      "lang": "en",
-      "published": "2026-12-29T18:11:47+00:00"
-    },
-    {
-      "title": "Cuba Strike Threatens Key U.S. Oil and Gas Shipping Route",
-      "title_ar": "",
-      "summary": "Rising tensions in the waterways around Cuba, which carry a large share of U.S. energy shipments, could increase insurance and freight costs, according to analysts.",
-      "summary_ar": "",
-      "link": "https://www.nytimes.com/2026/12/29/business/trump-cuba-strikes-us-oil-gas-shipping.html",
-      "source": "NYT Business",
-      "lang": "en",
-      "published": "2026-12-29T17:31:00+00:00"
-    },
-    {
       "title": "Discount retailer Poundstretcher on brink of administration",
       "title_ar": "",
       "summary": "The firm now has 10 business days of breathing room from its creditors as efforts continue to find a new owner.",
@@ -292,346 +692,6 @@
       "published": "2026-12-29T16:18:28+00:00"
     },
     {
-      "title": "Why nuclear startups are supersizing their small modular reactors",
-      "title_ar": "",
-      "summary": "Nuclear startups are hoping that small modular reactors will bring costs down, but it is still unclear whether the approach will offer a significant cost advantage over conventional nuclear power plants.",
-      "summary_ar": "",
-      "link": "https://techcrunch.com/2026/12/29/why-nuclear-startups-are-supersizing-their-small-modular-reactors/",
-      "source": "TechCrunch",
-      "lang": "en",
-      "published": "2026-12-29T16:17:00+00:00"
-    },
-    {
-      "title": "Huawei, le géant chinois des télécoms, a mis en vente son usine flambant neuve en Alsace",
-      "title_ar": "",
-      "summary": "Menacé de voir ses équipements télécoms bannis de l’Union européenne, ce fleuron de la tech chinoise, qui ambitionnait de fabriquer des antennes 4G et 5G dans ce vaste complexe de 52 000 mètres carrés, a été contraint de changer son projet.",
-      "summary_ar": "",
-      "link": "https://www.lemonde.fr/economie/article/2026/12/29/huawei-le-geant-chinois-des-telecoms-a-mis-en-vente-son-usine-flambant-neuve-en-alsace_6826280_3234.html",
-      "source": "Le Monde Économie",
-      "lang": "fr",
-      "published": "2026-12-29T16:15:10+00:00"
-    },
-    {
-      "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
-      "title_ar": "",
-      "summary": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments.",
-      "summary_ar": "",
-      "link": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
-      "source": "TechCrunch",
-      "lang": "en",
-      "published": "2026-12-29T16:05:00+00:00"
-    },
-    {
-      "title": "« La capacité des entreprises à traverser les crises dépend aussi de la solidité des relations nouées avec leurs parties prenantes »",
-      "title_ar": "",
-      "summary": "Dans un monde soumis à des chocs répétés, la robustesse des entreprises doit s’appuyer sur « l’économie de la mutualité », soulignent, dans une tribune au « Monde », Patrick Dupoux, président de Quantis, Bruno Roche, fondateur de la plateforme Economics of Mutuality, et Justin Vaïsse, initiateur du …",
-      "summary_ar": "",
-      "link": "https://www.lemonde.fr/idees/article/2026/12/29/la-capacite-des-entreprises-a-traverser-les-crises-depend-aussi-de-la-solidite-des-relations-nouees-avec-leurs-parties-prenantes_6826278_3232.html",
-      "source": "Le Monde Économie",
-      "lang": "fr",
-      "published": "2026-12-29T16:00:08+00:00"
-    },
-    {
-      "title": "The 18 top logistics and industrial startups from Disrupt Startup Battlefield",
-      "title_ar": "",
-      "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the 18 logistics and industrial Startup Battlefield 200 selectees, along with a note on what makes them special.",
-      "summary_ar": "",
-      "link": "https://techcrunch.com/2026/12/29/the-18-top-logistics-and-industrial-startups-from-disrupt-startup-battlefield/",
-      "source": "TechCrunch",
-      "lang": "en",
-      "published": "2026-12-29T16:00:00+00:00"
-    },
-    {
-      "title": "AI will get cheaper to use, and pricier to build, in 2027",
-      "title_ar": "",
-      "summary": "AI investors and founders predict cheaper intelligence, infrastructure consolidation, and pressure on frontier labs’ pricing power in 2027, reshaping how AI companies compete and where investors place their next bets.",
-      "summary_ar": "",
-      "link": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
-      "source": "TechCrunch",
-      "lang": "en",
-      "published": "2026-12-29T15:45:00+00:00"
-    },
-    {
-      "title": "Le surendettement des femmes, reflet de la monoparentalité et de trajectoires professionnelles plus fragiles",
-      "title_ar": "",
-      "summary": "Plus de la moitié des dossiers de surendettement sont déposés par des femmes. Ce déséquilibre est le reflet de situations familiales et professionnelles plus précaires.",
-      "summary_ar": "",
-      "link": "https://www.lemonde.fr/economie/article/2026/12/29/le-surendettement-des-femmes-reflet-de-la-monoparentalite-et-de-trajectoires-professionnelles-plus-fragiles_6826271_3234.html",
-      "source": "Le Monde Économie",
-      "lang": "fr",
-      "published": "2026-12-29T15:15:05+00:00"
-    },
-    {
-      "title": "A Clermont-Ferrand, la politique socioculturelle menée par la droite inquiète l’opposition et le milieu associatif",
-      "title_ar": "",
-      "summary": "Alors que Le Lieu-Dit s’apprête à fermer ses portes le 31 décembre, de nombreuses structures associatives dénoncent des suppressions de subventions jugées arbitraires et des contrôles préalables opérés par le nouveau maire Les Républicains, Julien Bony.",
-      "summary_ar": "",
-      "link": "https://www.lemonde.fr/politique/article/2026/12/29/a-clermont-ferrand-la-politique-socioculturelle-menee-par-la-droite-inquiete-l-opposition-et-le-milieu-associatif_6826269_823448.html",
-      "source": "Le Monde Économie",
-      "lang": "fr",
-      "published": "2026-12-29T15:00:13+00:00"
-    },
-    {
-      "title": "Europe needs cohesion and courage to tackle China’s economic threat and avoid further tilt to right | George Magnus",
-      "title_ar": "",
-      "summary": "Unfair Chinese import competition is undermining European businesses and jobs – and creating malaise in communities The consequences of cheap and often unfair Chinese import competition are undermining European businesses, jobs and communities and contributing to a malaise that has brought the right…",
-      "summary_ar": "",
-      "link": "https://www.theguardian.com/business/2026/dec/29/europe-needs-cohesion-and-courage-to-tackle-chinas-economic-threat-and-avoid-further-tilt-to-right",
-      "source": "The Guardian Business",
-      "lang": "en",
-      "published": "2026-12-29T15:00:02+00:00"
-    },
-    {
-      "title": "The 31 top enterprise, human resources, and recruiting startups from Disrupt Startup Battlefield",
-      "title_ar": "",
-      "summary": "While only one startup is crowned the winner of TechCrunch's annual pitch contest, the rest of the Startup Battlefield 200 contenders are notable too. Here are the 31 top enterprise and HR selectees, along with a note on what makes them special.",
-      "summary_ar": "",
-      "link": "https://techcrunch.com/2026/12/29/the-31-top-enterprise-human-resources-and-recruiting-startups-from-disrupt-startup-battlefield/",
-      "source": "TechCrunch",
-      "lang": "en",
-      "published": "2026-12-29T15:00:00+00:00"
-    },
-    {
-      "title": "Poundstretcher puts administrators on notice, with 3,000 jobs at risk",
-      "title_ar": "",
-      "summary": "Directors of retailer, owned by US private equity firm Fortress, file notice of intention after failing to find buyer Do you work for Poundstretcher? Tell us how you’re affected by the retailer’s uncertain future Poundstretcher says it intends to appoint administrators, putting about 3,000 high stre…",
-      "summary_ar": "",
-      "link": "https://www.theguardian.com/business/2026/dec/29/poundstretcher-puts-administrators-on-notice-with-3000-jobs-at-risk",
-      "source": "The Guardian Business",
-      "lang": "en",
-      "published": "2026-12-29T14:57:05+00:00"
-    },
-    {
-      "title": "Three petrochemical companies produce ‘staggering concentration of toxic pollution’",
-      "title_ar": "",
-      "summary": "Ineos, Dow and BASF accounted for over 80% of toxic chemical pollution from sector’s 10 biggest companies between 2019 and 2023, analysis finds Just three petrochemical companies are responsible for over 80% of the toxic chemical pollution released by 10 of the world’s largest petrochemical companie…",
-      "summary_ar": "",
-      "link": "https://www.theguardian.com/environment/2026/dec/29/petrochemical-companies-toxic-pollution-ineos-dow-basf-analysis",
-      "source": "The Guardian Business",
-      "lang": "en",
-      "published": "2026-12-29T14:37:50+00:00"
-    },
-    {
-      "title": "Künstliche Intelligenz: Wie der Streit um KI von wirtschaftlicher Macht geprägt ist",
-      "title_ar": "",
-      "summary": "In der KI-Welt tobt eine Debatte. Die einen sagen das Ende der Menschheit voraus, die anderen die Befreiung von allen Übeln. Das wahre Motiv beider Lager gerät dabei aus dem Blick: wirtschaftliche Macht.",
-      "summary_ar": "",
-      "link": "https://www.spiegel.de/wirtschaft/kuenstliche-intelligenz-wie-der-streit-um-ki-von-wirtschaftlicher-macht-gepraegt-ist-a-c0e89443-be9f-4a0c-a88c-658aa752ea2a#ref=rss",
-      "source": "Der Spiegel Wirtschaft",
-      "lang": "de",
-      "published": "2026-12-29T14:12:00+00:00"
-    },
-    {
-      "title": "UK electric car charger rollout slows for second year in a row",
-      "title_ar": "",
-      "summary": "Firms focus on most profitable locations amid uncertainty over government’s plans for EV sales targets Britain’s rollout of electric car chargers slowed for the second year in a row in 2026, according to data which has raised concerns over the infrastructure needed to transition away from fossil fue…",
-      "summary_ar": "",
-      "link": "https://www.theguardian.com/environment/2026/dec/29/uk-electric-car-charger-rollout-ev-sales-targets",
-      "source": "The Guardian Business",
-      "lang": "en",
-      "published": "2026-12-29T14:00:53+00:00"
-    },
-    {
-      "title": "« Apple représente aux yeux des marchés la valeur refuge à l’ère de l’IA, qui charrie autant de promesses que d’inquiétudes »",
-      "title_ar": "",
-      "summary": "Se tenant à l’écart des investissements colossaux que l’intelligence artificielle requiert, la firme à la pomme caracole en tête des entreprises de la tech les plus rentables de Wall Street, observe Nicolas Chapuis dans sa chronique au « Monde ».",
-      "summary_ar": "",
-      "link": "https://www.lemonde.fr/idees/article/2026/12/29/apple-represente-aux-yeux-des-marches-la-valeur-refuge-a-l-ere-de-l-ia-qui-charrie-autant-de-promesses-que-d-inquietudes_6826258_3232.html",
-      "source": "Le Monde Économie",
-      "lang": "fr",
-      "published": "2026-12-29T14:00:07+00:00"
-    },
-    {
-      "title": "En Chine, l’effondrement du marché automobile déroute les experts",
-      "title_ar": "",
-      "summary": "Les ventes de véhicules sont au point mort dans le pays, notamment en raison de l’atonie de la consommation. Les constructeurs chinois misent tout sur les exportations qui, elles, explosent.",
-      "summary_ar": "",
-      "link": "https://www.lemonde.fr/economie/article/2026/12/29/en-chine-l-effondrement-du-marche-automobile-deroute-les-experts_6826257_3234.html",
-      "source": "Le Monde Économie",
-      "lang": "fr",
-      "published": "2026-12-29T14:00:03+00:00"
-    },
-    {
-      "title": "Sanjeev Gupta was once seen as steel’s saviour. Now his empire is collapsing",
-      "title_ar": "",
-      "summary": "The once-ebullient businessman is struggling to keep control of his global metals operation as litigation and debts pile up The first steelworks that Sanjeev Gupta bought in the UK was in Newport, south Wales. In 2015, VIPs gathered at a champagne reception at his nearby mansion to celebrate the sta…",
-      "summary_ar": "",
-      "link": "https://www.theguardian.com/business/2026/dec/29/sanjeev-gupta-steel-saviour-empire-collapsing",
-      "source": "The Guardian Business",
-      "lang": "en",
-      "published": "2026-12-29T13:00:54+00:00"
-    },
-    {
-      "title": "Weihnachten bei der Post: Wunschzettel aus 84 Ländern gehen in Erfüllung",
-      "title_ar": "",
-      "summary": "Jedes Jahr trudeln Hunderttausende Briefe in den deutschen Weihnachtspostämtern ein. So auch 2026. Die Post kam aus mindestens 84 verschiedenen Ländern. Auf den Wunschzetteln der Kinder: nicht nur Materielles.",
-      "summary_ar": "",
-      "link": "https://www.spiegel.de/wirtschaft/weihnachtspostaemter-menschen-schicken-ueber-eine-halbe-million-briefe-a-2da9dea6-852c-4d3a-a2d6-3e3f3e69b089#ref=rss",
-      "source": "Der Spiegel Wirtschaft",
-      "lang": "de",
-      "published": "2026-12-29T12:07:00+00:00"
-    },
-    {
-      "title": "Les tarifs des trains Intercités Paris-Clermont et Paris-Toulouse resteront gelés en 2027",
-      "title_ar": "",
-      "summary": "Ces deux lignes, qui transportent 4 millions de personnes par an, continuent d’accumuler les incidents malgré les rénovations annoncées.",
-      "summary_ar": "",
-      "link": "https://www.lemonde.fr/economie/article/2026/12/29/les-tarifs-des-trains-intercites-paris-clermont-et-paris-toulouse-resteront-geles-en-2027_6826250_3234.html",
-      "source": "Le Monde Économie",
-      "lang": "fr",
-      "published": "2026-12-29T12:01:54+00:00"
-    },
-    {
-      "title": "En Côte d’Ivoire, derrière le cacao labellisé, une grande confusion",
-      "title_ar": "",
-      "summary": "Pour compenser la baisse du prix d’achat du cacao, des labels de certification versent des primes aux coopératives qui s’engagent à respecter un cahier des charges social et environnemental. Mais le bénéfice pour les producteurs reste à prouver, tout comme le respect des exigences des labels.",
-      "summary_ar": "",
-      "link": "https://www.lemonde.fr/afrique/article/2026/12/29/en-cote-d-ivoire-derriere-le-cacao-labellise-une-grande-confusion_6826238_3212.html",
-      "source": "Le Monde Économie",
-      "lang": "fr",
-      "published": "2026-12-29T10:41:42+00:00"
-    },
-    {
-      "title": "Great Britain’s grid operator to spend almost £5bn to keep lights on in 2026",
-      "title_ar": "",
-      "summary": "Households face record annual bill to cover firing up gas plants and turning off windfarms to rebalance network The government’s crisis-hit grid operator is poised to spend almost £5bn to keep the lights on this year after paying high-cost gas plants to take the place of renewable energy generation.…",
-      "summary_ar": "",
-      "link": "https://www.theguardian.com/business/2026/dec/29/great-britain-energy-operator-neso-spend-5bn-rebalance-grid",
-      "source": "The Guardian Business",
-      "lang": "en",
-      "published": "2026-12-29T10:36:47+00:00"
-    },
-    {
-      "title": "UK jobs being ‘devoured’ by AI, says boss of recruitment firm Reed",
-      "title_ar": "",
-      "summary": "Company reports near 80% drop in number of graduate jobs advertised on its website over past four years Jobs in the UK are being “devoured” by artificial intelligence as the technology upends the labour market, the boss of Britain’s biggest recruitment company has said. James Reed , the chief execut…",
-      "summary_ar": "",
-      "link": "https://www.theguardian.com/technology/2026/dec/29/uk-jobs-being-devoured-by-ai-says-boss-of-recruitment-firm-reed",
-      "source": "The Guardian Business",
-      "lang": "en",
-      "published": "2026-12-29T10:09:46+00:00"
-    },
-    {
-      "title": "Humanoide Roboter: Wie Rossmann mit einem teuren Testroboter experimentiert",
-      "title_ar": "",
-      "summary": "Die Drogeriemarktkette Rossmann testet die Zukunft der Arbeit: Ein humanoider Roboter soll Menschen unangenehme Arbeiten abnehmen. Bislang stellt er sich dabei erstaunlich tollpatschig an.",
-      "summary_ar": "",
-      "link": "https://www.spiegel.de/wirtschaft/unternehmen/humanoide-roboter-wie-rossmann-mit-einem-teuren-testroboter-experimentiert-a-9cbd9da3-5c4b-4cb3-b73b-9324428b8a81#ref=rss",
-      "source": "Der Spiegel Wirtschaft",
-      "lang": "de",
-      "published": "2026-12-29T09:46:00+00:00"
-    },
-    {
-      "title": "Handelsbilanz: Deutschlands Defizit mit China erreicht Rekordwert",
-      "title_ar": "",
-      "summary": "Das Handelsbilanzdefizit mit China hat sich binnen zehn Jahren fast verdoppelt. Der chinesische Exportrekord ist allerdings nicht nur ein Zeichen der Stärke.",
-      "summary_ar": "",
-      "link": "https://www.spiegel.de/wirtschaft/handelsbilanz-deutschlands-defizit-mit-china-erreicht-rekordwert-a-66e70c2b-1937-415a-b014-13d19ba07899#ref=rss",
-      "source": "Der Spiegel Wirtschaft",
-      "lang": "de",
-      "published": "2026-12-29T09:12:00+00:00"
-    },
-    {
-      "title": "Are banking hubs doing enough to fill the gap left by shuttered bank branches?",
-      "title_ar": "",
-      "summary": "Marie Strickland worked at Lloyds in Ripley for 28 years. Now she helps customers of multiple lenders do their banking from a Cash Access UK hub On an overcast December morning in Ripley, Derbyshire, the longtime bank branch staffer Marie Strickland is helping the steady stream of people filtering i…",
-      "summary_ar": "",
-      "link": "https://www.theguardian.com/business/2026/dec/29/banking-hubs-bank-branch-closures-uk-high-street",
-      "source": "The Guardian Business",
-      "lang": "en",
-      "published": "2026-12-29T09:00:45+00:00"
-    },
-    {
-      "title": "Immobilien-Krise: Wohnungen und Häuser sind überwiegend günstiger",
-      "title_ar": "",
-      "summary": "Höhere Zinsen machen die Finanzierung von Eigentumswohnungen teurer. In den Metropolen und im Osten sind sie trotzdem erschwinglicher als vor einem Jahr.",
-      "summary_ar": "",
-      "link": "https://www.spiegel.de/wirtschaft/wohnungen-und-haeuser-sind-ueberwiegend-guenstiger-a-fdff762c-edf4-46ad-93bf-ea40f27f4a4a#ref=rss",
-      "source": "Der Spiegel Wirtschaft",
-      "lang": "de",
-      "published": "2026-12-29T07:24:00+00:00"
-    },
-    {
-      "title": "Gesundheitsreform: Ärztechef warnt vor Engpässen bei Arztterminen",
-      "title_ar": "",
-      "summary": "Ab Januar greift die Reform, die ausufernde Kosten im Gesundheitswesen begrenzen soll. Patienten dürften sie bei der Terminsuche zu spüren bekommen. KBV-Chef Gassen sieht das aber nicht als Drohung.",
-      "summary_ar": "",
-      "link": "https://www.spiegel.de/wirtschaft/reform-des-gesundheitswesens-aerztechef-warnt-vor-terminknappheiten-a-6577c18c-3c16-4374-8546-983c44a13a3a#ref=rss",
-      "source": "Der Spiegel Wirtschaft",
-      "lang": "de",
-      "published": "2026-12-29T07:20:00+00:00"
-    },
-    {
-      "title": "Apple ist der wertvollste Konzern – deutsche Unternehmen fallen zurück",
-      "title_ar": "",
-      "summary": "Wenn man die Bewertung an den Börsen als Maßstab nimmt, war es kein gutes Jahr für die deutsche Wirtschaft. Im Ranking der wertvollsten Konzerne verlieren heimische Unternehmen deutlich.",
-      "summary_ar": "",
-      "link": "https://www.spiegel.de/wirtschaft/apple-ist-der-wertvollste-konzern-deutsche-unternehmen-fallen-zurueck-a-94ed8451-d362-469a-bf73-9eaf7d19c8e5#ref=rss",
-      "source": "Der Spiegel Wirtschaft",
-      "lang": "de",
-      "published": "2026-12-29T06:25:00+00:00"
-    },
-    {
-      "title": "Kansas City’s Taylor Swift Era Has Been Good for Business",
-      "title_ar": "",
-      "summary": "The pop princess pledged her loyalty to Travis Kelce’s team and vibes. Their love story has created a mini industry for boutiques, hair salons and even a look-alike.",
-      "summary_ar": "",
-      "link": "https://www.nytimes.com/2026/12/28/business/media/taylor-swift-kansas-city.html",
-      "source": "NYT Business",
-      "lang": "en",
-      "published": "2026-12-29T01:09:43+00:00"
-    },
-    {
-      "title": "AI’s gift to workers in 2027 could be more security holes to patch",
-      "title_ar": "",
-      "summary": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
-      "summary_ar": "",
-      "link": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
-      "source": "TechCrunch",
-      "lang": "en",
-      "published": "2026-12-28T22:30:28+00:00"
-    },
-    {
-      "title": "Lutnick’s Department Was Used to Move TikTok Funds to Trump’s Projects",
-      "title_ar": "",
-      "summary": "Democratic senators said the social media giant provided details on a legal settlement that was routed to President Trump’s Washington makeover without congressional approval.",
-      "summary_ar": "",
-      "link": "https://www.nytimes.com/2026/12/28/us/politics/tiktok-settlement-payment.html",
-      "source": "NYT Business",
-      "lang": "en",
-      "published": "2026-12-28T18:52:58+00:00"
-    },
-    {
-      "title": "U.S. Cities Turn to Public Power Amid Outages and Poor Service",
-      "title_ar": "",
-      "summary": "Residents and local leaders in some places are responding to poor service and rising electricity costs by seeking to break up with the investor-owned utilities that serve most Americans.",
-      "summary_ar": "",
-      "link": "https://www.nytimes.com/2026/12/28/business/energy-environment/electric-utilities-local-power.html",
-      "source": "NYT Business",
-      "lang": "en",
-      "published": "2026-12-28T18:18:04+00:00"
-    },
-    {
-      "title": "Big Deals Dominated 2026. Can 2027 Repeat That Success?",
-      "title_ar": "",
-      "summary": "Giant takeovers and I.P.O.s, largely tied to the artificial intelligence boom, helped drive the year in deal-making. But major challenges loom.",
-      "summary_ar": "",
-      "link": "https://www.nytimes.com/2026/12/28/business/dealbook/year-in-deals.html",
-      "source": "NYT Business",
-      "lang": "en",
-      "published": "2026-12-28T12:13:51+00:00"
-    },
-    {
-      "title": "How One Trader Tried to Ride Out the Nvidia Storm",
-      "title_ar": "",
-      "summary": "Retail investors like Daniel Clay have poured into the stock market in recent years. Some have been getting a harsh lesson in the risks that come with that.",
-      "summary_ar": "",
-      "link": "https://www.nytimes.com/2026/12/28/business/nvidia-retail-investors.html",
-      "source": "NYT Business",
-      "lang": "en",
-      "published": "2026-12-28T10:01:52+00:00"
-    },
-    {
       "title": "'I'm not a size 10!' - Your rights to return Christmas presents",
       "title_ar": "",
       "summary": "Consumers have various rights for returns, exchanges or refunds - but shops often go the extra mile at this time of year.",
@@ -640,46 +700,6 @@
       "source": "BBC Business",
       "lang": "en",
       "published": "2026-12-28T09:25:52+00:00"
-    },
-    {
-      "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
-      "title_ar": "",
-      "summary": "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.",
-      "summary_ar": "",
-      "link": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "lang": "en",
-      "published": "2026-12-28T08:29:23+00:00"
-    },
-    {
-      "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
-      "title_ar": "",
-      "summary": "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang.",
-      "summary_ar": "",
-      "link": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "lang": "en",
-      "published": "2026-12-28T03:37:58+00:00"
-    },
-    {
-      "title": "Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services",
-      "title_ar": "",
-      "summary": "Rail authorities have warned of \"severe disruption\" on popular routes in northern England and into Scotland.",
-      "summary_ar": "",
-      "link": "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "lang": "en",
-      "published": "2026-12-27T19:16:26+00:00"
-    },
-    {
-      "title": "Historic Paris BHV department store closes after 170 years",
-      "title_ar": "",
-      "summary": "The closure of the famous store, which opened in 1856, follows years of difficulties and recent failed takeover bids.",
-      "summary_ar": "",
-      "link": "https://www.bbc.co.uk/news/articles/c60rrq5gnxpro?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "lang": "en",
-      "published": "2026-12-27T16:09:39+00:00"
     }
   ]
 }
