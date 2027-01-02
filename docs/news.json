@@ -1,6 +1,406 @@
 {
-  "updated": "2027-01-01T04:54:22.746727+00:00",
+  "updated": "2027-01-02T04:42:07.377916+00:00",
   "items": [
+    {
+      "title": "سعيد جليلي... المفاوض المتشدد الذي عارض التقارب مع الغرب",
+      "title_ar": "سعيد جليلي... المفاوض المتشدد الذي عارض التقارب مع الغرب",
+      "summary": "قُتل سعيد جليلي، ممثل المرشد الإيراني في المجلس الأعلى للأمن القومي مع زوجته ونجله في الضربات الأميركية - الإسرائيلية على إيران.",
+      "summary_ar": "قُتل سعيد جليلي، ممثل المرشد الإيراني في المجلس الأعلى للأمن القومي مع زوجته ونجله في الضربات الأميركية - الإسرائيلية على إيران.",
+      "link": "https://aawsat.com/node/5359367",
+      "source": "Asharq Al-Awsat",
+      "lang": "ar",
+      "published": "2027-01-02T02:38:39+00:00"
+    },
+    {
+      "title": "آيزنكوت: العملية ضد إيران قد تطول",
+      "title_ar": "آيزنكوت: العملية ضد إيران قد تطول",
+      "summary": "قال رئيس الوزراء الإسرائيلي غادي آيزنكوت، السبت، إن العملية المشتركة مع الولايات المتحدة ضد إيران «قد تكون جهداً طويل الأمد، لكننا مصممون».",
+      "summary_ar": "قال رئيس الوزراء الإسرائيلي غادي آيزنكوت، السبت، إن العملية المشتركة مع الولايات المتحدة ضد إيران «قد تكون جهداً طويل الأمد، لكننا مصممون».",
+      "link": "https://aawsat.com/node/5359366",
+      "source": "Asharq Al-Awsat",
+      "lang": "ar",
+      "published": "2027-01-02T01:49:29+00:00"
+    },
+    {
+      "title": "السعودية: تدمير 5 صواريخ باليستية أُطلقت من إيران باتجاه محافظة الخرج",
+      "title_ar": "السعودية: تدمير 5 صواريخ باليستية أُطلقت من إيران باتجاه محافظة الخرج",
+      "summary": "أعلنت وزارة الدفاع السعودية، صباح اليوم (السبت)، اعتراض وتدمير 5 صواريخ باليستية أُطلقت من إيران باتجاه محافظة الخرج.",
+      "summary_ar": "أعلنت وزارة الدفاع السعودية، صباح اليوم (السبت)، اعتراض وتدمير 5 صواريخ باليستية أُطلقت من إيران باتجاه محافظة الخرج.",
+      "link": "https://aawsat.com/node/5359365",
+      "source": "Asharq Al-Awsat",
+      "lang": "ar",
+      "published": "2027-01-02T01:49:08+00:00"
+    },
+    {
+      "title": "اليمن: تحييد مئات الحوثيين بألفَي عملية استهداف",
+      "title_ar": "اليمن: تحييد مئات الحوثيين بألفَي عملية استهداف",
+      "summary": "تخوض القوات الحكومية اليمنية والمقاومة الشعبية مواجهات ضارية مع الجماعة الحوثية في تعز، بالتزامن مع ضربات جوية تستهدف مواقعها ومراكز قيادتها ومنصات إطلاق الصوار",
+      "summary_ar": "تخوض القوات الحكومية اليمنية والمقاومة الشعبية مواجهات ضارية مع الجماعة الحوثية في تعز، بالتزامن مع ضربات جوية تستهدف مواقعها ومراكز قيادتها ومنصات إطلاق الصوار",
+      "link": "https://aawsat.com/node/5359364",
+      "source": "Asharq Al-Awsat",
+      "lang": "ar",
+      "published": "2027-01-02T01:24:12+00:00"
+    },
+    {
+      "title": "للمرة الأولى... قاذفات أميركية تلقي «أم القنابل» على مواقع إيرانية",
+      "title_ar": "للمرة الأولى... قاذفات أميركية تلقي «أم القنابل» على مواقع إيرانية",
+      "summary": "ألقت الولايات المتحدة قنبلة «موآب»، المعروفة بـ«أم القنابل» وأقوى سلاح غير نووي في ترسانتها، على مواقع إيرانية ليل الجمعة - السبت، للمرة الأولى في الحرب.",
+      "summary_ar": "ألقت الولايات المتحدة قنبلة «موآب»، المعروفة بـ«أم القنابل» وأقوى سلاح غير نووي في ترسانتها، على مواقع إيرانية ليل الجمعة - السبت، للمرة الأولى في الحرب.",
+      "link": "https://aawsat.com/node/5359363",
+      "source": "Asharq Al-Awsat",
+      "lang": "ar",
+      "published": "2027-01-02T01:16:20+00:00"
+    },
+    {
+      "title": "هجمات صاروخية معادية من إيران تستهدف الأردن ودولاً خليجية",
+      "title_ar": "هجمات صاروخية معادية من إيران تستهدف الأردن ودولاً خليجية",
+      "summary": "أعلنت الكويت، صباح اليوم (السبت)، تصدي دفاعاتها الجوية «لهجمات صاروخية معادية» من إيران، فيما تلقى السكان تحذيراً عبر الهواتف من «تهديد أمني».",
+      "summary_ar": "أعلنت الكويت، صباح اليوم (السبت)، تصدي دفاعاتها الجوية «لهجمات صاروخية معادية» من إيران، فيما تلقى السكان تحذيراً عبر الهواتف من «تهديد أمني».",
+      "link": "https://aawsat.com/node/5359362",
+      "source": "Asharq Al-Awsat",
+      "lang": "ar",
+      "published": "2027-01-02T01:00:40+00:00"
+    },
+    {
+      "title": "غزة: بداية دامية لـ2027 حصيلتها 19 قتيلاً فلسطينياً",
+      "title_ar": "غزة: بداية دامية لـ2027 حصيلتها 19 قتيلاً فلسطينياً",
+      "summary": "قُتل 19 فلسطينياً في أول يوم من عام 2027، إثر هجمات إسرائيلية استهدفت مناطق عدة في قطاع غزة، وهو العدد الأكبر منذ تولي غادي آيزنكوت الحكم في إسرائيل.",
+      "summary_ar": "قُتل 19 فلسطينياً في أول يوم من عام 2027، إثر هجمات إسرائيلية استهدفت مناطق عدة في قطاع غزة، وهو العدد الأكبر منذ تولي غادي آيزنكوت الحكم في إسرائيل.",
+      "link": "https://aawsat.com/node/5359361",
+      "source": "Asharq Al-Awsat",
+      "lang": "ar",
+      "published": "2027-01-02T00:58:58+00:00"
+    },
+    {
+      "title": "قتلى وجرحى في ضربات استهدفت مقاراً متفرقة لـ«الحشد الشعبي» في العراق",
+      "title_ar": "قتلى وجرحى في ضربات استهدفت مقاراً متفرقة لـ«الحشد الشعبي» في العراق",
+      "summary": "أعلنت القيادة العسكرية العليا في العراق، فجر اليوم (السبت)، تعرض أربع مناطق في البلاد لهجمات.",
+      "summary_ar": "أعلنت القيادة العسكرية العليا في العراق، فجر اليوم (السبت)، تعرض أربع مناطق في البلاد لهجمات.",
+      "link": "https://aawsat.com/node/5359360",
+      "source": "Asharq Al-Awsat",
+      "lang": "ar",
+      "published": "2027-01-02T00:52:51+00:00"
+    },
+    {
+      "title": "مشاركة تاريخية للبيشمركة في «عيد الجيش» العراقي",
+      "title_ar": "مشاركة تاريخية للبيشمركة في «عيد الجيش» العراقي",
+      "summary": "للمرة الأولى في تاريخها، تتجه قوات «البيشمركة» الكردية للمشاركة في الاستعراض العسكري بمناسبة «عيد الجيش» العراقي في 6 يناير (كانون الثاني) الحالي.",
+      "summary_ar": "للمرة الأولى في تاريخها، تتجه قوات «البيشمركة» الكردية للمشاركة في الاستعراض العسكري بمناسبة «عيد الجيش» العراقي في 6 يناير (كانون الثاني) الحالي.",
+      "link": "https://aawsat.com/node/5359359",
+      "source": "Asharq Al-Awsat",
+      "lang": "ar",
+      "published": "2027-01-02T00:51:12+00:00"
+    },
+    {
+      "title": "لبنان: «حزب الله» يصعّد... والجيش يحذّر «المشاغبين»",
+      "title_ar": "لبنان: «حزب الله» يصعّد... والجيش يحذّر «المشاغبين»",
+      "summary": "في وقت شهدت فيه شوارع بيروت مواجهات بين مناصري «حزب الله» والجيش اللبناني، ليلة رأس السنة، عكست مواقف مسؤولي الحزب توجهاً نحو مزيد من التصعيد.وحذّر الجيش.",
+      "summary_ar": "في وقت شهدت فيه شوارع بيروت مواجهات بين مناصري «حزب الله» والجيش اللبناني، ليلة رأس السنة، عكست مواقف مسؤولي الحزب توجهاً نحو مزيد من التصعيد.وحذّر الجيش.",
+      "link": "https://aawsat.com/node/5359358",
+      "source": "Asharq Al-Awsat",
+      "lang": "ar",
+      "published": "2027-01-02T00:40:23+00:00"
+    },
+    {
+      "title": "Movie Ticket Sales Hit a 7-Year High. But the Celebration May Be Brief.",
+      "title_ar": "",
+      "summary": "Superhero sequels, breakout originals and demand for premium screenings lifted North American ticket sales 20 percent in 2026, to $10.6 billion.",
+      "summary_ar": "",
+      "link": "https://www.nytimes.com/2027/01/01/business/media/movie-ticket-sales-surge-2026.html",
+      "source": "NYT Business",
+      "lang": "en",
+      "published": "2027-01-01T21:45:26+00:00"
+    },
+    {
+      "title": "Le trafic du RER B reprend samedi au sud de Paris après deux semaines d’interruption à la suite d’un incendie",
+      "title_ar": "",
+      "summary": "« Après quatorze jours sans train entre Antony et Le Guichet, je vous annonce que la ligne B rouvre samedi matin », avec « un service normal », a déclaré à des journalistes Yann Gérard, directeur du RER B.",
+      "summary_ar": "",
+      "link": "https://www.lemonde.fr/economie/article/2027/01/01/le-trafic-du-rer-b-reprend-samedi-au-sud-de-paris-apres-deux-semaines-d-interruption-a-la-suite-d-un-incendie_6827334_3234.html",
+      "source": "Le Monde Économie",
+      "lang": "fr",
+      "published": "2027-01-01T18:03:57+00:00"
+    },
+    {
+      "title": "How to regain control of your feed if you’re sticking with social media",
+      "title_ar": "",
+      "summary": "Quitting social media is easier said than done. But, if you're tired of your feeds and aren't ready to give up social media altogether, you can take steps to reclaim your feed and make it work for you again.",
+      "summary_ar": "",
+      "link": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
+      "source": "TechCrunch",
+      "lang": "en",
+      "published": "2027-01-01T18:00:00+00:00"
+    },
+    {
+      "title": "SPACs are back, and robot makers are lining up to use them",
+      "title_ar": "",
+      "summary": "Mergers with special purpose acquisition companies were a favored route to the public markets in 2026.",
+      "summary_ar": "",
+      "link": "https://techcrunch.com/2027/01/01/spacs-are-back-and-robot-makers-are-lining-up-to-use-them/",
+      "source": "TechCrunch",
+      "lang": "en",
+      "published": "2027-01-01T17:00:00+00:00"
+    },
+    {
+      "title": "Au Zimbabwe, le pari risqué de la transformation locale de lithium",
+      "title_ar": "",
+      "summary": "L’embargo zimbabwéen sur les exportations de concentré de lithium entre en vigueur le 1ᵉʳ janvier. Alors qu’il est destiné à inciter les industriels à produire du sulfate de lithium, davantage valorisé, ces derniers, pour la plupart, n’en ont pas encore les moyens. Pour éviter l’impasse, l’Etat zimb…",
+      "summary_ar": "",
+      "link": "https://www.lemonde.fr/afrique/article/2027/01/01/au-zimbabwe-le-pari-risque-de-la-transformation-locale-de-lithium_6827319_3212.html",
+      "source": "Le Monde Économie",
+      "lang": "fr",
+      "published": "2027-01-01T15:58:04+00:00"
+    },
+    {
+      "title": "Meta A.I. Chief Apologizes to Colleagues for Comments About A.I. and Human Workers",
+      "title_ar": "",
+      "summary": "At a private retreat this summer, Alexandr Wang had used unsparing terms and a slur in predicting that artificial intelligence would supplant human labor.",
+      "summary_ar": "",
+      "link": "https://www.nytimes.com/2026/12/31/science/meta-ai-chief-apologizes.html",
+      "source": "NYT Business",
+      "lang": "en",
+      "published": "2027-01-01T15:16:44+00:00"
+    },
+    {
+      "title": "‘Sunshine Saturday’: Britons’ holiday plans clouded by Iran war, AI and climate crisis",
+      "title_ar": "",
+      "summary": "Dubai bookings plummet and prices cut for Turkey, Egypt and the Middle East – but almost a quarter of people plan no holiday this year, study finds British holidaymakers will find world events increasingly hard to leave behind this year, industry figures suggest, as the Iran war, the march of AI and…",
+      "summary_ar": "",
+      "link": "https://www.theguardian.com/business/2027/jan/01/sunshine-saturday-britons-holiday-plans-iran-war-ai-prices",
+      "source": "The Guardian Business",
+      "lang": "en",
+      "published": "2027-01-01T15:00:22+00:00"
+    },
+    {
+      "title": "La France à l’heure du déclassement : le procès en impuissance de l’Etat, un « Gulliver enchaîné » sommé d’agir toujours plus",
+      "title_ar": "",
+      "summary": "« La peur du déclassement français » (8/10). L’impuissance de l’action publique s’est imposée dans le débat public jusqu’à devenir l’un des thèmes centraux de la campagne présidentielle de 2027. Mais si le constat fait consensus, encore faut-il interroger la réalité de cette défaillance supposée de …",
+      "summary_ar": "",
+      "link": "https://www.lemonde.fr/politique/article/2027/01/01/la-france-a-l-heure-du-declassement-le-proces-en-impuissance-de-l-etat-un-gulliver-enchaine-somme-d-agir-toujours-plus_6827315_823448.html",
+      "source": "Le Monde Économie",
+      "lang": "fr",
+      "published": "2027-01-01T15:00:07+00:00"
+    },
+    {
+      "title": "BMW und Mercedes: Rückruf von fast 800.000 Autos in China",
+      "title_ar": "",
+      "summary": "Ein potenziell undichter Stecker, ein rissanfälliger Schlauch: Wegen möglicher Sicherheitsmängel müssen die deutschen Premiumhersteller BMW und Mercedes in China Hunderttausende Fahrzeuge in die Werkstätten holen.",
+      "summary_ar": "",
+      "link": "https://www.spiegel.de/wirtschaft/unternehmen/bmw-und-mercedes-rueckruf-von-fast-800-000-autos-in-china-a-738c706c-3382-451f-923a-629d8b605c4d#ref=rss",
+      "source": "Der Spiegel Wirtschaft",
+      "lang": "de",
+      "published": "2027-01-01T14:25:00+00:00"
+    },
+    {
+      "title": "Travailleurs des plateformes : faux départ pour le prélèvement à la source des cotisations sociales qui devait entrer en vigueur au 1ᵉʳ janvier",
+      "title_ar": "",
+      "summary": "Le précompte des cotisations Urssaf, désormais obligatoire pour les milliers de microentrepreneurs travaillant pour des plateformes, vise à lutter contre la fraude et à sécuriser leurs droits sociaux. Uber, Malt, Etsy ou Airbnb ont annoncé qu’elles n’appliqueraient pas la mesure avant juillet.",
+      "summary_ar": "",
+      "link": "https://www.lemonde.fr/economie/article/2027/01/01/travailleurs-des-plateformes-faux-depart-pour-le-prelevement-a-la-source-des-cotisations-sociales-qui-devait-entrer-en-vigueur-au-1-janvier_6827309_3234.html",
+      "source": "Le Monde Économie",
+      "lang": "fr",
+      "published": "2027-01-01T14:00:06+00:00"
+    },
+    {
+      "title": "Want a Federal Tax Credit? You Can Donate to a New Scholarship Group.",
+      "title_ar": "",
+      "summary": "The groups are to distribute money to families to help pay for expenses like tuition and tutoring. But a lawsuit claims that private schools will benefit at the expense of public schools.",
+      "summary_ar": "",
+      "link": "https://www.nytimes.com/2027/01/01/your-money/want-a-federal-tax-credit-you-can-donate-to-a-new-scholarship-group.html",
+      "source": "NYT Business",
+      "lang": "en",
+      "published": "2027-01-01T14:00:05+00:00"
+    },
+    {
+      "title": "Nuclear plant could be built in south Wales without UK government signoff",
+      "title_ar": "",
+      "summary": "Untested area of devolved planning laws in Wales means plans for ‘micro’ plant are under way despite safety concerns A “micro” nuclear energy plant could be built in south Wales without UK government permission under an untested area of devolution law, raising concerns about national oversight. Plan…",
+      "summary_ar": "",
+      "link": "https://www.theguardian.com/environment/2027/jan/01/nuclear-plant-could-be-built-in-south-wales-without-uk-government-signoff",
+      "source": "The Guardian Business",
+      "lang": "en",
+      "published": "2027-01-01T13:00:20+00:00"
+    },
+    {
+      "title": "L’UE bannit le GNL russe, un embargo aux multiples enjeux pour l’Europe et la Russie",
+      "title_ar": "",
+      "summary": "A compter de ce 1ᵉʳ janvier, l’Union européenne arrête d’importer du gaz naturel liquéfié en provenance de Russie. Un embargo qui va entraîner une redistribution complexe des cargaisons russes vers l’Asie et pourrait attiser les tensions sur un marché perturbé par la guerre au Moyen-Orient.",
+      "summary_ar": "",
+      "link": "https://www.lemonde.fr/economie/article/2027/01/01/l-ue-bannit-le-gnl-russe-un-embargo-aux-multiples-enjeux-pour-l-europe-et-la-russie_6826031_3235.html",
+      "source": "Le Monde Économie",
+      "lang": "fr",
+      "published": "2027-01-01T12:30:28+00:00"
+    },
+    {
+      "title": "Benzin und Diesel: Ende des Tankrabatts lässt Preise über Nacht steigen",
+      "title_ar": "",
+      "summary": "Die Preise für Benzin und Diesel sind laut ADAC mit dem Jahreswechsel um etwa 17 Cent pro Liter gestiegen. Der Tankstellen-Interessenverband wirft den Mineralölkonzernen »Abzocke« vor.",
+      "summary_ar": "",
+      "link": "https://www.spiegel.de/wirtschaft/service/spritpreise-ende-des-tankrabatts-laesst-preise-ueber-nacht-steigen-a-fd59b10f-0ce4-44b5-bcd3-2ea014097bd8#ref=rss",
+      "source": "Der Spiegel Wirtschaft",
+      "lang": "de",
+      "published": "2027-01-01T12:28:00+00:00"
+    },
+    {
+      "title": "En 2026, Tesla et les marques chinoises ont profité de la bascule du marché automobile français vers les voitures électriques",
+      "title_ar": "",
+      "summary": "Les voitures électriques représentent désormais près d’un modèle vendu sur deux. Les constructeurs chinois vont accélérer leurs implantations d’usines en Europe en 2027, face aux quotas d’importation sur leurs voitures hybrides.",
+      "summary_ar": "",
+      "link": "https://www.lemonde.fr/economie/article/2027/01/01/en-2026-tesla-et-les-marques-chinoises-ont-profite-de-la-bascule-du-marche-automobile-francais-vers-les-voitures-electriques_6827303_3234.html",
+      "source": "Le Monde Économie",
+      "lang": "fr",
+      "published": "2027-01-01T11:45:00+00:00"
+    },
+    {
+      "title": "Pimlico Plumbers used workaround to avoid classing engineers as workers, tribunal finds",
+      "title_ar": "",
+      "summary": "Judge says in newly emerged ruling that firm sought to avoid liability for rights that would have entitled engineers to sick pay and holiday Hundreds of Pimlico Plumbers engineers may have been deprived of benefits such as holiday and sickness pay for years after the supreme court confirmed they wer…",
+      "summary_ar": "",
+      "link": "https://www.theguardian.com/law/2027/jan/01/pimlico-plumbers-mischief-avoid-classing-engineers-as-workers-supreme-court-rules",
+      "source": "The Guardian Business",
+      "lang": "en",
+      "published": "2027-01-01T11:00:17+00:00"
+    },
+    {
+      "title": "Energy bills rise for millions as price cap jumps by 26%",
+      "title_ar": "",
+      "summary": "Gas and electricity costs rise as the weather turns colder but 20 million homes will get a £100 payment.",
+      "summary_ar": "",
+      "link": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "lang": "en",
+      "published": "2027-01-01T10:43:50+00:00"
+    },
+    {
+      "title": "China droht mit »entschlossenen Gegenmaßnahmen« nach Bann vom US-Automarkt",
+      "title_ar": "",
+      "summary": "Mit seiner Unterschrift hat US-Präsident Donald Trump dafür gesorgt, dass ab heute keine chinesischen Autos mehr in den USA verkauft werden dürfen. Aus Peking kommt Kritik, aber vorerst keine Vergeltung.",
+      "summary_ar": "",
+      "link": "https://www.spiegel.de/wirtschaft/china-handelsministerium-droht-mit-entschlossenen-gegenmassnahmen-nach-bann-vom-us-automarkt-a-dd73496c-5e21-407a-a7b0-d7c834534289#ref=rss",
+      "source": "Der Spiegel Wirtschaft",
+      "lang": "de",
+      "published": "2027-01-01T10:40:00+00:00"
+    },
+    {
+      "title": "Tempête Eric : des trains à l’arrêt dans plusieurs régions, dont l’Ile-de-France, où des RER et des Transiliens ne circuleront pas",
+      "title_ar": "",
+      "summary": "En Normandie et en Bretagne, la circulation des trains est totalement suspendue vendredi matin.",
+      "summary_ar": "",
+      "link": "https://www.lemonde.fr/planete/article/2027/01/01/tempete-eric-des-trains-a-l-arret-dans-plusieurs-regions-dont-l-ile-de-france-ou-des-rer-et-des-transiliens-ne-circuleront-pas_6826983_3245.html",
+      "source": "Le Monde Économie",
+      "lang": "fr",
+      "published": "2027-01-01T10:03:40+00:00"
+    },
+    {
+      "title": "Trump’s Ban on Payments to Somalia May Backfire",
+      "title_ar": "",
+      "summary": "Squelching legal channels only drives money transfers underground, potentially strengthening terrorist groups rather than weakening them, aid experts say.",
+      "summary_ar": "",
+      "link": "https://www.nytimes.com/2027/01/01/business/economy/somalia-trump-remittances-ban.html",
+      "source": "NYT Business",
+      "lang": "en",
+      "published": "2027-01-01T10:02:02+00:00"
+    },
+    {
+      "title": "The Coming Collision Between Congress’s Wish List and Social Security",
+      "title_ar": "",
+      "summary": "Incoming Democrats have lots of ambitious ideas for expanding health care. Enacting them will be tough without squeezing the elderly.",
+      "summary_ar": "",
+      "link": "https://www.nytimes.com/2027/01/01/business/congress-social-security-benefits.html",
+      "source": "NYT Business",
+      "lang": "en",
+      "published": "2027-01-01T10:00:45+00:00"
+    },
+    {
+      "title": "Subsidiary of veterinary group ‘unlawfully’ collected direct debits from pet owners, legal filings set out",
+      "title_ar": "",
+      "summary": "Court disclosures made as part of long-running dispute between vet brand and payment processing startup it had acquired A subsidiary of the UK’s largest veterinary group, which is reportedly considering a multibillion-pound London stock market flotation, “unlawfully” collected direct debits from tho…",
+      "summary_ar": "",
+      "link": "https://www.theguardian.com/business/2027/jan/01/subsidiary-of-veterinary-group-unlawfully-collected-direct-debits-from-pet-owners-legal-filings-set-out",
+      "source": "The Guardian Business",
+      "lang": "en",
+      "published": "2027-01-01T09:00:15+00:00"
+    },
+    {
+      "title": "Wirtschaft fordert Jahr der Reformen von Bundesregierung",
+      "title_ar": "",
+      "summary": "An gleich mehreren Großprojekten scheiterte die Bundesregierung im vergangenen Jahr, nun wächst der Druck: Mehrere Wirtschaftsverbände wollen Ergebnisse sehen, so schnell wie möglich.",
+      "summary_ar": "",
+      "link": "https://www.spiegel.de/wirtschaft/wirtschaft-fordert-jahr-der-reformen-von-merz-regierung-a-9aa410d3-605a-42cc-92a1-94edf269aea6#ref=rss",
+      "source": "Der Spiegel Wirtschaft",
+      "lang": "de",
+      "published": "2027-01-01T08:43:00+00:00"
+    },
+    {
+      "title": "‘I’ve completely stopped using the oven’: how British households cope with ever-higher energy bills",
+      "title_ar": "",
+      "summary": "Even before the 26% Ofgem price cap rise some people were finding normal activities such as cooking and putting on the heating out of reach Record numbers sought help with energy debt in 2026 Energy bills shock and savings tax changes: the key dates for British households Energy bills for millions o…",
+      "summary_ar": "",
+      "link": "https://www.theguardian.com/money/2027/jan/01/how-readers-cope-with-ever-higher-energy-bills",
+      "source": "The Guardian Business",
+      "lang": "en",
+      "published": "2027-01-01T08:00:14+00:00"
+    },
+    {
+      "title": "Ce qui change le 1ᵉʳ janvier pour votre budget : gel des APL, hausse du prix du gaz et du passe Navigo, nouvelles règles du cumul emploi-retraite...",
+      "title_ar": "",
+      "summary": "La définition des impayés de loyer se durcit, une cellule de régularisation fiscale est ouverte par Bercy et certains soins médicaux seront moins remboursés.",
+      "summary_ar": "",
+      "link": "https://www.lemonde.fr/argent/article/2027/01/01/ce-qui-change-le-1-janvier-pour-votre-budget-gel-des-apl-hausse-du-prix-du-gaz-et-du-passe-navigo-nouvelles-regles-du-cumul-emploi-retraite_6826996_1657008.html",
+      "source": "Le Monde Économie",
+      "lang": "fr",
+      "published": "2027-01-01T07:18:57+00:00"
+    },
+    {
+      "title": "EVs cause electricity use in Great Britain to climb for third year in a row",
+      "title_ar": "",
+      "summary": "Growing appetite for AI and air conditioning also behind rising power consumption, says Carbon Brief Decades of falling electricity use have come to an end in Great Britain after the growing popularity of electric vehicles caused power consumption to climb in 2026 for the third year in a row. Consum…",
+      "summary_ar": "",
+      "link": "https://www.theguardian.com/business/2027/jan/01/evs-electricity-use-great-britain-ai-air-conditioning",
+      "source": "The Guardian Business",
+      "lang": "en",
+      "published": "2027-01-01T06:00:13+00:00"
+    },
+    {
+      "title": "Risks for economy and environment if datacentre rollout bungled, MP warns",
+      "title_ar": "",
+      "summary": "Exclusive: Toby Perkins says stakes high for growth and green transition as ministers plan increase in AI capacity Britain’s economic growth and environmental targets could be put at risk if ministers mishandle policies on large datacentres, the head of a new parliamentary committee has said. MP Tob…",
+      "summary_ar": "",
+      "link": "https://www.theguardian.com/uk-news/2027/jan/01/ai-datacentre-rollout-risk-economy-environment-mp-toby-perkins",
+      "source": "The Guardian Business",
+      "lang": "en",
+      "published": "2027-01-01T06:00:11+00:00"
+    },
+    {
+      "title": "Yanis Varoufakis, économiste : « Imposer les magnats de la tech ne suffit pas, il faut confisquer leurs actions »",
+      "title_ar": "",
+      "summary": "Plutôt que de taxer les robots ou la fortune, l’ancien ministre des finances grec propose, dans une tribune au « Monde », de récupérer directement des titres de ces entreprises au sein d’un fonds public afin de redistribuer un dividende universel aux citoyens.",
+      "summary_ar": "",
+      "link": "https://www.lemonde.fr/idees/article/2027/01/01/yanis-varoufakis-economiste-imposer-les-magnats-de-la-tech-ne-suffit-pas-il-faut-confisquer-leurs-actions_6827277_3232.html",
+      "source": "Le Monde Économie",
+      "lang": "fr",
+      "published": "2027-01-01T06:00:06+00:00"
+    },
+    {
+      "title": "Australia’s Economy Is Faltering and Fears of Recession Are Growing",
+      "title_ar": "",
+      "summary": "Persistent inflation, high interest rates and falling property prices are straining Australian businesses and households, with more pain expected.",
+      "summary_ar": "",
+      "link": "https://www.nytimes.com/2027/01/01/business/australia-economy-recession-real-estate.html",
+      "source": "NYT Business",
+      "lang": "en",
+      "published": "2027-01-01T05:00:26+00:00"
+    },
+    {
+      "title": "Steady growth or rough landing? What City and Wall Street analysts are predicting for 2027",
+      "title_ar": "",
+      "summary": "The consensus is optimistic, but some believe a belligerent White House and uncertainty over AI could mean a painful crash for the global economy The coming year will bring steady global growth, disinflation and a soft landing for the AI boom in the US. As the global economy remains relatively resil…",
+      "summary_ar": "",
+      "link": "https://www.theguardian.com/business/2027/jan/01/city-of-london-wall-street-analysts-predictions-2027-markets-global-economy",
+      "source": "The Guardian Business",
+      "lang": "en",
+      "published": "2027-01-01T05:00:10+00:00"
+    },
     {
       "title": "Trump raises US auto tariffs on Canada in trade war escalation",
       "title_ar": "",
@@ -10,16 +410,6 @@
       "source": "BBC Business",
       "lang": "en",
       "published": "2027-01-01T04:10:27+00:00"
-    },
-    {
-      "title": "زعيم تايوان: العلاقات مع الولايات المتحدة لا تزال «متينة»",
-      "title_ar": "زعيم تايوان: العلاقات مع الولايات المتحدة لا تزال «متينة»",
-      "summary": "قال زعيم تايوان، اليوم (الجمعة)، إن علاقات الجزيرة مع الولايات المتحدة لا تزال «متينة»، بعدما أثار الرئيس دونالد ترمب مخاوف بشأن مدى التزام واشنطن تجاه تايبيه.",
-      "summary_ar": "قال زعيم تايوان، اليوم (الجمعة)، إن علاقات الجزيرة مع الولايات المتحدة لا تزال «متينة»، بعدما أثار الرئيس دونالد ترمب مخاوف بشأن مدى التزام واشنطن تجاه تايبيه.",
-      "link": "https://aawsat.com/node/5359094",
-      "source": "Asharq Al-Awsat",
-      "lang": "ar",
-      "published": "2027-01-01T04:04:24+00:00"
     },
     {
       "title": "Pour lutter contre la fraude fiscale, Bercy ouvre sa « cellule de dégrisement » pour les contribuables repentis",
@@ -32,26 +422,6 @@
       "published": "2027-01-01T04:00:08+00:00"
     },
     {
-      "title": "Le calendrier des jours fériés en 2027 (et pour les années suivantes)",
-      "title_ar": "",
-      "summary": "Grâce à notre générateur, vous pouvez connaître tous les jours non travaillés et organiser vos ponts pour toute l’année (et ce jusqu’en 2100).",
-      "summary_ar": "",
-      "link": "https://www.lemonde.fr/les-decodeurs/article/2027/01/01/le-calendrier-des-jours-feries-en-2027-et-pour-les-annees-suivantes_6827177_4355770.html",
-      "source": "Le Monde Économie",
-      "lang": "fr",
-      "published": "2027-01-01T04:00:05+00:00"
-    },
-    {
-      "title": "كوبا ترحب بـ«حوار منظم» مع واشنطن... وترمب يتوقع مغادرة عائلة كاسترو",
-      "title_ar": "كوبا ترحب بـ«حوار منظم» مع واشنطن... وترمب يتوقع مغادرة عائلة كاسترو",
-      "summary": "قال الرئيس الأميركي دونالد ترمب، الخميس، إنه يعتقد أن عائلة كاسترو، التي قادت كوبا لما يقرب من 60 عاماً، ستغادر الدولة الجزيرة.",
-      "summary_ar": "قال الرئيس الأميركي دونالد ترمب، الخميس، إنه يعتقد أن عائلة كاسترو، التي قادت كوبا لما يقرب من 60 عاماً، ستغادر الدولة الجزيرة.",
-      "link": "https://aawsat.com/node/5359093",
-      "source": "Asharq Al-Awsat",
-      "lang": "ar",
-      "published": "2027-01-01T02:40:53+00:00"
-    },
-    {
       "title": "Trump to Raise Tariffs on Canadian Cars, Reigniting Trade War",
       "title_ar": "",
       "summary": "The move provoked a defiant response from Canada, raising the prospect of another damaging tit-for-tat escalation.",
@@ -59,107 +429,7 @@
       "link": "https://www.nytimes.com/2026/12/31/business/trump-canadian-tariffs-cars.html",
       "source": "NYT Business",
       "lang": "en",
-      "published": "2027-01-01T02:39:53+00:00"
-    },
-    {
-      "title": "نسختان لاتفاق «حصر السلاح» في العراق",
-      "title_ar": "نسختان لاتفاق «حصر السلاح» في العراق",
-      "summary": "اطلعت «الشرق الأوسط» على نسختين متباينتين من «وثيقة السيادة» الخاصة بسلاح الفصائل في العراق، لا تتضمن إحداهما تعهدات بتسليمه إلى الحكومة، بينما تُلزم الثانية جر",
-      "summary_ar": "اطلعت «الشرق الأوسط» على نسختين متباينتين من «وثيقة السيادة» الخاصة بسلاح الفصائل في العراق، لا تتضمن إحداهما تعهدات بتسليمه إلى الحكومة، بينما تُلزم الثانية جر",
-      "link": "https://aawsat.com/node/5359092",
-      "source": "Asharq Al-Awsat",
-      "lang": "ar",
-      "published": "2027-01-01T02:38:39+00:00"
-    },
-    {
-      "title": "إيران أمام شبح تجدد الحرب",
-      "title_ar": "إيران أمام شبح تجدد الحرب",
-      "summary": "تواجه إيران شبح تجدد الحرب بعدما أُفيد بأنَّ الرئيس الأميركي، دونالد ترمب، يدرس استئناف الضربات على الجمهورية الإسلامية خلال أيام، في حين توعَّدت طهران بتوسيعها",
-      "summary_ar": "تواجه إيران شبح تجدد الحرب بعدما أُفيد بأنَّ الرئيس الأميركي، دونالد ترمب، يدرس استئناف الضربات على الجمهورية الإسلامية خلال أيام، في حين توعَّدت طهران بتوسيعها",
-      "link": "https://aawsat.com/node/5359091",
-      "source": "Asharq Al-Awsat",
-      "lang": "ar",
-      "published": "2027-01-01T02:34:25+00:00"
-    },
-    {
-      "title": "إسرائيل تستأنف الاغتيالات في غزة",
-      "title_ar": "إسرائيل تستأنف الاغتيالات في غزة",
-      "summary": "استأنفت إسرائيل عمليات الاغتيال في قطاع غزة بعدما توقفت لمدة 70 ساعة. وشنت القوات الإسرائيلية غارة على شقة سكنية في مخيم البريج وسط قطاع غزة مما أدى إلى مقتل",
-      "summary_ar": "استأنفت إسرائيل عمليات الاغتيال في قطاع غزة بعدما توقفت لمدة 70 ساعة. وشنت القوات الإسرائيلية غارة على شقة سكنية في مخيم البريج وسط قطاع غزة مما أدى إلى مقتل",
-      "link": "https://aawsat.com/node/5359090",
-      "source": "Asharq Al-Awsat",
-      "lang": "ar",
-      "published": "2027-01-01T02:17:50+00:00"
-    },
-    {
-      "title": "وزير أسترالي سابق يشكك في حقيقة اصطدام طائرة بالبنتاغون خلال 11 سبتمبر",
-      "title_ar": "وزير أسترالي سابق يشكك في حقيقة اصطدام طائرة بالبنتاغون خلال 11 سبتمبر",
-      "summary": "شكّك وزير مال أسترالي سابق في حقيقة اصطدام طائرة بمبنى البنتاغون خلال هجمات 11 سبتمبر (أيلول) 2001 على الولايات المتحدة، في تصريحات نُشرت الجمعة.",
-      "summary_ar": "شكّك وزير مال أسترالي سابق في حقيقة اصطدام طائرة بمبنى البنتاغون خلال هجمات 11 سبتمبر (أيلول) 2001 على الولايات المتحدة، في تصريحات نُشرت الجمعة.",
-      "link": "https://aawsat.com/node/5359089",
-      "source": "Asharq Al-Awsat",
-      "lang": "ar",
-      "published": "2027-01-01T02:10:13+00:00"
-    },
-    {
-      "title": "«التحالف» يزيل ألغاماً زرعها الحوثيون في البحر الأحمر",
-      "title_ar": "«التحالف» يزيل ألغاماً زرعها الحوثيون في البحر الأحمر",
-      "summary": "أعلن تحالف دعم الشرعية في اليمن أن قواته اكتشفت وأزالت 26 لغماً بحرياً زرعتها الجماعة الحوثية في طرق الملاحة البحرية والتجارة العالمية. وجاء هذا بعد نشر الجماعة",
-      "summary_ar": "أعلن تحالف دعم الشرعية في اليمن أن قواته اكتشفت وأزالت 26 لغماً بحرياً زرعتها الجماعة الحوثية في طرق الملاحة البحرية والتجارة العالمية. وجاء هذا بعد نشر الجماعة",
-      "link": "https://aawsat.com/node/5359087",
-      "source": "Asharq Al-Awsat",
-      "lang": "ar",
-      "published": "2027-01-01T02:02:18+00:00"
-    },
-    {
-      "title": "Washington augmente les droits de douane sur les voitures provenant du Canada, Ottawa dénonce des mesures « injustifiées »",
-      "title_ar": "",
-      "summary": "Un autre décret présidentiel met en place un taux réduit à 10 % pour les constructeurs qui entameraient des démarches pour augmenter ou créer des capacités de production aux Etats-Unis, avant la fin de l’année 2027.",
-      "summary_ar": "",
-      "link": "https://www.lemonde.fr/international/article/2027/01/01/washington-augmente-les-droits-de-douane-sur-les-voitures-provenant-du-canada-ottawa-denonce-des-mesures-injustifiees_6827143_3210.html",
-      "source": "Le Monde Économie",
-      "lang": "fr",
-      "published": "2027-01-01T01:56:56+00:00"
-    },
-    {
-      "title": "لبنان: دعم سياسي للسلطة لتنفيذ «حصر السلاح»",
-      "title_ar": "لبنان: دعم سياسي للسلطة لتنفيذ «حصر السلاح»",
-      "summary": "تلقت السلطات اللبنانية دعماً سياسياً قدمه نحو 60 نائباً في البرلمان، لتنفيذ القرارات الحكومية المتعلّقة بحصر السلاح بيد الدولة، وقرار إحالة قضية متفجّرات.",
-      "summary_ar": "تلقت السلطات اللبنانية دعماً سياسياً قدمه نحو 60 نائباً في البرلمان، لتنفيذ القرارات الحكومية المتعلّقة بحصر السلاح بيد الدولة، وقرار إحالة قضية متفجّرات.",
-      "link": "https://aawsat.com/node/5359086",
-      "source": "Asharq Al-Awsat",
-      "lang": "ar",
-      "published": "2027-01-01T01:48:19+00:00"
-    },
-    {
-      "title": "تحقّق أميركي يسبق بتّ الكونغرس في «عقوبات تركيا»",
-      "title_ar": "تحقّق أميركي يسبق بتّ الكونغرس في «عقوبات تركيا»",
-      "summary": "رحَّبت الولايات المتحدة بإعلان تركيا التخلص من منظومة الدفاع الجوي الروسية «إس 400»، مؤكدة أن الخطوة التالية ستكون التحقق من خروجها من الأراضي التركية. وسيسبق.",
-      "summary_ar": "رحَّبت الولايات المتحدة بإعلان تركيا التخلص من منظومة الدفاع الجوي الروسية «إس 400»، مؤكدة أن الخطوة التالية ستكون التحقق من خروجها من الأراضي التركية. وسيسبق.",
-      "link": "https://aawsat.com/node/5359085",
-      "source": "Asharq Al-Awsat",
-      "lang": "ar",
-      "published": "2027-01-01T01:39:38+00:00"
-    },
-    {
-      "title": "Meta A.I. Chief Apologizes to Colleagues for Comments About A.I. and Human Workers",
-      "title_ar": "",
-      "summary": "At a private retreat this summer, Alexandr Wang had used unsparing terms and a slur in predicting that artificial intelligence would supplant human labor.",
-      "summary_ar": "",
-      "link": "https://www.nytimes.com/2026/12/31/science/meta-ai-chief-apologizes.html",
-      "source": "NYT Business",
-      "lang": "en",
-      "published": "2027-01-01T01:39:05+00:00"
-    },
-    {
-      "title": "ترمب يحيي قانوناً مناهضاً للشيوعية لاستهداف المتعاطفين مع كوبا",
-      "title_ar": "ترمب يحيي قانوناً مناهضاً للشيوعية لاستهداف المتعاطفين مع كوبا",
-      "summary": "أحيا الرئيس الأميركي دونالد ترمب، الخميس، قانوناً مناهضاً للشيوعية يعود تاريخه إلى العام 1954، بغية استهداف «أشخاص مرتبطين بالنظام الكوبي».",
-      "summary_ar": "أحيا الرئيس الأميركي دونالد ترمب، الخميس، قانوناً مناهضاً للشيوعية يعود تاريخه إلى العام 1954، بغية استهداف «أشخاص مرتبطين بالنظام الكوبي».",
-      "link": "https://aawsat.com/node/5359084",
-      "source": "Asharq Al-Awsat",
-      "lang": "ar",
-      "published": "2027-01-01T01:32:04+00:00"
+      "published": "2027-01-01T02:39:54+00:00"
     },
     {
       "title": "The government squeezes in one more startup stake before 2027",
@@ -172,6 +442,16 @@
       "published": "2027-01-01T00:27:13+00:00"
     },
     {
+      "title": "Trump raises tariffs on Canadian cars and auto parts to 35%, reigniting trade war",
+      "title_ar": "",
+      "summary": "Move falls short of the president’s previous threat to double tariffs on Canadian auto imports ⁠ Donald Trump has raised tariffs on Canadian passenger vehicles and automotive parts to 35% from 25%, the White House said on Thursday, reigniting a simmering trade war with Canada , but stopping short of…",
+      "summary_ar": "",
+      "link": "https://www.theguardian.com/world/2026/dec/31/trump-raises-tariffs-canadian-cars-auto-parts",
+      "source": "The Guardian Business",
+      "lang": "en",
+      "published": "2026-12-31T23:20:27+00:00"
+    },
+    {
       "title": "Stock Investors Survived 2026, but Few of Their Early Assumptions Did",
       "title_ar": "",
       "summary": "The S&P 500 closed the year up 6.1 percent after nearly ending in the red two weeks ago as doubts about the A.I. trade intensified.",
@@ -179,7 +459,7 @@
       "link": "https://www.nytimes.com/2026/12/31/business/stock-market-survival-2026-ai.html",
       "source": "NYT Business",
       "lang": "en",
-      "published": "2026-12-31T21:08:20+00:00"
+      "published": "2026-12-31T21:08:21+00:00"
     },
     {
       "title": "Jump in Oil Prices Serves as Reminder of Iran War’s Economic Toll",
@@ -222,56 +502,6 @@
       "published": "2026-12-31T18:13:23+00:00"
     },
     {
-      "title": "End of the payphone? BT to scrap charges at all 10,000 UK phone boxes",
-      "title_ar": "",
-      "summary": "Telecoms group pledges to upgrade and preserve its remaining kiosks as part of efforts to keep communities connected BT has announced that it will make UK mobile and landline calls free from all of its phone boxes in 2027. Calls from 90% of its 10,000 phone boxes will require no coins or call charge…",
-      "summary_ar": "",
-      "link": "https://www.theguardian.com/business/2026/dec/31/bt-to-scrap-charges-at-all-its-uk-phone-boxes",
-      "source": "The Guardian Business",
-      "lang": "en",
-      "published": "2026-12-31T18:09:38+00:00"
-    },
-    {
-      "title": "Trump signs aviation safety legislation spurred by deadly 2025 midair collision in Washington DC",
-      "title_ar": "",
-      "summary": "Rotor Act establishes office to coordinate FAA and defense department, and requires use of aircraft location systems Donald Trump has signed aviation safety legislation that addresses safety concerns and recommendations made by investigators after a 2025 midair collision over the Potomac River. The …",
-      "summary_ar": "",
-      "link": "https://www.theguardian.com/us-news/2026/dec/31/trumps-signs-aviation-safety-legislation",
-      "source": "The Guardian Business",
-      "lang": "en",
-      "published": "2026-12-31T17:24:38+00:00"
-    },
-    {
-      "title": "Polémique chez Kering après la diffusion d’une vidéo où Luca de Meo traite ses clients de « vaches à lait » et de « fous »",
-      "title_ar": "",
-      "summary": "Le directeur général du groupe de luxe Kering a présenté ses excuses dans une vidéo sur LinkedIn après que plusieurs extraits d’une assemblée interne, où il qualifie ses clients de « vaches » à lait et de « fous », ont été publiés.",
-      "summary_ar": "",
-      "link": "https://www.lemonde.fr/economie/video/2026/12/31/polemique-chez-kering-apres-la-diffusion-d-une-video-ou-luca-de-meo-traite-ses-clients-de-vaches-a-lait-et-de-fous_6827008_3234.html",
-      "source": "Le Monde Économie",
-      "lang": "fr",
-      "published": "2026-12-31T17:23:02+00:00"
-    },
-    {
-      "title": "Oil price jumps after Trump said to be weighing up fresh strikes on Iran",
-      "title_ar": "",
-      "summary": "Brent crude on track to close year 45% higher than at start of 2026 after reports president met national security aides Donald Trump has caused a jump in global oil prices after reportedly meeting with US security officials to discuss the possibility of a large-scale assault on Iran in the strait of…",
-      "summary_ar": "",
-      "link": "https://www.theguardian.com/business/2026/dec/31/oil-price-donald-trump-weighing-up-fresh-strikes-iran",
-      "source": "The Guardian Business",
-      "lang": "en",
-      "published": "2026-12-31T17:05:15+00:00"
-    },
-    {
-      "title": "Les Africains qui ont marqué l’année 2026 : Fatima Ezzahra El-Mansouri, Aliko Dangote, Cheba Warda, Moussa Kaka…",
-      "title_ar": "",
-      "summary": "Soignants en première ligne contre Ebola, militants, journalistes emprisonnés, Prix Nobel, sportifs ou encore artistes… En 2026, ils se sont distingués, par leurs succès ou leurs excès, et ont fait la une de l’actualité africaine.",
-      "summary_ar": "",
-      "link": "https://www.lemonde.fr/international/article/2026/12/31/les-africains-qui-ont-marque-l-annee-2026-fatima-ezzahra-el-mansouri-aliko-dangote-cheba-warda-moussa-kaka_6827006_3210.html",
-      "source": "Le Monde Économie",
-      "lang": "fr",
-      "published": "2026-12-31T17:00:10+00:00"
-    },
-    {
       "title": "Charkiw: Russischer Drohnenangriff inmitten von Waffenruhe – ein Kind getötet",
       "title_ar": "",
       "summary": "Die Waffenruhe zum Jahreswechsel zwischen Angreifer Russland und der Ukraine hat weitgehend gehalten. Doch ein mutmaßlicher Verstoß endete besonders tragisch.",
@@ -302,46 +532,6 @@
       "published": "2026-12-31T16:00:00+00:00"
     },
     {
-      "title": "HappyVore, spécialiste des aliments à base de protéines végétales, passe sous le contrôle du volailler LDC",
-      "title_ar": "",
-      "summary": "Le leader français de la volaille a annoncé que la présidence d’HappyVore serait conservée par Guillaume Dubois, cofondateur de l’entreprise de produits végétariens, sans préciser le montant de l’opération.",
-      "summary_ar": "",
-      "link": "https://www.lemonde.fr/economie/article/2026/12/31/happyvore-specialiste-des-aliments-a-base-de-proteines-vegetales-passe-sous-le-controle-du-volailler-ldc_6827001_3234.html",
-      "source": "Le Monde Économie",
-      "lang": "fr",
-      "published": "2026-12-31T15:53:04+00:00"
-    },
-    {
-      "title": "Burnham’s ‘growth in every postcode’ goal will fail unless less is spent in London, says thinktank",
-      "title_ar": "",
-      "summary": "London receives four times more investment per person from public financial institutions than West Midlands, research by Demos finds Andy Burnham will fail in his goal of achieving growth in every postcode unless Britain’s public financial institutions start spending less in London and channel more …",
-      "summary_ar": "",
-      "link": "https://www.theguardian.com/politics/2026/dec/31/growth-in-every-postcode-demands-investment-outside-london-report",
-      "source": "The Guardian Business",
-      "lang": "en",
-      "published": "2026-12-31T15:51:05+00:00"
-    },
-    {
-      "title": "Millions of households in Great Britain face ‘intolerable’ rise in energy bills",
-      "title_ar": "",
-      "summary": "Price cap hike will wipe out £100 energy support payments as the typical gas and electricity bill climbs by £440 a year How to switch providers and is it worth it? Millions of households face an “intolerable” winter paying some of the highest gas charges on record, as the New Year’s Day rise in ener…",
-      "summary_ar": "",
-      "link": "https://www.theguardian.com/business/2026/dec/31/uk-rise-energy-bills-gas-electricity-price-cap",
-      "source": "The Guardian Business",
-      "lang": "en",
-      "published": "2026-12-31T15:46:13+00:00"
-    },
-    {
-      "title": "FTSE 100 ends the year 10% up despite war and rising interest rates",
-      "title_ar": "",
-      "summary": "UK’s blue-chip share index extends its winning streak to a record-equalling six years in a row The FTSE 100 has equalled its longest run of annual gains, rising by more than 10% in 2026 despite war, rising interest rates and growing uncertainty over the artificial intelligence boom buffeting global …",
-      "summary_ar": "",
-      "link": "https://www.theguardian.com/business/2026/dec/31/ftse-100-shares-up-despite-war-rising-interest-rates",
-      "source": "The Guardian Business",
-      "lang": "en",
-      "published": "2026-12-31T15:45:21+00:00"
-    },
-    {
       "title": "Why has the US banned Chinese cars?",
       "title_ar": "",
       "summary": "Are Chinese cars more advanced than those made in the US or do state subsidies make them cheaper?",
@@ -350,36 +540,6 @@
       "source": "BBC Business",
       "lang": "en",
       "published": "2026-12-31T15:16:36+00:00"
-    },
-    {
-      "title": "Donald Trump interdit les transferts d’argent vers la Somalie à partir des Etats-Unis",
-      "title_ar": "",
-      "summary": "Le président américain accuse cet argent de financer le terrorisme, alors que de nombreuses familles en dépendent dans un pays où l’aide humanitaire s’est effondrée depuis 2024. Pour contourner la mesure, les transferts pourraient désormais s’effectuer en liquide et par des réseaux informels.",
-      "summary_ar": "",
-      "link": "https://www.lemonde.fr/afrique/article/2026/12/31/donald-trump-interdit-les-transferts-d-argent-vers-la-somalie-a-partir-des-etats-unis_6826995_3212.html",
-      "source": "Le Monde Économie",
-      "lang": "fr",
-      "published": "2026-12-31T15:00:00+00:00"
-    },
-    {
-      "title": "Ce qui change le 1ᵉʳ janvier pour votre budget : gel des APL, hausse du prix du gaz et du passe Navigo, nouvelles règles du cumul emploi-retraite...",
-      "title_ar": "",
-      "summary": "La définition des impayés de loyer se durcit, une cellule de régularisation fiscale est ouverte par Bercy et certains soins médicaux seront moins remboursés.",
-      "summary_ar": "",
-      "link": "https://www.lemonde.fr/argent/article/2026/12/31/ce-qui-change-le-1-janvier-pour-votre-budget-gel-des-apl-hausse-du-prix-du-gaz-et-du-passe-navigo-nouvelles-regles-du-cumul-emploi-retraite_6826996_1657007.html",
-      "source": "Le Monde Économie",
-      "lang": "fr",
-      "published": "2026-12-31T15:00:00+00:00"
-    },
-    {
-      "title": "Donald Trump signe une loi interdisant l’importation et la vente de voitures de plusieurs pays, dont la Chine, aux Etats-Unis pendant au moins quinze ans",
-      "title_ar": "",
-      "summary": "Le projet de loi avait été adopté par le Congrès américain le 17 décembre, après le scandale impliquant le géant des semi-conducteurs Nvidia. Il fait suite à une réglementation de l’ex-président Joe Biden.",
-      "summary_ar": "",
-      "link": "https://www.lemonde.fr/economie/article/2026/12/31/donald-trump-signe-une-loi-interdisant-l-importation-et-la-vente-de-voitures-de-plusieurs-pays-dont-la-chine-aux-etats-unis-pendant-au-moins-quinze-ans_6826993_3234.html",
-      "source": "Le Monde Économie",
-      "lang": "fr",
-      "published": "2026-12-31T14:37:45+00:00"
     },
     {
       "title": "Zölle: Donald Trump treibt die Kupferpreise nach oben",
@@ -392,16 +552,6 @@
       "published": "2026-12-31T13:31:00+00:00"
     },
     {
-      "title": "Tempête Eric : des trains à l’arrêt dans plusieurs régions, dont l’Ile-de-France, où des RER et des Transiliens ne circuleront pas",
-      "title_ar": "",
-      "summary": "Sébastien Lecornu a appelé à « la plus grande prudence, notamment lors des retours de réveillon ». « Il est essentiel de limiter les déplacements dans les départements concernés et de respecter les consignes des autorités », a-t-il ajouté.",
-      "summary_ar": "",
-      "link": "https://www.lemonde.fr/planete/article/2026/12/31/tempete-eric-des-trains-a-l-arret-et-d-importantes-perturbations-previent-le-ministre-des-transports-philippe-tabarot_6826983_3244.html",
-      "source": "Le Monde Économie",
-      "lang": "fr",
-      "published": "2026-12-31T13:09:10+00:00"
-    },
-    {
       "title": "From Gucci to Lululemon: How a boss's blunder can hurt a business",
       "title_ar": "",
       "summary": "Company leaders' ill-judged remarks can provoke a backlash which takes time to undo.",
@@ -410,36 +560,6 @@
       "source": "BBC Business",
       "lang": "en",
       "published": "2026-12-31T12:06:55+00:00"
-    },
-    {
-      "title": "U.S. Airlines Ask Trump Not to Impose Tariffs on Brazilian Jets",
-      "title_ar": "",
-      "summary": "Several airlines and industry groups said the proposed 10 percent tariff on aircraft from Brazil could disrupt operations and lead to higher fares.",
-      "summary_ar": "",
-      "link": "https://www.nytimes.com/2026/12/31/us/tariffs-airplanes-brazil-trump.html",
-      "source": "NYT Business",
-      "lang": "en",
-      "published": "2026-12-31T12:00:50+00:00"
-    },
-    {
-      "title": "Trump Signs Bill Banning Chinese Cars From the U.S. for Next 15 Years",
-      "title_ar": "",
-      "summary": "The measure locks China, the world’s largest auto exporter, out of the U.S. market until at least 2042.",
-      "summary_ar": "",
-      "link": "https://www.nytimes.com/2026/12/31/us/politics/trump-us-chinese-cars-ban.html",
-      "source": "NYT Business",
-      "lang": "en",
-      "published": "2026-12-31T10:33:41+00:00"
-    },
-    {
-      "title": "Trump signs bill banning Chinese car sales in US until at least 2042",
-      "title_ar": "",
-      "summary": "Lawmakers and automotive firms had sounded ​alarm over national security and job concerns Donald Trump has banned the sale of Chinese cars in the US until at least 2042, a step framed as an effort to protect the American automotive sector from cheap electric vehicles and allay national security conc…",
-      "summary_ar": "",
-      "link": "https://www.theguardian.com/world/2026/dec/31/us-bans-chinese-car-sales-until-at-least-2042-trump-signs-bill",
-      "source": "The Guardian Business",
-      "lang": "en",
-      "published": "2026-12-31T10:27:05+00:00"
     },
     {
       "title": "Ferrari’s Latest Testarossa: A Dream Car for the High-Octane Set",
@@ -460,26 +580,6 @@
       "source": "BBC Business",
       "lang": "en",
       "published": "2026-12-31T09:21:59+00:00"
-    },
-    {
-      "title": "Crack open a tinnie! Canned cocktail and premixed drink sales leap 28%",
-      "title_ar": "",
-      "summary": "The market for spirits may be shrinking, but brands such Buzzballz, Au Vodka and Moth are flying off the shelves Making cocktails was once an expensive faff involving ebottles of spirits, syrups and fruit juices – but this New Year’s Eve, you are just as likely to hear the sound of cans popping as t…",
-      "summary_ar": "",
-      "link": "https://www.theguardian.com/business/2026/dec/31/canned-cocktail-tins-premixed-drinks-sales-leap-2026",
-      "source": "The Guardian Business",
-      "lang": "en",
-      "published": "2026-12-31T09:00:47+00:00"
-    },
-    {
-      "title": "‘There are just no buyers out there’: the homeowners trapped by the stagnant UK housing market",
-      "title_ar": "",
-      "summary": "Higher interest rates triggered by the Iran war have had a huge impact on the finances and dreams of sellers “It has been a nightmare,” says Jane. The 50-year-old project manager had to relocate to Somerset for work and family reasons and has been trying to sell her three-bedroom house in Bournemout…",
-      "summary_ar": "",
-      "link": "https://www.theguardian.com/business/2026/dec/31/buyers-uk-housing-market-interest-rates",
-      "source": "The Guardian Business",
-      "lang": "en",
-      "published": "2026-12-31T09:00:46+00:00"
     },
     {
       "title": "Steuerreform verschleppt: Die Bundesregierung beschert uns den Januar-Blues",
@@ -532,26 +632,6 @@
       "published": "2026-12-31T06:09:00+00:00"
     },
     {
-      "title": "Luca de Meo, Kering CEO, Apologizes for Saying Clients Were Milked ‘Like Cows’",
-      "title_ar": "",
-      "summary": "Luca de Meo, the head of Kering, the parent company of Gucci, said his comments “went too far,” and a spokeswoman said they had been taken out of context.",
-      "summary_ar": "",
-      "link": "https://www.nytimes.com/2026/12/30/style/luca-de-meo-kering-gucci-customers.html",
-      "source": "NYT Business",
-      "lang": "en",
-      "published": "2026-12-31T04:53:33+00:00"
-    },
-    {
-      "title": "Fed Officials Said Progress on Taming Inflation Had ‘Stalled’",
-      "title_ar": "",
-      "summary": "Minutes from the Federal Reserve’s December meeting showed that some policymakers supported a half-point rate increase to help bring inflation closer to the central bank’s 2 percent target.",
-      "summary_ar": "",
-      "link": "https://www.nytimes.com/2026/12/30/business/economy/inflation-fed-rates.html",
-      "source": "NYT Business",
-      "lang": "en",
-      "published": "2026-12-31T03:30:48+00:00"
-    },
-    {
       "title": "Woolworths says cyber-attack cost the Australian supermarket giant $647m",
       "title_ar": "",
       "summary": "The retailer shut down its website earlier this month after hackers gained access to its systems.",
@@ -560,16 +640,6 @@
       "source": "BBC Business",
       "lang": "en",
       "published": "2026-12-31T01:52:39+00:00"
-    },
-    {
-      "title": "Hyundai and Kia to Pay $80 Million Settlement Over Fire-Prone Engines",
-      "title_ar": "",
-      "summary": "A 50-state investigation found that the companies knew of defects, but that they waited for several years before recalling 2.5 million vehicles.",
-      "summary_ar": "",
-      "link": "https://www.nytimes.com/2026/12/30/automobiles/kia-hyundai-settlement-engine-fire-risk.html",
-      "source": "NYT Business",
-      "lang": "en",
-      "published": "2026-12-31T01:42:44+00:00"
     },
     {
       "title": "Rising costs and fears of blackouts: Inside the battle to keep Britain's lights on",
@@ -612,36 +682,6 @@
       "published": "2026-12-30T17:05:00+00:00"
     },
     {
-      "title": "Geothermal promises to start reshaping the grid in 2027",
-      "title_ar": "",
-      "summary": "Geothermal power made big strides in the past year, setting it up for a big 2027.",
-      "summary_ar": "",
-      "link": "https://techcrunch.com/2026/12/30/geothermal-promises-to-start-reshaping-the-grid-in-2027/",
-      "source": "TechCrunch",
-      "lang": "en",
-      "published": "2026-12-30T16:45:00+00:00"
-    },
-    {
-      "title": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
-      "title_ar": "",
-      "summary": "Kering told media outlets the comments \"do not reflect the substance or spirit of the discussion\".",
-      "summary_ar": "",
-      "link": "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "lang": "en",
-      "published": "2026-12-30T16:27:31+00:00"
-    },
-    {
-      "title": "Treating yourself after the holidays? How Oura Ring 5 and RingConn Gen 3 compare",
-      "title_ar": "",
-      "summary": "While both have plenty to offer, there are differences that could make one a better fit than the other for you.",
-      "summary_ar": "",
-      "link": "https://techcrunch.com/2026/12/30/treating-yourself-after-the-holidays-how-oura-ring-5-and-ringconn-gen-3-compare/",
-      "source": "TechCrunch",
-      "lang": "en",
-      "published": "2026-12-30T15:43:18+00:00"
-    },
-    {
       "title": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
       "title_ar": "",
       "summary": "Alexandr Wang apologised for his language and said his comments had been taken \"out of context\".",
@@ -660,46 +700,6 @@
       "source": "Der Spiegel Wirtschaft",
       "lang": "de",
       "published": "2026-12-30T14:52:00+00:00"
-    },
-    {
-      "title": "Solaranlagen: Noch keine EU-Genehmigung für Förderung ab 2027",
-      "title_ar": "",
-      "summary": "Ab 1. Januar droht beim Kauf einer neuen Solaranlage eine Förderlücke. Grund ist die ausstehende EU-Genehmigung für das neue EEG. Die Grünen machen Wirtschaftsministerin Reiche verantwortlich.",
-      "summary_ar": "",
-      "link": "https://www.spiegel.de/wirtschaft/soziales/solaranlagen-noch-keine-eu-genehmigung-fuer-foerderung-ab-2027-a-739a98eb-7994-4ebc-8ecb-e4f4e379bae7#ref=rss",
-      "source": "Der Spiegel Wirtschaft",
-      "lang": "de",
-      "published": "2026-12-30T14:03:00+00:00"
-    },
-    {
-      "title": "Luca de Meo: Gucci-Konzernchef zieht über seine besten Kunden her",
-      "title_ar": "",
-      "summary": "»Es muss eine Art Pathologie vorliegen«: Was Luca de Meo über die elitären Vorzeigekunden von Gucci sagt, ist nicht schmeichelhaft. Und offenbar geschäftsschädigend.",
-      "summary_ar": "",
-      "link": "https://www.spiegel.de/wirtschaft/luca-de-meo-gucci-konzernchef-zieht-ueber-seine-besten-kunden-her-a-bbacbf14-7315-4498-bcdb-92969fabb47a#ref=rss",
-      "source": "Der Spiegel Wirtschaft",
-      "lang": "de",
-      "published": "2026-12-30T11:52:00+00:00"
-    },
-    {
-      "title": "Vermögen: Wie unbekannte US-Millionäre zu ihrem Reichtum kommen",
-      "title_ar": "",
-      "summary": "Multimilliardäre wie Elon Musk mögen superreich und berühmt sein. Doch das Vermögen weitgehend unbekannter US-Millionäre ist zusammengenommen um ein Vielfaches höher. Ihren Reichtum verdanken sie oft vergleichsweise langweiligen Firmen.",
-      "summary_ar": "",
-      "link": "https://www.spiegel.de/wirtschaft/vermoegen-wie-unbekannte-us-millionaere-zu-ihrem-reichtum-kommen-a-6e3c6df9-063a-4399-8acd-5388b359a468#ref=rss",
-      "source": "Der Spiegel Wirtschaft",
-      "lang": "de",
-      "published": "2026-12-30T09:41:00+00:00"
-    },
-    {
-      "title": "Dinosaurier des Jahres: Negativpreis für Energiepolitik der Bundesregierung",
-      "title_ar": "",
-      "summary": "Der Nabu zeichnet die Bundesregierung als »Dinosaurier des Jahres« aus. Neue Gaskraftwerke und Hürden für Wind- und Solarenergie gefährden aus seiner Sicht das Klima. Und das Wirtschaftswachstum.",
-      "summary_ar": "",
-      "link": "https://www.spiegel.de/wirtschaft/soziales/dinosaurier-des-jahres-negativpreis-fuer-energiepolitik-der-bundesregierung-a-34d289d7-3278-42ad-ab65-6ad4599cbef4#ref=rss",
-      "source": "Der Spiegel Wirtschaft",
-      "lang": "de",
-      "published": "2026-12-30T07:04:00+00:00"
     }
   ]
 }
